@@ -1,72 +1,51 @@
-# Kimit tud? — hosting options (researched 2026-12-03)
+# Kimit tud? — hosting
 
-Site: **5.6 MB, 346 files, largest file 42 KB, 300 HTML pages**. Pure static — no server, no database.
-Every option below serves it comfortably; the choice is about price, commercial terms and CDN.
+## LIVE NOW (GitHub Pages)
+**https://eicsolopreneur.github.io**
 
-## Recommendation
-
-### 1. Cloudflare Pages — FREE, commercial OK  ← start here
 | | |
 |---|---|
-| Price | $0 forever |
-| Bandwidth | unlimited (static assets) |
-| Builds | 500 / month |
-| Files | 20,000 per site (we use 346) |
-| Max file | 25 MiB (we use 42 KB) |
-| Custom domains | 100 per project |
-| SSL | automatic |
-| Commercial use | **allowed** |
+| Repo | https://github.com/EICsolopreneur/EICsolopreneur.github.io (public) |
+| Branch | `main` — source + `site/` both committed |
+| Deploy | GitHub Actions → `.github/workflows/pages.yml` (Pages build_type=workflow) |
+| Trigger | push to `main`, or `gh workflow run pages.yml` |
+| Site | 5.6 MB, 346 files, 300 HTML pages, largest file 42 KB |
 
-Deploy: `npx wrangler pages deploy site --project-name kimittud`
-(First run opens a browser login. Or connect a Git repo for auto-deploy on push.)
+Repo name `EICsolopreneur.github.io` is deliberate: a **user site serves at the domain root**,
+so the site's root-absolute links (`/assets/…`, `/tananyag/…`) work with no rewrite.
+A project repo (`…github.io/kimittud/`) would need `KIMITTUD_BASE=/kimittud` at build time.
 
-### 2. Netlify Free — FREE, commercial OK
-| | |
-|---|---|
-| Price | $0 forever |
-| Custom domain + SSL | included |
-| Global CDN | included |
-| Commercial use | allowed |
+### Update the live site
+    cd kimittud-site
+    python3 build.py            # or KIMITTUD_GYORS=1 for a cache-only fast build
+    git add -A && git commit -m "content update" && git push
 
-Deploy: `npx netlify-cli deploy --dir=site --prod`
-Paid tiers: Personal $9/mo, Pro $20/mo (credit-based, 2026 pricing).
+### Custom domain later (kimittud.com)
+1. Add a `site/CNAME` file containing `kimittud.com` (the build deletes `site/`, so add it to `build.py`
+   next to `.nojekyll`, or use the Pages UI).
+2. At the DNS provider: `A` records for the apex →
+   `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`;
+   or `CNAME` for `www` → `eicsolopreneur.github.io`.
+3. In GitHub: Settings → Pages → Custom domain → enter, wait for the cert, tick "Enforce HTTPS".
+4. No rebuild needed — links are already root-absolute.
 
-### 3. Hetzner Cloud — best bang for the buck if you outgrow free
-| | |
-|---|---|
-| Price | from **€5.49 / month** excl. VAT (Regular Performance, shared vCPU) |
-| Location | Germany / Finland (GDPR) |
-| What you get | full VPS — nginx, cron, the daily build, Argos translation, everything |
+### ⚠ Commercial-use caveat
+GitHub Pages docs: *"not intended for or allowed to be used as a free web-hosting service to run
+your online business."* Fine while testing / not monetized. **Before switching on Kimit+ payments or
+paid sponsors, move to Cloudflare Pages** (free, unlimited bandwidth, commercial allowed):
+    ./deploy/deploy-cloudflare.sh kimittud
 
-Use when you want the *whole pipeline* (news pull + translation + build) on a server instead of your desk.
+## Other options (researched 2026-12-03)
 
-### 4. Self-host on the home rig — FREE, FOSS
-You already have the EPYC 7763 and a public IP. Add Cloudflare Tunnel (free) to avoid port-forwarding
-and get automatic TLS:
-
-    cloudflared tunnel --url http://localhost:8062     # quick test URL
-    # or a named tunnel bound to kimittud.com for production
-
-Downside: your home uplink and uptime become the site's uptime.
-
-## ⚠ Avoid for this project: GitHub Pages
-Free and FOSS-friendly, BUT the docs state it is
-"not intended for or allowed to be used as a free web-hosting service to run your online business".
-Kimit tud? is monetized (sponsors, Kimit+), so GitHub Pages is a ToS risk.
-Its limits are also lower: 1 GB site, 100 GB/month soft bandwidth.
-
-## Comparison
-
-| Option | Cost | Bandwidth | Commercial | CDN | Effort |
-|---|---|---|---|---|---|
-| **Cloudflare Pages** | $0 | unlimited | ✅ | global | 1 command |
-| Netlify Free | $0 | generous | ✅ | global | 1 command |
-| Hetzner VPS | €5.49/mo | your NIC | ✅ | none (add CF) | server setup |
-| Home rig + CF Tunnel | $0 | home uplink | ✅ | via Cloudflare | tunnel setup |
-| GitHub Pages | $0 | 100 GB/mo | ❌ prohibited | global | 1 push |
+| Option | Cost | Bandwidth | Commercial | CDN |
+|---|---|---|---|---|
+| **GitHub Pages** (current) | $0 | 100 GB/mo soft | ❌ prohibited | global |
+| **Cloudflare Pages** | $0 | unlimited | ✅ | global |
+| Netlify Free | $0 | generous | ✅ | global |
+| Hetzner Cloud VPS | €5.49/mo excl. VAT | your NIC | ✅ | add CF |
+| Home rig + CF Tunnel | $0 | home uplink | ✅ | via CF |
 
 ## Notes
-- The site is fully static: no build step needed at the host. You can upload `site/` as-is.
-- `site/_headers` is included for Cloudflare/Netlify security + cache headers.
-- Rebuild locally with `KIMITTUD_GYORS=1 python3 build.py` (fast) or `python3 build.py` (full translation).
-- The daily 05:30 timer only runs while this machine is on. On a VPS it runs always.
+- `site/.nojekyll` and `site/_headers` are generated by `build.py`, so they survive rebuilds.
+- The daily 05:30 timer only runs while this machine is on. GitHub builds run in the cloud.
+- Build needs no network: the translation cache is committed.
