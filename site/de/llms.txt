@@ -1,0 +1,8 @@
+# Kimit tud? — magyar MI-magazin és tanulóplatform
+
+- [Főoldal](https://kimittud.com/): napi kiadás, modulok
+- [MI-mini-MBA](https://kimittud.com/tananyag/): 8 modul, 36 lecke
+- [Napi hírek](https://kimittud.com/hirek/): magyar összefoglalók, forrásokkal
+- [Eszköztár](https://kimittud.com/eszkozok/), [Vezetők](https://kimittud.com/vezetok/), [Fogalomtár](https://kimittud.com/fogalmak/)
+- [MI-tudáspróba](https://kimittud.com/teszt/), [Módszertan](https://kimittud.com/hogyan-dolgozunk/)
+- [Hírlevél](https://kimittud.com/hirlevel/), [Kimit+](https://kimittud.com/premium/)

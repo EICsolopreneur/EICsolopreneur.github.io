@@ -1,0 +1,23 @@
+name: Napi MI-hírfutás
+on:
+  schedule:
+    - cron: "30 4 * * *"   # minden nap 05:30 CET körül
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pull-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python3 automation/daily_pull.py
+      - run: python3 build.py
+      - name: Elkövetés
+        run: |
+          git config user.name "kimit-tud-bot"
+          git config user.email "bot@kimittud.example"
+          git add content/news site
+          git commit -m "Napi MI-kiadás: $(date -I)" || echo "nincs új"
+          git push

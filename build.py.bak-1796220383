@@ -1,0 +1,770 @@
+# -*- coding: utf-8 -*-
+"""Kimit tud? — statikus oldalgenerátor. Futtatás: python3 build.py  → site/"""
+import json, os, re, pathlib, shutil, html, datetime, sys
+from content_data import MODULES, LESSONS, LEADERS, TOOLS, GLOSSARY, FACTS, SEED_DIGESTS, META, AGES
+from content_extra import DIAGNOSTIC, QUIZ_BANK, MOTHOD
+import i18n
+LANG="hu"
+PFX=""
+
+ROOT = pathlib.Path(__file__).parent
+OUT  = ROOT / "site"
+HONAP = ["január","február","március","április","május","június","július","augusztus","szeptember","október","november","december"]
+HETNAP = ["hétfő","kedd","szerda","csütörtök","péntek","szombat","vasárnap"]
+
+
+IKONOK = {
+ "chip":'<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M4 9V7a3 3 0 013-3h2M20 9V7a3 3 0 00-3-3h-2M4 15v2a3 3 0 003 3h2M20 15v2a3 3 0 01-3 3h-2M9 2v3M15 2v3M9 19v3M15 19v3"/></svg>',
+ "home":'<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg>',
+ "briefcase":'<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2M3 13h18"/></svg>',
+ "rocket":'<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15l-3-3c.5-4.5 3-8 6.5-9.5C18.5 1 21 2 21 2s1 2.5-2.5 5.5C17 11 12.5 13.5 12 15z"/><path d="M9 12l-4 1 3 3 1-4zM6 18c-1.5 1.5-2 4-2 4s2.5-.5 4-2"/></svg>',
+ "palette":'<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 100 18c1.5 0 2-1 1.5-2s-.3-2 1.5-2H17a4 4 0 004-4c0-5-4.5-10-9-10z"/><circle cx="8" cy="10" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10" r="1"/></svg>',
+ "shield":'<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8.5-8 9.5C7.5 20.5 4 17 4 12V6l8-3z"/><path d="M9.5 12l2 2 3.5-3.5"/></svg>',
+ "scale":'<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M8 21h8M4 7h16M6 7l-3 6a3.5 3.5 0 007 0L7 7M18 7l-3 6a3.5 3.5 0 007 0l-3-6"/></svg>',
+ "compass":'<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5 5-2z"/></svg>',
+}
+
+
+def digests_osszes():
+    """Seed + automatikus (content/news/*.json) kiadások, dátum szerint csökkenőben."""
+    osszes = list(SEED_DIGESTS)
+    for f in sorted(NEWS_GLOB.glob("news-*.json")):
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+            d.setdefault("forras_tipus", "automatikus")
+            d.setdefault("cim", d["datum"]+" napi MI-kiadás")
+            osszes.append(d)
+        except Exception:
+            pass
+    osszes.sort(key=lambda d: d["datum"], reverse=True)
+    return osszes
+
+NEWS_GLOB = ROOT/"content"/"news"
+
+def esc(x): return html.escape(str(x), quote=True)
+def slugify(s):
+    m = {"á":"a","é":"e","í":"i","ó":"o","ö":"o","ő":"o","ú":"u","ü":"u","ű":"u","ú":"u","ñ":"n"}
+    out=[]
+    for ch in s.lower():
+        if ch in m: out.append(m[ch])
+        elif ch.isalnum(): out.append(ch)
+        elif ch.isspace() or ch in "-–—,.:;!?/()": out.append("-")
+    t="".join(out)
+    while "--" in t: t=t.replace("--","-")
+    return t.strip("-")
+
+def hu_date(iso):
+    d = datetime.date.fromisoformat(iso)
+    return f"{d.year}. {HONAP[d.month-1]} {d.day}."
+
+def weekday_hu(iso):
+    d = datetime.date.fromisoformat(iso)
+    return HETNAP[d.weekday()]
+
+def link_url(u):
+    if u.startswith("http") or u.endswith(".html") or u.endswith("/"): return u
+    return u + ".html" if not u.startswith("mailto") else u
+
+def fmt(u): return esc(link_url(u))
+
+# ---------------------------------------------------------------- szöveg-darabok
+def sponsor_slot(kontextus="Főoldal"):
+    return ('<aside class="sponsor" aria-label="Szponzorált hely">'
+      '<span class="sponsor-cimke">Hirdetés · Szponzorált hely</span>'
+      '<p class="sponsor-szoveg">Ide kerülhet a <strong>te márkád</strong> — napi több ezer magyar MI-tanuló látja.</p>'
+      '<a class="btn btn-ghost btn-sm" href="/mediaajanlat/">Médiakínálat</a>'
+      '<span class="sponsor-kontextus" data-kontextus="'+esc(kontextus)+'"></span></aside>')
+
+def age_bar():
+    pills = "".join('<button class="age-pill" data-age="'+k+'" type="button" aria-pressed="false" title="'+esc(c)+'">'+esc(c)+'</button>' for k,c,_ in AGES)
+    return ('<div class="age-bar" role="group" aria-label="Korosztály-szűrő">'
+      '<span class="age-bar-cimke">Korosztály:</span>'+pills+
+      '<button class="age-reset" type="button">Összes</button></div>')
+
+def ticker():
+    import re as _re
+    tisztak = [_re.sub(r'\s*\[(V|R|EST|I)\]','',f) for f in FACTS]
+    items = "".join("<span class='ticker-item'><strong>MI-pulzus</strong> "+esc(f)+"</span>" for f in tisztak)
+    return ('<div class="ticker" data-ticker><div class="ticker-track">'+items+'</div>'
+      '<button class="ticker-pause" type="button" aria-label="Pulzus megállítása/folytatása" title="Szünet"><span aria-hidden="true">⏸</span></button></div>')
+
+
+def fogalom_kotesek(szoveg):
+    """A lecke szövegében (már esc-elt) a fogalmak első előfordulását a /fogalmak/-ra köti. Max 3 kötés."""
+    talalt = 0
+    for k, _v in sorted(GLOSSARY, key=lambda kv: -len(kv[0])):
+        if talalt >= 3: break
+        minta = re.compile(re.escape(k), re.IGNORECASE)
+        if minta.search(szoveg) and 'foglalom-hiv' not in szoveg:
+            szoveg = minta.sub('<a class="foglalom-hiv" href="/fogalmak/#'+slugify(k)+'" title="Fogalomtár: '+esc(k)+'">'+k+'</a>', szoveg, count=1)
+            talalt += 1
+    return szoveg
+
+def lecke_eszkozok(l):
+    """Felolvasás + megosztás + reakció sáv."""
+    return ('<div class="lecke-eszkozok">'
+      '<button class="eszkoz-gomb" type="button" data-felolvas="'+esc(l["cim"])+'" title="Lecke felolvasása (magyar hang, ha elérhető)">'
+      '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 010 7M18.5 5.5a9 9 0 010 13"/></svg>Felolvasom</button>'
+      '<button class="eszkoz-gomb" type="button" data-megosztas title="Megosztás (link a vágólapra)">'
+      '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Megosztom</button>'
+      '<span class="reakcio"><span class="reakcio-kerdes">Hasznos volt?</span>'
+      '<button class="eszkoz-gomb reakcio-gomb" type="button" data-reakcio="igen" data-lesson="'+l["id"]+'">Igen</button>'
+      '<button class="eszkoz-gomb reakcio-gomb" type="button" data-reakcio="nem" data-lesson="'+l["id"]+'">Nem annyira</button>'
+      '<span class="reakcio-eredmeny" role="status"></span></span></div>')
+
+def napi_kviz():
+    ma = datetime.date.today()
+    q = QUIZ_BANK[(ma.toordinal()) % len(QUIZ_BANK)]
+    opc = "".join('<label class="quiz-opcio"><input type="radio" name="napi" value="'+str(j)+'"><span>'+esc(o)+'</span></label>' for j,o in enumerate(q["o"]))
+    return ('<section class="szakasz szakasz-kozep" id="napi-kviz"><div class="wrap">'
+      '<h2>A nap MI-kérdése <span class="szakasz-megj">'+hu_date(ma.isoformat())+'</span></h2>'
+      '<div class="napi-kviz-box"><h3 class="card-cim">'+esc(q["k"])+'</h3>'
+      '<div class="quiz-kerdes" data-v="'+str(q["v"])+'" data-magy="'+esc(q["magyar"])+'">'+opc+
+      '<p class="quiz-eredmeny" role="status"></p></div>'
+      '<p class="kicsi">Minden nap új kérdés — a válasz mögött a magyarázat, forrással.</p></div></section>')
+
+def folytatas_kartya():
+    return ('<section class="szakasz szakasz-kicsi" data-folytatas hidden><div class="wrap">'
+      '<div class="card folytatas-kartya"><div><p class="hero-cimke">Folytatás</p>'
+      '<h3 class="card-cim">Ott folytatod, ahol hagytad</h3>'
+      '<p class="card-leiras" data-folytatas-cim>—</p></div>'
+      '<a class="btn btn-primary" data-folytatas-link href="/">Folytatom →</a></div></div></section>')
+
+def napi_tortenelem():
+    ma = datetime.date.today()
+    f1 = FACTS[(ma.day+ma.month) % len(FACTS)]
+    f2 = FACTS[(ma.day*3+ma.month) % len(FACTS)]
+    return ('<section class="szakasz szakasz-kicsi"><div class="wrap">'
+      '<h2>Mai MI-pulzusok</h2><div class="kartya-racs kartya-2">'
+      '<div class="card pulzus-kartya">'+esc(f1)+'</div><div class="card pulzus-kartya">'+esc(f2)+'</div>'
+      '</div></div></section>')
+
+def badge_szint(sz): return '<span class="badge badge-'+('alap' if sz=='Alap' else 'halado')+'">'+esc(sz)+'</span>'
+def badge_kor(ages): return "".join('<span class="badge badge-kor">'+esc(a)+' évfolyam</span>' for a in ages[:2])
+
+def lesson_card(l, modul):
+    return ('<a class="card lesson-card" data-age="'+ " ".join(l["ages"]) +'" href="/lecke/'+l["fajl"]+'" '
+            'data-lesson="'+l["id"]+'">'
+      '<span class="card-katsor"><span class="badge badge-modul">'+esc(modul["jelles"])+'</span>'+badge_szint(l["szint"])+'<span class="badge">'+str(l["percb"])+' perc</span></span>'
+      '<h3 class="card-cim">'+esc(l["cim"])+'</h3>'
+      '<p class="card-leiras">'+esc(l["rovid"])+'</p>'
+      '<span class="card-labl"><span class="kesz-jel" data-kesz="'+l["id"]+'"></span><span class="card-nyil">Elolvasom →</span></span></a>')
+
+def module_card(m):
+    return ('<a class="card module-card" href="/tananyag/'+m["id"]+'/">'
+      '<span class="mod-ikon" aria-hidden="true">'+IKONOK.get(m["icona"],IKONOK["chip"])+'</span>'
+      '<span class="card-katsor"><span class="badge badge-modul">'+esc(m["jelles"])+'</span>'+badge_szint(m["szint"])+'</span>'
+      '<h3 class="card-cim">'+esc(m["cim"])+'</h3>'
+      '<p class="card-leiras">'+esc(m["rovid"])+'</p>'
+      '<span class="mod-progress" data-modul="'+m["id"]+'"><span class="mod-progress-bar"></span><span class="mod-progress-szoveg"></span></span>'
+      '<span class="card-nyil">Modul megnyitása →</span></a>')
+
+def lecke_url_hu2nyelv(u):
+    """HU lecke-hivatkozást fordítja a nyelvi párjára (a digest tételből)."""
+    if not u.startswith("/lecke/"): return u
+    hu_nev=u[len("/lecke/"):].lstrip("/")
+    for l in LESSONS:
+        if l["fajl"]==hu_nev:
+            return "/"+PFX+"/lecke/"+l["fajl"] if PFX else "/lecke/"+l["fajl"]
+    return u
+
+def news_item(it, datum, tipus=None):
+    auto = ' auto' if tipus=='automatikus' else ''
+    u=it["url"]
+    if u.startswith('/lecke/'):
+        _m=re.match(r'/lecke/(m\d+l\d+)',u)
+        if _m:
+            u=URL_TERKEP.get(_m.group(1),u)
+            if LANG!="hu" and URL_TERKEP_HU:
+                u=URL_TERKEP_HU.get(_m.group(1),u)
+    return ('<article class="news-item'+auto+'" data-kat="'+esc(it["kat"])+'"><div class="news-fej">'
+      '<span class="badge badge-kat">'+esc(it["kat"])+'</span><span class="news-forras">'+esc(it["forras"])+'</span></div>'
+      '<h3 class="news-cim"><a href="'+fmt(it.get("helyi_url",lecke_url_hu2nyelv(it["url"]) if it["url"].startswith("/lecke") else it["url"]))+'" >'+esc(it["cim"])+'</a></h3>'
+      '<p class="news-osszefoglalas">'+esc(it.get("osszefoglalas") or it.get("osszefoglalat",""))+'</p></article>')
+
+def tool_card(t):
+    return ('<a class="card tool-card" href="'+esc(t["link"])+'" rel="noopener sponsored" target="_blank">'
+      '<span class="card-katsor"><span class="badge badge-kat">'+esc(t["kat"])+'</span><span class="badge">'+esc(t["ar"])+'</span></span>'
+      '<h3 class="card-cim">'+esc(t["nev"])+' <span class="tool-gyarto">· '+esc(t["gyarto"])+'</span></h3>'
+      '<p class="card-leiras">'+esc(t["mit"])+'</p>'
+      '<span class="card-nyil">Az eszköz megnyitása →</span></a>')
+
+def leader_card(l):
+    linkek = " · ".join('<a href="'+esc(u)+'" rel="noopener" target="_blank">'+esc(c)+'</a>' for c,u in l["linkek"])
+    return ('<article class="card leader-card"><h3 class="card-cim">'+esc(l["nev"])+'</h3>'
+      '<p class="leader-szerep">'+esc(l["szerep"])+'</p><p class="card-leiras">'+esc(l["miert"])+'</p>'
+      '<p class="leader-linkek">'+linkek+'</p></article>')
+
+# ---------------------------------------------------------------- oldal-váz
+NAV = (
+ '<nav class="nav" aria-label="Fő navigáció"><div class="wrap nav-sor">'
+ '<a class="logo" href="/">Kimi<span class="logo-mi">mi</span>t&nbsp;tud?</a>'
+ '<button class="nav-nyit" aria-expanded="false" aria-label="Menü megnyitása"><span></span><span></span><span></span></button>'
+ '<div class="nav-linkek" id="nav-linkek">'
+ '<a href="/tananyag/">Tananyag</a><a href="/teszt/">Tudáspróba</a><a href="/hirek/">Hírek</a><a href="/eszkozok/">Eszköztár</a>'
+ '<a href="/vezetok/">Vezetők</a><a href="/fogalmak/">Fogalmak</a><a href="/olvasnavalo/">Olvasnivaló <span data-olvasnavalo-szam></span></a><a href="/premium/">Kimit+</a></div>'
+ '<div class="nav-akciok"><button class="kereso-nyit" type="button" aria-label="Keresés (Ctrl+K)"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span>Keresés</span></button>'
+ '<button class="tema-valt" type="button" aria-label="Világos/sötét téma"><svg class="ikon-nap" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="ikon-hold" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3 7 7 0 0021 12.8z"/></svg></button>'
+ '<a class="btn btn-primary btn-sm" href="/hirlevel/">Hírlevél</a></div></div></nav>')
+
+FOOTER = (
+ '<footer class="footer"><div class="wrap footer-racs">'
+ '<div><a class="logo" href="/">Kimi<span class="logo-mi">mi</span>t&nbsp;tud?</a>'
+ '<p class="footer-szoveg">A magyar MI-magazin és tanulóplatform: napi hírösszefoglaló, gyakorlatias MI-mini-MBA, korosztályhoz igazítva.</p></div>'
+ '<div><h3>Tanulás</h3><a href="/tananyag/">MI-mini-MBA</a><a href="/fogalmak/">Fogalomtár</a><a href="/eszkozok/">Eszköztár</a><a href="/vezetok/">Vezetők</a></div>'
+ '<div><H3 class="footer-cim">Közösség</H3><a href="/hirek/">Napi hírek</a><a href="/hirlevel/">Hírlevél</a><a href="/premium/">Kimit+</a><a href="/rolunk/">Rólunk</a></div>'
+ '<div><h3>Üzlet</h3><a href="/mediaajanlat/">Médiakínálat</a><a href="/premium/">Előfizetés</a><a href="/adatvedelem/">Adatvédelem</a></div></div>'
+ '<div class="wrap footer-alj"><span>© '+str(datetime.date.today().year)+' Kimit tud? · Minden tartalom szerkesztett, forrásmegadással.</span>'
+ '<span>Partnerlinkek: a bennük szereplő jelölések nem a szerkesztőség véleményétől függetlenül kerülnek ki.</span></div></footer>')
+
+def L(t):
+    if LANG=="hu": return t
+    return i18n.chrome(t,LANG) or i18n.fordit(t,LANG)
+
+def i18n_prefixal(htmlsz):
+    """HU-n kívül minden belső /-kezdetű hivatkozás kap nyelvi előtagot (/assets kivétel)."""
+    if LANG=="hu" or not PFX: return htmlsz
+    def csere(m):
+        elotag, ut=m.group(1), m.group(2)
+        if ut.startswith("assets/") or ut.startswith("en/") or ut.startswith("de/") or ut.startswith("mailto") or ut.startswith("#"): return m.group(0)
+        return elotag+"/"+PFX+"/"+ut
+    htmlsz=re.sub(r'(href="|src="|action=")/([^/][^"]*)', csere, htmlsz)
+    for hu,(en,de) in i18n.STR.items():
+        for elotag,vegzet in ((">","<"),(">", "</a>"),(">", "</span>"),(">", "&#160;</span>")):
+            if LANG=="en" and hu in htmlsz:
+                htmlsz=htmlsz.replace(elotag+hu+vegzet, ">"+en+vegzet)
+            if LANG=="de" and hu in htmlsz:
+                htmlsz=htmlsz.replace(elotag+hu+vegzet, ">"+de+vegzet)
+    for hu,(en,de) in i18n.TAG_CIMEK.items():
+        if LANG=="en" and hu in htmlsz: htmlsz=htmlsz.replace(hu, en)
+        if LANG=="de" and hu in htmlsz: htmlsz=htmlsz.replace(hu, de)
+    return htmlsz
+
+def nav_sav():
+    return NAV
+
+def page(fajl, cim, leiras, body, akt=None, og=None):
+    akt = akt or []
+    nav = NAV
+    for a in akt: nav = nav.replace('href="/'+a+'"','href="/'+a+'" data-akt="1"')
+    leiras = leiras or META["leiras"]
+    if LANG!="hu":
+        cim=i18n.fordit(cim,LANG); leiras=i18n.fordit(leiras,LANG)
+    htmlout = ('<!DOCTYPE html>\n<html lang="'+LANG+'" data-tema="vilagos">\n<head>\n<meta charset="utf-8">\n'
+      '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+      '<title>'+esc(cim)+' — Kimit tud?</title>\n'
+      '<meta name="description" content="'+esc(leiras)+'">\n'
+      '<meta property="og:title" content="'+esc(cim)+'">\n<meta property="og:description" content="'+esc(leiras)+'">\n'
+      '<meta property="og:type" content="website">\n<meta property="og:locale" content="hu_HU">\n'
+      '<meta name="theme-color" content="#1C1917">\n'
+      '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 64 64\'%3E%3Crect width=\'64\' height=\'64\' rx=\'14\' fill=\'%231C1917\'/%3E%3Ctext x=\'32\' y=\'42\' font-family=\'Georgia,serif\' font-size=\'30\' fill=\'%23D9A521\' text-anchor=\'middle\'%3EMI%3C/text%3E%3C/svg%3E">\n'
+      '<link rel="alternate" type="application/rss+xml" title="Kimit tud? — napi MI-hírek" href="/kimit-tud.xml">\n'
+      '<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
+      '<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">\n'
+      '<link rel="stylesheet" href="/assets/kimit.css">\n'
+      '<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Kimit tud?","url":"https://kimittud.com/","inLanguage":"hu-HU"}</script>\n'
+      '</head>\n<body>\n<a class="skip" href="#tartalom">Ugrás a tartalomra</a>\n'+ticker()+nav_sav()+
+      '<main id="tartalom">'+body+'</main>'+FOOTER+
+      '<div class="kereso-reteg" data-kereso hidden><div class="kereso-box" role="dialog" aria-modal="true" aria-label="Keresés">'
+      '<input class="kereso-mezo" type="search" placeholder="Keresés: leckék, fogalmak, hírek…" aria-label="Keresés">'
+      '<div class="kereso-eredmeny" role="listbox"></div></div></div>\n'
+      '<script src="/assets/kimit.js" defer></script>\n</body>\n</html>')
+    return i18n_prefixal(htmlout)
+
+# ---------------------------------------------------------------- oldalak
+def build_index():
+    mgrid = "".join(module_card(m) for m in MODULES)
+    mai = SEED_DIGESTS[0]
+    hirek = "".join('<div class="news-kivonat">'+news_item(it, mai["datum"])+'</div>' for it in mai["tetelek"][:4])
+    leaders = "".join(leader_card(l) for l in LEADERS[:4])
+    tools = "".join(tool_card(t) for t in TOOLS[:6])
+    hero = ('<section class="hero"><div class="wrap hero-sor">'
+      '<p class="hero-cimke">MI-magazin és tanulóplatform · magyarul</p>'
+      '<h1 class="hero-cim">Mindent, amit az <em>MI</em> tud — és amit <em>neked</em> kell tudnod.</h1>'
+      '<p class="hero-leiras">Napi válogatott hírek magyarul, egy nyolcmodulos MI-mini-MBA, korosztályra szűrt tananyag és eszköztár. Reggeltől estig: tudd, mit tud a gép — és mire vigyázz vele.</p>'
+      '<div class="hero-akciok"><a class="btn btn-primary" href="/tananyag/">Elkezdem az MI-mini-MBA-t</a>'
+      '<a class="btn btn-ghost" href="/hirek/">Mai MI-hírek</a></div>'
+      '<p class="hero-megjegyzes">Ingyenes · nincs regisztráció · magyar nyelven</p></div></section>')
+    body = hero + age_bar() + (
+      folytatas_kartya() + napi_kviz() + (
+      '<section class="szakasz"><div class="wrap">'
+      '<h2>Mai MI-kiadás <span class="szakasz-megj">'+hu_date(mai["datum"])+' · '+weekday_hu(mai["datum"])+'</span></h2>'
+      '<div class="news-racs">'+hirek+'</div>'
+      '<p class="szakasz-labl"><a href="/hirek/">Összes hír és archívum →</a></p>'+sponsor_slot("Főoldal · hír-kivonat")+'</div></section>') + napi_tortenelem() + (
+      '<section class="szakasz szakasz-kozep"><div class="wrap">'
+      '<h2>Az MI-mini-MBA: nyolc modul, a nulláról a gyakorlatig</h2>'
+      '<p class="szakasz-leiras">Nem szaladcímek, hanem tananyag: minden modul leckékből, gyorstesztből és „próbáld ki” feladatokból áll. Állítsd be a korosztályod, és indulás.</p>'
+      '<div class="kartya-racs">'+mgrid+'</div></div></section>') + (
+      '<section class="szakasz"><div class="wrap">'
+      '<h2>Akitől érdemes tanulni: a MI-térkép vezetői</h2>'
+      '<div class="kartya-racs kartya-4">'+leaders+'</div>'
+      '<p class="szakasz-labl"><a href="/vezetok/">Összes vezető és forrás →</a></p></div></section>') + (
+      '<section class="szakasz szakasz-kozep"><div class="wrap">'
+      '<h2>Eszköztár: mit, mire, mennyiért?</h2>'
+      '<div class="kartya-racs kartya-3">'+tools+'</div>'
+      '<p class="szakasz-labl"><a href="/eszkozok/">Teljes eszköztár →</a></p></div></section>') + (
+      '<section class="szakasz hirlevel-sav"><div class="wrap hirlevel-sor">'
+      '<h2>Kapd meg reggelente: a mai MI-kiadás a hírfeledbe</h2>'
+      '<p>Egy levél, amit tényleg elolvasol: a nap 6 legfontosabb MI-híre magyarul, kétperces összefoglalóval. Ingyenes, leiratkozhatsz bármikor.</p>'
+      '<form class="hirlevel-urlap" action="https://buttondown.email/kimittud" method="post">'
+      '<label class="vizualis-rejtett" for="nl-email">E-mail-cím</label>'
+      '<input id="nl-email" name="email" type="email" required placeholder="nev@pelda.hu">'
+      '<button class="btn btn-primary" type="submit">Feliratkozom</button></form>'
+      '<p class="uj-sor">Ígértünk: nincs spam, hetente legfeljebb öt levél, és a leiratkozás egy kattintás.</p></div></section>'))
+    return page("index.html", "Kimit tud? — MI-magazin és tanulóplatform magyarul", META["leiras"], body, akt=[""])
+
+def build_tananyag():
+    modulok = "".join(module_card(m) for m in MODULES)
+    osszes = ""
+    for m in MODULES:
+        lecke = "".join(lesson_card(l, m) for l in LESSONS if l["mid"]==m["id"])
+        osszes += ('<section class="szakasz szakasz-kicsi" id="'+m["id"]+'"><div class="wrap">'
+          '<h2>'+esc(m["cim"])+'</h2><p class="szakasz-leiras">'+esc(m["rovid"])+'</p>'
+          '<div class="kartya-racs">'+lecke+'</div></div></section>')
+    body = ('<section class="hero hero-kicsi"><div class="wrap">'
+      '<p class="hero-cimke">MI-mini-MBA</p><h1 class="hero-cim hero-kicsi-cim">A tananyag: nyolc modul, '+str(len(LESSONS))+' lecke</h1>'
+      '<p class="hero-leiras">Minden lecke 5–8 perc, gyakorlati feladatokkal és gyorstesztel. Állítsd be a korosztályodat — a lista csak azt mutatja, ami neked való.</p>'
+      '</div></section>') + age_bar() + (
+      '<section class="szakasz szakasz-kozep"><div class="wrap"><h2>Modulok</h2>'
+      '<div class="kartya-racs">'+modulok+'</div></div></section>') + osszes
+    return page("tananyag/index.html","MI-mini-MBA — a teljes tananyag","Nyolc modulos, gyakorlatias MI-tananyag magyarul: leckék, gyorsteszt, korosztály-szűrővel.", body, akt=["tananyag"])
+
+def build_module(m, mod_leckek):
+    lecke = "".join(lesson_card(l, m) for l in mod_leckek)
+    body = ('<section class="hero hero-kicsi"><div class="wrap">'
+      '<p class="hero-cimke">Modul · '+esc(m["szint"])+'</p><h1 class="hero-cim hero-kicsi-cim">'+esc(m["cim"])+'</h1>'
+      '<p class="hero-leiras">'+esc(m["rovid"])+'</p></div></section>') + age_bar() + (
+      '<section class="szakasz"><div class="wrap"><h2>Leckék ('+str(len(mod_leckek))+' db)</h2>'
+      '<div class="kartya-racs">'+lecke+'</div>'
+      '<p class="szakasz-labl"><a href="/tananyag/">← Vissza a tananyaghoz</a></p></div></section>')
+    return page("tananyag/"+m["id"]+"/index.html", m["cim"]+" — MI-mini-MBA", m["rovid"], body, akt=["tananyag"])
+
+def build_lesson(l, m, elozo, kovetkezo):
+    torzs=""
+    for kind,text in l["torzs"]:
+        if kind=="p": torzs+="<p>"+fogalom_kotesek(esc(text))+"</p>"
+        elif kind=="h3": torzs+="<h3>"+esc(text)+"</h3>"
+        elif kind=="ul":
+            torzs+="<ul>"+"".join("<li>"+esc(x)+"</li>" for x in text.split("|"))+"</ul>"
+    quiz=""
+    for i,q in enumerate(l["quiz"]):
+        opc = "".join('<label class="quiz-opcio"><input type="radio" name="q'+str(i)+'" value="'+str(j)+'"><span>'+esc(o)+'</span></label>' for j,o in enumerate(q["o"]))
+        quiz += ('<div class="quiz-kerdes" data-v="'+str(q["v"])+'"><h4>'+esc(q["k"])+'</h4>'+opc+
+          '<p class="quiz-eredmeny" role="status"></p></div>')
+    proba = "".join("<li>"+esc(x)+"</li>" for x in l["proba"])
+    kor = " · ".join(l["ages"])
+    nav_lecke = ('<nav class="lecke-navi" aria-label="Leckék"><a href="/tananyag/'+m["id"]+'/">← '+esc(m["cim"])+'</a>'
+      + ('<a href="/lecke/'+elozo["fajl"]+'">← Előző</a>' if elozo else '')
+      + ('<a href="/lecke/'+kovetkezo["fajl"]+'">Következő →</a>' if kovetkezo else '') + '</nav>')
+    body = ('<article class="lecke"><header class="lecke-fej"><div class="wrap">'
+      '<p class="hero-cimke">'+esc(m["cim"])+'</p><h1 class="lecke-cim">'+esc(l["cim"])+'</h1>'
+      '<p class="lecke-meta">'+badge_szint(l["szint"])+'<span class="badge">'+str(l["percb"])+' perc olvasás</span><span class="badge">'+esc(kor)+' korosztály</span></p></div></header>'
+      '<div class="wrap lecke-grid"><div class="lecke-torzs">'
+      '<p class="lecke-rovid">'+esc(l["rovid"])+'</p>'+lecke_eszkozok(l)+torzs+
+      '<aside class="kulcsgondolat"><strong>Kulcsgondolat</strong><p>'+esc(l["kulcsgondolat"])+'</p></aside>'
+      '<h3>Próbáld ki ma</h3><ol class="proba-lista">'+proba+'</ol>'
+      '<section class="gyorsteszt"><h3>Gyorsteszt</h3>'+quiz+
+      '<p class="gyorsteszt-eredmeny" role="status"></p></section>'
+      '<div class="lecke-kesz"><button class="btn btn-primary kesz-gomb" data-lesson="'+l["id"]+'" type="button">Megcsináltam ✓</button>'
+      '<span class="kesz-uzenet" role="status"></span></div>'
+      '</div><aside class="lecke-oldal"><div class="lecke-oldal-box"><h3>Ez a lecke a mini-MBA része</h3>'
+      '<p><a href="/tananyag/'+m["id"]+'/">'+esc(m["cim"])+'</a></p>'
+      '<p class="kicsi">Korosztály: '+esc(kor)+'</p>'
+      '<p class="kicsi">Tipp: minden lecke végén van gyorsteszt — az tartja fejedben.</p></div>'+sponsor_slot("Lecke · oldalsáv")+'</aside></div>'
+      '<div class="wrap">'+nav_lecke+'</div></article>'
+      + '<script type="application/ld+json">'+json.dumps({"@context":"https://schema.org","@type":"LearningResource","name":l["cim"],"description":l["rovid"],"inLanguage":"hu-HU","learningResourceType":"Lesson","timeRequired":"PT"+str(l["percb"])+"M","educationalLevel":l["szint"],"url":META["domen"]+"/lecke/"+l["fajl"]}, ensure_ascii=False)+'</script>')
+    return page("lecke/"+l["fajl"], l["cim"]+" — MI-mini-MBA lecke", l["rovid"], body, akt=["tananyag"])
+
+def build_hirek():
+    dig = ""
+    for d in digests_osszes():
+        tetelek = "".join('<div class="news-kivonat">'+news_item(it, d["datum"], d.get("forras_tipus"))+'</div>' for it in d["tetelek"])
+        dig += ('<section class="szakasz" id="h'+d["datum"]+'"><div class="wrap">'
+          '<h2>'+hu_date(d["datum"])+' · '+weekday_hu(d["datum"])+' <span class="szakasz-megj">'+esc(d.get("forras_tipus","szerkesztői")=="automatikus" and "automatikus + gépi fordítású" or "szerkesztői kiadás")+'</span></h2>'
+          '<div class="news-racs">'+tetelek+'</div></div></section>')
+    katsor = sorted({it["kat"] for d in digests_osszes() for it in d["tetelek"]})
+    chipek = ''.join('<button class="kat-cimke" data-katszuro="'+esc(k)+'" type="button">'+esc(k)+'</button>' for k in katsor)
+    body = ('<section class="hero hero-kicsi"><div class="wrap">'
+      '<p class="hero-cimke">Napi hírkiadás</p><h1 class="hero-cim hero-kicsi-cim">Mai MI-hírek magyarul</h1>'
+      '<p class="hero-leiras">Naponta a hat legfontosabb MI-tétel magyar összefoglalóval, forrásmegadással. Az élő frissítés automatikusan pótolja a legújabbakat.</p></div></section>') + dig + (
+      '<section class="szakasz szakasz-kozep"><div class="wrap"><h2>Élő frissítés</h2>'
+      '<p class="szakasz-leiras">A böngésződ most is megkísérli élőben letölteni és lefordítani a legfrissebb nemzetközi híreket — ha a hálózat engedi.</p>'
+      '<div class="news-racs" data-elevo-hirek aria-live="polite"><p class="kicsi">Betöltés…</p></div></div></section>')
+    return page("hirek/index.html","Napi MI-hírek magyarul","Naponta hat MI-tétel magyar összefoglalóval, forrásmegadással.", body, akt=["hirek"])
+
+def build_digest(d):
+    tetelek = "".join(news_item(it, d["datum"], d.get("forras_tipus")) for it in d["tetelek"])
+    body = ('<section class="hero hero-kicsi"><div class="wrap">'
+      '<p class="hero-cimke">Hírkiadás · '+hu_date(d["datum"])+' · '+weekday_hu(d["datum"])+' · '+esc(d.get('forras_tipus','szerkesztői'))+'</p>'
+      '<h1 class="hero-cim hero-kicsi-cim">'+esc(d["cim"])+'</h1></div></section>'
+      '<section class="szakasz"><div class="wrap news-racs">'+tetelek+'</div></section>'
+      '<section class="szakasz szakasz-kicsi"><div class="wrap"><p class="szakasz-labl"><a href="/hirek/">← Összes hírkiadás</a></p></div></section>')
+    return page("hirek/"+d["datum"]+".html", d["cim"], "A nap MI-hírei magyar összefoglalóval.", body, akt=["hirek"])
+
+def build_helyi_cikk(d, it):
+    """Teljes magyar cikkoldal a digest tételből — forrásmegjelöléssel a végén."""
+    torzs = "".join("<p>"+esc(p)+"</p>" for p in it.get("torzs",[]))
+    if not torzs:
+        torzs = "<p>"+esc(it.get("osszefoglalas") or it.get("osszefoglalat",""))+"</p>"
+    u=it.get("url","")
+    kulsos = not u.startswith('/')
+    cikk_slug=slugify(it["cim"])[:80].rstrip("-")
+    body = ('<article class="lecke"><header class="lecke-fej"><div class="wrap">'
+      '<p class="hero-cimke">Hír · '+hu_date(d["datum"])+'</p>'
+      '<h1 class="lecke-cim">'+esc(it["cim"])+'</h1>'
+      '<p class="lecke-meta"><span class="badge badge-kat">'+esc(it["kat"])+'</span>'
+      '<span class="news-forras">Forrás: '+('<a href="'+esc(u)+'" rel="noopener" target="_blank">'+esc(it["forras"])+'</a>' if kulsos else '<strong>'+esc(it["forras"])+'</strong>')+'</span></p></div></header>'
+      '<div class="wrap lecke-grid"><div class="lecke-torzs">'
+      '<p class="lecke-rovid">'+esc(it.get("osszefoglalas") or it.get("osszefoglalat",""))+'</p>'
+      + torzs +
+      '<aside class="kulcsgondolat"><strong>Forrás és jog</strong><p>A cikk a Kimit tud? szerkesztésében, magyarul. Az eredeti: '+('<a href="'+esc(u)+'" rel="noopener" target="_blank">'+esc(it["forras"])+'</a>' if kulsos else '<strong>'+esc(it["forras"])+'</strong>')+' — a jogok a kiadóé.</p></aside>'
+      '<p class="szakasz-labl"><a href="/hirek/">← Vissza a hírekhez</a></p>'
+      '</div><aside class="lecke-oldal"><div class="lecke-oldal-box"><h3>Kapcsolódó</h3>'
+      '<p class="kicsi">A témához kapcsolódó leckék a tananyagban találhatók.</p></div>'+sponsor_slot("Hírcikk · oldalsáv")+'</aside></div>'
+      '</article>')
+    return page("hirek/"+d["datum"]+"/"+cikk_slug+".html", it["cim"]+" — Kimit tud?", it.get("osszefoglalas",""), body, akt=["hirek"])
+
+def build_helyi_cikk(d, it):
+    """Teljes magyar cikkoldal a digest tételből — forrásmegjelöléssel a végén."""
+    torzs = "".join("<p>"+esc(p)+"</p>" for p in it.get("torzs",[]))
+    if not torzs:
+        torzs = "<p>"+esc(it.get("osszefoglalas") or it.get("osszefoglalat",""))+"</p>"
+    u=it.get("url","")
+    kulsos = not u.startswith('/')
+    cikk_slug=slugify(it["cim"])[:80].rstrip("-")
+    body = ('<article class="lecke"><header class="lecke-fej"><div class="wrap">'
+      '<p class="hero-cimke">Hír · '+hu_date(d["datum"])+'</p>'
+      '<h1 class="lecke-cim">'+esc(it["cim"])+'</h1>'
+      '<p class="lecke-meta"><span class="badge badge-kat">'+esc(it["kat"])+'</span>'
+      '<span class="news-forras">Forrás: '+('<a href="'+esc(u)+'" rel="noopener" target="_blank">'+esc(it["forras"])+'</a>' if kulsos else '<strong>'+esc(it["forras"])+'</strong>')+'</span></p></div></header>'
+      '<div class="wrap lecke-grid"><div class="lecke-torzs">'
+      '<p class="lecke-rovid">'+esc(it.get("osszefoglalas") or it.get("osszefoglalat",""))+'</p>'
+      + torzs +
+      '<aside class="kulcsgondolat"><strong>Forrás és jog</strong><p>A cikk a Kimit tud? szerkesztésében, magyarul. Az eredeti: '+('<a href="'+esc(u)+'" rel="noopener" target="_blank">'+esc(it["forras"])+'</a>' if kulsos else '<strong>'+esc(it["forras"])+'</strong>')+' — a jogok a kiadóé.</p></aside>'
+      '<p class="szakasz-labl"><a href="/hirek/">← Vissza a hírekhez</a></p>'
+      '</div><aside class="lecke-oldal"><div class="lecke-oldal-box"><h3>Kapcsolódó</h3>'
+      '<p class="kicsi">A témához kapcsolódó leckék a tananyagban találhatók.</p></div>'+sponsor_slot("Hírcikk · oldalsáv")+'</aside></div>'
+      '</article>')
+    return page("hirek/"+d["datum"]+"/"+cikk_slug+".html", it["cim"]+" — Kimit tud?", it.get("osszefoglalas",""), body, akt=["hirek"])
+
+def build_eszkozok():
+    kartyak = "".join(tool_card(t) for t in TOOLS)
+    body = ('<section class="hero hero-kicsi"><div class="wrap">'
+      '<p class="hero-cimke">Eszköztár</p><h1 class="hero-cim hero-kicsi-cim">Melyik MI-eszköz mire jó — és mennyibe kerül?</h1>'
+      '<p class="hero-leiras">Válogatott eszközök kategorizálva, árjelzéssel. Az árak változhatnak — döntés előtt nézd meg a gyártó oldalán.</p></div></section>'
+      + eszkosz_wizard() + '<section class="szakasz"><div class="wrap"><div class="kartya-racs kartya-3">'+kartyak+'</div>'
+      '<p class="kicsi" style="margin-top:2rem">Néhány link partnerlink: ezzel tartjuk fenn az ingyenes tartalmat. Ez nem módosítja az árakat.</p></div></section>')
+    return page("eszkozok/index.html","MI-eszköztár — melyik eszköz mire jó?","Válogatott MI-eszközök kategorizálva, árjelzéssel.", body, akt=["eszkozok"])
+
+def build_vezetok():
+    kartyak = "".join(leader_card(l) for l in LEADERS)
+    body = ('<section class="hero hero-kicsi"><div class="wrap">'
+      '<p class="hero-cimke">Vezetők és gondolkodók</p><h1 class="hero-cim hero-kicsi-cim">Kit érdemes követni — és miért?</h1>'
+      '<p class="hero-leiras">A világ MI-térképének tizenhárom alakja: ipar, kutatás, oktatás, etika. Nekik a híreik jönnek a napi kiadásban is.</p></div></section>'
+      '<section class="szakasz"><div class="wrap"><div class="kartya-racs kartya-3">'+kartyak+'</div></div></section>')
+    return page("vezetok/index.html","MI-vezetők és gondolkodók — kit érdemes követni?","A világ MI-térképének tizenhárom alakja.", body, akt=["vezetok"])
+
+def build_fogalmak():
+    sorok = "".join('<div class="foglalom-sor" id="'+slugify(k)+'"><dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd></div>' for k,v in GLOSSARY)
+    body = ('<section class="hero hero-kicsi"><div class="wrap">'
+      '<p class="hero-cimke">Fogalomtár</p><h1 class="hero-cim hero-kicsi-cim">MI-fogalmak, közérthetően</h1>'
+      '<p class="hero-leiras">Amikor egy leckében egy kifejezés nem világos, itt a helye. A fogalmak a leckékben is kiemelve vannak.</p></div></section>'
+      '<section class="szakasz"><div class="wrap"><dl class="foglalom-lista">'+sorok+'</dl></div></section>')
+    return page("fogalmak/index.html","MI-fogalomtár — közérthetően","MI-fogalmak magyar magyarázattal.", body, akt=["fogalmak"])
+
+def build_premium():
+    body = ('<section class="hero"><div class="wrap hero-sor">'
+      '<p class="hero-cimke">Kimit+ · előfizetés</p><h1 class="hero-cim">A napi kiadásból több: <em>Kimit+</em></h1>'
+      '<p class="hero-leiras">Ami az ingyenesben jön: a napi hat tétel és a teljes mini-MBA. Ami a Kimit+ban jön: a mélyanyag, a gyakorlás, a közösség és az élő kérdés-válasz.</p>'
+      '<div class="hero-akciok"><a class="btn btn-primary" href="/hirlevel/">Még csak hírlevelet kérek</a></div></div></section>'
+      '<section class="szakasz"><div class="wrap"><h2>Csomagok</h2><div class="kartya-racs kartya-3">'
+      + '<article class="card ar-card"><h3 class="card-cim">Ingyenes</h3><p class="ar-ar">0 Ft</p><ul class="ar-lista">'
+        '<li>Napi hat MI-tétel magyarul</li><li>A teljes MI-mini-MBA</li><li>Fogalomtár, eszköztár</li></ul>'
+        '<a class="btn btn-ghost" href="/hirlevel/">Hírlelvél-feliratkozás</a></article>'
+      + '<article class="card ar-card ar-card-kiemelt"><span class="ar-jelzes">Ajánlott</span><h3 class="card-cim">Kimit+</h3><p class="ar-ar">2 990 Ft <span class="kicsi">/ hó</span> · vagy 24 900 Ft <span class="kicsi">/ év</span></p><ul class="ar-lista">'
+        '<li>Minden, ami az ingyenesben</li><li>Heti mélyanyag: egy téma alaposan</li><li>Lecke-jegyzetek és PDF-összefoglalók</li><li>Havi élő kérdés-válasz</li><li>Korai hozzáférés új modulokhoz</li></ul>'
+        '<a class="btn btn-primary" href="#" data-hamarosan>Korai hozzáférést kérek</a></article>'
+      + '<article class="card ar-card"><h3 class="card-cim">Céges</h3><p class="ar-ar">Egyeztetés alapján</p><ul class="ar-lista">'
+        '<li>Cégméretű MI-képzés (munkaidőben)</li><li>Saját folyamatokra szabott anyag</li><li>Szponzorálás és egyedi kiadások</li></ul>'
+        '<a class="btn btn-ghost" href="mailto:ceges@kimittud.example">Kérek ajánlatot</a></article>'
+      + '</div></div></section>')
+    return page("premium/index.html","Kimit+ — az MI-tanulás előfizetése","Kimit+: mélyanyag, jegyzetek, élő Q&A. 2 990 Ft/hó vagy 24 900 Ft/év.", body, akt=["premium"])
+
+def build_hirlevel():
+    body = ('<section class="hero"><div class="wrap hero-sor">'
+      '<p class="hero-cimke">Hírlevél</p><h1 class="hero-cim">A mai MI-kiadás, <em>reggelente a fiókodban</em></h1>'
+      '<p class="hero-leiras">Egy levél, két perc: a nap hat MI-tétele magyar összefoglalóval. Ingyenes, és a leiratkozás egy kattintás.</p></div></section>'
+      '<section class="szakasz"><div class="wrap"><form class="hirlevel-urlap hirlevel-nagy" action="https://buttondown.email/kimittud" method="post">'
+      '<label class="vizualis-rejtett" for="nl2">E-mail-cím</label>'
+      '<input id="nl2" name="email" type="email" required placeholder="nev@pelda.hu">'
+      '<button class="btn btn-primary" type="submit">Feliratkozom</button></form>'
+      '<ul class="ar-lista"><li>Napi hat tétel, magyarul</li><li>Heti egy mélyanyag-kivonat</li><li>Nincs spam, nincs adateladás</li></ul></div></section>')
+    return page("hirlevel/index.html","Hírlevél — a mai MI-kiadás reggelente","Ingyenes napi MI-hírlevél magyarul.", body, akt=["hirlevel"])
+
+def build_mediaajanlat():
+    body = ('<section class="hero hero-kicsi"><div class="wrap">'
+      '<p class="hero-cimke">Médiakínálat</p><h1 class="hero-cim hero-kicsi-cim">Hirdess ott, ahol a magyar MI-tanulók minden nap járnak</h1>'
+      '<p class="hero-leiras">Napi hírkiadás, tananyag és eszköztár — egy közösség, ami naponta visszatér. Helyek és árak lent.</p></div></section>'
+      '<section class="szakasz"><div class="wrap"><h2>Helyek és árak (induló lista)</h2>'
+      '<table class="ar-tabla"><thead><tr><th>Hely</th><th>Formátum</th><th>Ár</th></tr></thead><tbody>'
+      '<tr><td>Főoldal</td><td>Szponzorált kártya, napi</td><td>120 000 Ft / hét</td></tr>'
+      '<tr><td>Napi hírkiadás</td><td>Egy szponzor a kiadás tetején</td><td>60 000 Ft / kiadás</td></tr>'
+      '<tr><td>Leckék oldalsávja</td><td>Szöveges hirdetés</td><td>40 000 Ft / hét</td></tr>'
+      '<tr><td>Eszköztár</td><td>Kiemelt eszköz-kártya</td><td>80 000 Ft / hónap</td></tr>'
+      '<tr><td>Hírlevél</td><td>Szponzorált szekció</td><td>45 000 Ft / levél</td></tr></tbody></table>'
+      '<p class="kicsi">Az árak induló lista, induló közönséggel; a magyar piacon a banner-árak a Bitport 2026-os árlistájánál (330 000 Ft / hét) vannak — mi kisebb, célzott közönséggel indítunk.</p></div></section>'
+      '<section class="szakasz szakasz-kicsi"><div class="wrap"><h2>Kapcsolat</h2>'
+      '<p><a class="btn btn-primary" href="mailto:media@kimittud.example">Médiakérdés</a></p></div></section>')
+    return page("mediaajanlat/index.html","Médiakínálat — hirdetés a Kimit tud?-n","Hirdetési helyek és árak a magyar MI-közönséghez.", body, akt=["mediaajanlat"])
+
+def build_rolunk():
+    body = ('<section class="hero hero-kicsi"><div class="wrap">'
+      '<p class="hero-cimke">Rólunk</p><h1 class="hero-cim hero-kicsi-cim">Miért Kimit tud?</h1></div></section>'
+      '<section class="szakasz"><div class="wrap"><p>A név egy szójáték: a <strong>Kimit tud?</strong> úgy is olvasható, hogy <em>„K(i)mit tud?”</em> — és a <strong>MI</strong> a <em>mesterséges intelligencia</em> magyar rövidítése. Tehát: mit tud az MI? Ezt a kérdést kérjük el naponta, magyarul.</p>'
+      '<p>Nem hírgép vagyunk: minden kiadást emberi kéz válogat és foglalja össze, a nemzetközi forrásokkal együtt. A tananyagot pedagógiai célra építettük: leckék, gyakorlás, gyorsteszt — és korosztályra szűrhető tartalom.</p>'
+      '<p>Az oldalon néhány link partnerlink; ez tartja fenn az ingyenes tartalmat, és nem módosítja az árakat.</p></div></section>')
+    return page("rolunk/index.html","Rólunk — Kimit tud?","A Kimit tud? küldetése: magyar MI-tudás mindenki számára.", body, akt=["rolunk"])
+
+def build_adatvedelem():
+    body = ('<section class="hero hero-kicsi"><div class="wrap">'
+      '<p class="hero-cimke">Adatvédelem</p><h1 class="hero-cim hero-kicsi-cim">Adatkezelési tájékoztató</h1></div></section>'
+      '<section class="szakasz"><div class="wrap"><p>A Kimit tud? oldalán nincs kötelező regisztráció. A hírlevél-feliratkozásnál az e-mail-címet csak a hírlevél küldésére kezeljük, a leiratkozás egy kattintás. A korosztály-beállítás és a lecke-állapot kizárólag a saját böngésződben tárolódik (localStorage), nem kerül hozzánk.</p>'
+      '<p>A külső linkek (források, eszközök) a céges adatkezelésük alatt állnak; a partnerlinkek nem gyűjtenek több adatot, mint amennyi a normál oldal-látogatáshoz kell.</p>'
+      '<p>Adatkezelési kérdés: <a href="mailto:adatvedelem@kimittud.example">adatvedelem@kimittud.example</a></p></div></section>')
+    return page("adatvedelem/index.html","Adatkezelési tájékoztató","Adatkezelés a Kimit tud?-n: minimális, átlátható.", body)
+
+def build_404():
+    body = ('<section class="hero hero-kicsi"><div class="wrap">'
+      '<p class="hero-cimke">404</p><h1 class="hero-cim hero-kicsi-cim">Ez az oldal még nem tudja magát</h1>'
+      '<p class="hero-leiras">Nem baj: a MI is téved néha. Próbáld a főoldalt vagy a keresést.</p>'
+      '<div class="hero-akciok"><a class="btn btn-primary" href="/">Főoldal</a></div></div></section>')
+    return page("404.html","Nem találtuk az oldalt","Ez az oldal nem létezik — próbáld a főoldalt.", body)
+
+# ---------------------------------------------------------------- RSS / sitemap / keresés
+def build_rss(digests):
+    digests = digests_osszes()
+    items = ""
+    for d in digests:
+        for it in d["tetelek"]:
+            items += ('<item><title>'+esc(it["cim"])+'</title><link>'+esc(META["domen"]+PFX+"/hirek/"+d["datum"]+".html")+'</link><description>'+esc(it.get("osszefoglalas") or it.get("osszefoglalat",""))+'</description>'
+              '<pubDate>'+datetime.date.fromisoformat(d["datum"]).strftime("%a, %d %b %Y %H:%M:%S +0100")+'</pubDate></item>')
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Kimit tud? — napi MI-hírek</title>'
+      '<link>'+META["domen"]+PFX+'/</link><description>'+esc(META["leiras"])+'</description><language>hu-hu</language>'+items+'</channel></rss>')
+
+
+def eszkosz_wizard():
+    return ('<section class="szakasz szakasz-kozep" id="varazslo"><div class="wrap">'
+      '<h2>Melyik MI-eszköz nekem való?</h2><p class="szakasz-leiras">Három kérdés, és a lista a te céljaidra szűkül.</p>'
+      '<div class="varazslo" data-varazslo>'
+      '<div class="varazslo-lepes"><p class="varazslo-kerd">1. Mit akarsz elérni?</p>'
+      ''.join('<button class="age-pill varazslo-opcio" type="button" data-vk="cel" data-vj="'+c+'">'+c+'</button>' for c in ["Szövegeket írni és javítani","Kutatni és tájékozódni","Képet/videót alkotni","Folyamatokat automatizálni","Tanulni, jegyzetelni"]) +
+      '</div><div class="varazslo-lepes"><p class="varazslo-kerd">2. Mennyire vagy bátor?</p>'
+      ''.join('<button class="age-pill varazslo-opcio" type="button" data-vk="szint" data-vj="'+c+'">'+c+'</button>' for c in ["Kezdő vagyok","Haladó vagyok"]) +
+      '</div><div class="varazslo-lepes"><p class="varazslo-kerd">3. Mennyit költenél?</p>'
+      ''.join('<button class="age-pill varazslo-opcio" type="button" data-vk="ar" data-vj="'+c+'">'+c+'</button>' for c in ["Először ingyenes","Fizet is, ha jó"]) +
+      '</div><div class="varazslo-eredmeny" role="status" aria-live="polite"></div></div></div></section>')
+
+def build_teszt():
+    kerdek = ""
+    for i,q in enumerate(DIAGNOSTIC["kerdesek"]):
+        opc = "".join('<label class="quiz-opcio"><input type="radio" name="d'+str(i)+'" value="'+str(j)+'" data-mod="'+q["mod"]+'"><span>'+esc(o)+'</span></label>' for j,o in enumerate(q["o"]))
+        kerdek += '<div class="quiz-kerdes" data-diag data-v="'+str(q["v"])+'"><h4>'+str(i+1)+'. '+esc(q["k"])+'</h4>'+opc+'</div>'
+    modulok = "".join('<div class="diag-modul" data-mod="'+m["id"]+'" hidden><span>'+esc(m["cim"])+'</span><span class="diag-pont"></span></div>' for m in MODULES)
+    body = ('<section class="hero hero-kicsi"><div class="wrap">'
+      '<p class="hero-cimke">MI-tudáspróba</p><h1 class="hero-cim hero-kicsi-cim">'+esc(DIAGNOSTIC["cim"])+'</h1>'
+      '<p class="hero-leiras">'+esc(DIAGNOSTIC["leiras"])+'</p></div></section>'
+      '<section class="szakasz"><div class="wrap lecke-torzs">'+kerdek+
+      '<div class="diag-eredmeny" hidden><h3>Az eredményed</h3>'+modulok+
+      '<p class="diag-ajanlas">Javaslat: <a data-diag-ajanlas href="/tananyag/">—</a></p>'
+      '<p class="kicsi">Az eredmény csak a te böngésződben tárolódik.</p></div></div></section>')
+    return page("teszt/index.html","MI-tudáspróba — hol állsz most?",DIAGNOSTIC["leiras"], body)
+
+def build_hogyan():
+    sz = "".join('<h3>'+esc(c)+'</h3><p>'+esc(t)+'</p>' for c,t in MOTHOD["szakaszok"])
+    body = ('<section class="hero hero-kicsi"><div class="wrap">'
+      '<p class="hero-cimke">Transzparencia</p><h1 class="hero-cim hero-kicsi-cim">'+esc(MOTHOD["cim"])+'</h1>'
+      '<p class="hero-leiras">'+esc(MOTHOD["leiras"])+'</p></div></section>'
+      '<section class="szakasz"><div class="wrap lecke-torzs">'+sz+
+      '<p class="kicsi">Kérdésed a módszertanról: <a href="mailto:szerkesztoseg@kimittud.example">szerkesztoseg@kimittud.example</a></p></div></section>')
+    return page("hogyan-dolgozunk/index.html","Hogyan dolgozunk — Kimit tud? módszertan",MOTHOD["leiras"], body)
+
+def build_olvasnavalo():
+    body = ('<section class="hero hero-kicsi"><div class="wrap">'
+      '<p class="hero-cimke">Olvasnivaló</p><h1 class="hero-cim hero-kicsi-cim">A te listád</h1>'
+      '<p class="hero-leiras">A leckéknél az „Olvasnivalóra” gombbal mentett anyagok — csak a te böngésződben.</p></div></section>'
+      '<section class="szakasz"><div class="wrap"><div class="kartya-racs" data-olvasnavalo-lista>'
+      '<p class="kicsi">Még üres: nyisd meg bármelyik leckét, és nyomd meg az „Olvasnivalóra” gombot.</p></div></div></section>')
+    return page("olvasnavalo/index.html","Olvasnivaló — Kimit tud?","A mentett leckéid listája.", body)
+
+def fordit_adatok(lang):
+    """Tartalom-struktúrák gépi fordítása (diszkelve) — build-globálok újrakötése."""
+    import content_data as cd
+    gyors_mod=__import__("os").environ.get("KIMITTUD_GYORS")=="1"
+    gyujto=[]
+    def G(x):
+        if isinstance(x,str): gyujto.append(x)
+        elif isinstance(x,list):
+            for i in x: G(i)
+        elif isinstance(x,tuple):
+            for i in x: G(i)
+        elif isinstance(x,dict):
+            for v in x.values(): G(v)
+    for ds in (MODULES,LESSONS,LEADERS,TOOLS,FACTS,SEED_DIGESTS,[[k,v] for k,v in GLOSSARY],[DIAGNOSTIC,QUIZ_BANK]):
+        G(ds)
+    egyedi=list(dict.fromkeys([t for t in gyujto if t.strip()]))
+    if gyors_mod:
+        fordit={str(hash(t)):t for t in egyedi}
+    else:
+        fordit=i18n.fordit_tomeg(egyedi,lang)
+    print(" fordítandó:",len(egyedi),"kifejezés;",len(fordit),"friss fordítás")
+    ATUGROTT={"datum","url","link","id","mid","ages","percb","v","fajl","icona","tagok","kategoria"}
+    def T(x):
+        if isinstance(x,str):
+            if not x.strip(): return x
+            kulcs=str(hash(x))
+            return fordit.get(kulcs,x)
+        if isinstance(x,list): return [T(i) for i in x]
+        if isinstance(x,tuple): return tuple(T(i) for i in x)
+        if isinstance(x,dict): return {k:(v if k in ATUGROTT else T(v)) for k,v in x.items()}
+        return x
+    globals()["MODULES"]=[T(m) for m in MODULES_TARTALOM]
+    globals()["LESSONS"]=[T(l) for l in LESSONS_TARTALOM]
+    for m in MODULES: m["jelles"]=m.get("jelles","")
+    for l in LESSONS: l["fajl"]=l["id"]+"-"+slugify(l["cim"])[:80].rstrip("-")+".html"
+    globals()["LEADERS"]=[T(x) for x in LEADERS_TARTALOM]
+    globals()["TOOLS"]=[T(x) for x in TOOLS_TARTALOM]
+    globals()["GLOSSARY"]=[(T(k),T(v)) for k,v in GLOSSARY_TARTALOM]
+    globals()["FACTS"]=[T(x) for x in FACTS_TARTALOM]
+    globals()["SEED_DIGESTS"]=[T(x) for x in DIGESTS_TARTALOM]
+
+def main():
+    # Nyelvi őrásszer: a magyar szövegek automatikus lintje és javítása építés előtt.
+    try:
+        import automation.hu_lint as _hulint
+        _hulint.futtat_fix()
+    except Exception as _hhiba:
+        print("watchguard kihagyva:",_hhiba)
+    nyelvek=[("hu","",""),("en","en","English"),("de","de","Deutsch")]
+    # eredeti tartalom megőrzése a fordításhoz
+    globals()["MODULES_TARTALOM"]=list(MODULES); globals()["LESSONS_TARTALOM"]=list(LESSONS)
+    globals()["LEADERS_TARTALOM"]=list(LEADERS); globals()["TOOLS_TARTALOM"]=list(TOOLS)
+    globals()["GLOSSARY_TARTALOM"]=list(GLOSSARY); globals()["FACTS_TARTALOM"]=list(FACTS)
+    globals()["DIGESTS_TARTALOM"]=list(SEED_DIGESTS)
+    if len(sys.argv)>1 and sys.argv[1]=="--csak-hu": nyelvek=nyelvek[:1]
+    gyors_mod="KIMITTUD_GYORS" in __import__("os").environ
+    for lang,pfx,nev in nyelvek:
+        globals()["LANG"]=lang; globals()["PFX"]=pfx
+        if lang!="hu": fordit_adatok(lang)
+        else: globals()["MODULES"]=MODULES_TARTALOM; globals()["LESSONS"]=LESSONS_TARTALOM; globals()["LEADERS"]=LEADERS_TARTALOM; globals()["TOOLS"]=TOOLS_TARTALOM; globals()["GLOSSARY"]=GLOSSARY_TARTALOM; globals()["FACTS"]=FACTS_TARTALOM; globals()["SEED_DIGESTS"]=DIGESTS_TARTALOM
+        for l in LESSONS: l["fajl"]=l["id"]+"-"+slugify(l["cim"])[:80].rstrip("-")+".html"
+        globals()["URL_TERKEP"]={l["fajl"]:(pfx+"/lecke/"+l["fajl"]) for l in LESSONS}
+        globals()["URL_TERKEP_HU"]={l2["fajl"]:(pfx+"/lecke/"+l["fajl"]) for l,l2 in zip(LESSONS_TARTALOM,LESSONS) if l["id"]==l2["id"]}
+        globals()["URL_TERKEP_HU"]={l["fajl"]:(pfx+"/lecke/"+l2["fajl"]) for l,l2 in zip(LESSONS_TARTALOM,LESSONS) if l["id"]==l2["id"]}
+        epites(OUT/(pfx if pfx else ""))
+        print("nyelv kész:",lang)
+
+def epites(OUT):
+    if OUT.exists(): shutil.rmtree(OUT)
+    (OUT/"assets").mkdir(parents=True)
+    (OUT/"tananyag").mkdir(); (OUT/"lecke").mkdir(); (OUT/"hirek").mkdir()
+    (OUT/"eszkozok").mkdir(); (OUT/"vezetok").mkdir(); (OUT/"fogalmak").mkdir()
+    (OUT/"premium").mkdir(); (OUT/"hirlevel").mkdir(); (OUT/"mediaajanlat").mkdir()
+    (OUT/"rolunk").mkdir(); (OUT/"adatvedelem").mkdir()
+    # leckék: id+slug fájlnevek
+    by_mod = {m["id"]: [] for m in MODULES}
+    for i,l in enumerate(LESSONS):
+        l["fajl"] = l["id"]+"-"+slugify(l["cim"][:60])+".html"
+    for l in LESSONS:
+        l["fajl"] = l["id"]+"-"+slugify(l["cim"])[:80].rstrip("-")+".html"
+        by_mod[l["mid"]].append(l)
+    mod_index = {m["id"]: m for m in MODULES}
+    for i,m in enumerate(MODULES):
+        m["jelles"] = "M"+str(i+1)
+    # lapok
+    pages = []
+    pages.append(("index.html", build_index()))
+    pages.append(("tananyag/index.html", build_tananyag()))
+    for m in MODULES:
+        pages.append(("tananyag/"+m["id"]+"/index.html", build_module(m, by_mod[m["id"]])))
+    flat = []
+    for m in MODULES:
+        mod_leckek = by_mod[m["id"]]
+        for j,l in enumerate(mod_leckek):
+            elozo = mod_leckek[j-1] if j>0 else None
+            kovetkezo = mod_leckek[j+1] if j+1<len(mod_leckek) else None
+            flat.append(("lecke/"+l["fajl"], build_lesson(l, m, elozo, kovetkezo)))
+    pages += flat
+    pages.append(("hirek/index.html", build_hirek()))
+    for d in digests_osszes():
+        pages.append(("hirek/"+d["datum"]+".html", build_digest(d)))
+        for it in d["tetelek"]:
+            if it.get("torzs") or it.get("osszefoglalas"):
+                cikk_slug=slugify(it["cim"])[:80].rstrip("-")
+                pages.append(("hirek/"+d["datum"]+"/"+cikk_slug+".html", build_helyi_cikk(d, it)))
+                it["helyi_url"]="/hirek/"+d["datum"]+"/"+cikk_slug+".html"
+        for it in d["tetelek"]:
+            if it.get("helyi_url"):
+                pages.append((it["helyi_url"].lstrip('/'), build_helyi_cikk(d, it)))
+    pages.append(("eszkozok/index.html", build_eszkozok()))
+    pages.append(("vezetok/index.html", build_vezetok()))
+    pages.append(("fogalmak/index.html", build_fogalmak()))
+    pages.append(("premium/index.html", build_premium()))
+    pages.append(("hirlevel/index.html", build_hirlevel()))
+    pages.append(("mediaajanlat/index.html", build_mediaajanlat()))
+    pages.append(("rolunk/index.html", build_rolunk()))
+    pages.append(("adatvedelem/index.html", build_adatvedelem()))
+    pages.append(("teszt/index.html", build_teszt()))
+    pages.append(("hogyan-dolgozunk/index.html", build_hogyan()))
+    pages.append(("olvasnavalo/index.html", build_olvasnavalo()))
+    pages.append(("404.html", build_404()))
+    # írás
+    for rel, html_text in pages:
+        p = OUT/rel
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(html_text, encoding="utf-8")
+    # assets másolás
+    shutil.copytree(ROOT/"assets", OUT/"assets", dirs_exist_ok=True)
+    # keresési index
+    idx = []
+    for m in MODULES:
+        idx.append({"t":"Modul: "+m["cim"],"u":"/tananyag/"+m["id"]+"/","d":m["rovid"],"k":"modul"})
+    for l in LESSONS:
+        idx.append({"t":l["cim"],"u":"/lecke/"+l["fajl"],"d":l["rovid"],"k":"lecke"})
+    idx += [{"t":"Fogalom: "+k,"u":"/fogalmak/","d":v,"k":"fogalom"} for k,v in GLOSSARY]
+    for t in TOOLS: idx.append({"t":"Eszköz: "+t["nev"],"u":"/eszkozok/","d":t["mit"],"k":"eszköz"})
+    (OUT/"assets/search-index.json").write_text(json.dumps(idx, ensure_ascii=False), encoding="utf-8")
+    # legfrissebb digest a böngészőnek
+    mai = SEED_DIGESTS[0]
+    (OUT/"assets/news-latest.json").write_text(json.dumps(mai, ensure_ascii=False), encoding="utf-8")
+    # RSS + sitemap + robots
+    (OUT/"kimit-tud.xml").write_text(build_rss(SEED_DIGESTS), encoding="utf-8")  # build_rss maga tölti az összeset
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for rel,_ in pages:
+        u = rel[:-len("index.html")].rstrip("/") if rel.endswith("index.html") else rel
+        sm.append("<url><loc>"+META["domen"]+PFX+"/"+u+"</loc></url>")
+    sm.append("</urlset>")
+    (OUT/"sitemap.xml").write_text("\n".join(sm), encoding="utf-8")
+    # leckék térkép az Olvasnivalónak + llms.txt
+    (OUT/"assets/tools.json").write_text(json.dumps([{"nev":t["nev"],"kat":t["kat"],"ar":t["ar"],"link":t["link"],"mit":t["mit"]} for t in TOOLS], ensure_ascii=False), encoding="utf-8")
+    (OUT/"assets/modulok.json").write_text(json.dumps({m["id"]:{"cim":m["cim"],"u":"/tananyag/"+m["id"]+"/"} for m in MODULES}, ensure_ascii=False), encoding="utf-8")
+    (OUT/"assets/pages-map.json").write_text(json.dumps({l["id"]:{"t":l["cim"],"u":"/lecke/"+l["fajl"],"m":l["mid"]} for l in LESSONS}, ensure_ascii=False), encoding="utf-8")
+    llms = ["# Kimit tud? — magyar MI-magazin és tanulóplatform","",
+      "- [Főoldal]("+META["domen"]+"/): napi kiadás, modulok",
+      "- [MI-mini-MBA]("+META["domen"]+"/tananyag/): 8 modul, "+str(len(LESSONS))+" lecke",
+      "- [Napi hírek]("+META["domen"]+"/hirek/): magyar összefoglalók, forrásokkal",
+      "- [Eszköztár]("+META["domen"]+"/eszkozok/), [Vezetők]("+META["domen"]+"/vezetok/), [Fogalomtár]("+META["domen"]+"/fogalmak/)",
+      "- [MI-tudáspróba]("+META["domen"]+"/teszt/), [Módszertan]("+META["domen"]+"/hogyan-dolgozunk/)",
+      "- [Hírlevél]("+META["domen"]+"/hirlevel/), [Kimit+]("+META["domen"]+"/premium/)"]
+    (OUT/"llms.txt").write_text("\n".join(llms)+"\n", encoding="utf-8")
+    (OUT/"robots.txt").write_text("User-agent: *\nAllow: /\nSitemap: "+META["domen"]+"/sitemap.xml\n")
+    if LANG!="hu":
+        kozos=ROOT/"site"/"assets"; kozos.mkdir(parents=True,exist_ok=True)
+        (kozos/("search-index-"+LANG+".json")).write_text(json.dumps(idx,ensure_ascii=False),encoding="utf-8")
+        (kozos/("news-latest-"+LANG+".json")).write_text(json.dumps(SEED_DIGESTS[0],ensure_ascii=False),encoding="utf-8")
+        (kozos/("pages-map-"+LANG+".json")).write_text(json.dumps({l["id"]:{"t":l["cim"],"u":"/lecke/"+l["fajl"],"m":l["mid"]} for l in LESSONS},ensure_ascii=False),encoding="utf-8")
+        (kozos/("tools-"+LANG+".json")).write_text(json.dumps([{"nev":t["nev"],"kat":t["kat"],"ar":t["ar"],"link":t["link"],"mit":t["mit"]} for t in TOOLS],ensure_ascii=False),encoding="utf-8")
+        (kozos/("modulok-"+LANG+".json")).write_text(json.dumps({m["id"]:{"cim":m["cim"],"u":"/tananyag/"+m["id"]+"/"} for m in MODULES},ensure_ascii=False),encoding="utf-8")
+    print("OK:", len(pages), "oldal a site/ mappába")
+
+if __name__=="__main__":
+    main()
