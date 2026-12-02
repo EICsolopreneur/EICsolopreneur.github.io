@@ -149,4 +149,11 @@ OVERRIDES = {
 
 "Transzparencia": ("Transparency", "Transparenz"),
 "Kérdésed a módszertanról:": ("Questions about the methodology:", "Fragen zur Methodik:"),
+
+# ---------------- Tananyag ----------------
+"A tananyag: nyolc modul,": ("The curriculum: eight modules,", "Der Lehrplan: acht Module,"),
+"lecke": ("lessons", "Lektionen"),
+"Minden lecke 5–8 perc, gyakorlati feladatokkal és gyorstesztel. Állítsd be a korosztályodat — a lista csak azt mutatja, ami neked való.": (
+ "Every lesson takes 5–8 minutes, with practical tasks and a quick test. Set your age group — the list shows only what suits you.",
+ "Jede Lektion dauert 5–8 Minuten, mit praktischen Aufgaben und einem Schnelltest. Stelle deine Altersgruppe ein — die Liste zeigt nur, was zu dir passt."),
 }

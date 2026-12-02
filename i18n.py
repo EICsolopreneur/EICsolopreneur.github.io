@@ -189,7 +189,7 @@ def utvonal_honosit(htmlsz, lang):
         elso = ut.split("/")[0].split(".")[0]
         if elso in SLUG_MAP:
             ut2 = SLUG_MAP[elso][i-1] + ut[len(elso):]
-            return elotag + ut2
+            return elotag + "/" + ut2      # a perjelet vissza kell tenni!
         return m.group(0)
     return re.sub(r'(href="|src="|action=")/([^/][^"]*)', csere, htmlsz)
 

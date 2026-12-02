@@ -415,8 +415,8 @@ def build_tananyag():
           '<h2>'+esc(m["cim"])+'</h2><p class="szakasz-leiras">'+esc(m["rovid"])+'</p>'
           '<div class="kartya-racs">'+lecke+'</div></div></section>')
     body = ('<section class="hero hero-kicsi"><div class="wrap">'
-      '<p class="hero-cimke">MI-mini-MBA</p><h1 class="hero-cim hero-kicsi-cim">A tananyag: nyolc modul, '+str(len(LESSONS))+' lecke</h1>'
-      '<p class="hero-leiras">Minden lecke 5–8 perc, gyakorlati feladatokkal és gyorstesztel. Állítsd be a korosztályodat — a lista csak azt mutatja, ami neked való.</p>'
+      '<p class="hero-cimke">MI-mini-MBA</p><h1 class="hero-cim hero-kicsi-cim">'+L("A tananyag: nyolc modul,")+' '+str(len(LESSONS))+' '+L("lecke")+'</h1>'
+      '<p class="hero-leiras">'+L("Minden lecke 5–8 perc, gyakorlati feladatokkal és gyorstesztel. Állítsd be a korosztályodat — a lista csak azt mutatja, ami neked való.")+'</p>'
       '</div></section>') + age_bar() + (
       '<section class="szakasz szakasz-kozep"><div class="wrap"><h2>Modulok</h2>'
       '<div class="kartya-racs">'+modulok+'</div></div></section>') + osszes
