@@ -892,6 +892,7 @@ def epites(OUT):
     idx += [{"t":"Fogalom: "+k,"u":"/fogalmak/","d":v,"k":"fogalom"} for k,v in GLOSSARY]
     for t in TOOLS: idx.append({"t":"Eszköz: "+t["nev"],"u":"/eszkozok/","d":t["mit"],"k":"eszköz"})
     (OUT/"assets/search-index.json").write_text(json.dumps(idx, ensure_ascii=False), encoding="utf-8")
+    (OUT/"assets"/("search-index-"+LANG+".json")).write_text(json.dumps(idx, ensure_ascii=False), encoding="utf-8")
     # legfrissebb digest a böngészőnek
     mai = SEED_DIGESTS[0]
     (OUT/"assets/news-latest.json").write_text(json.dumps(mai, ensure_ascii=False), encoding="utf-8")
