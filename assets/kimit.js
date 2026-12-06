@@ -586,3 +586,188 @@ if(fiokUrlap){
   });
 }
 })();
+
+/* ============================================================
+   UPGRADE 2026-12-06 — UX réteg
+   ============================================================ */
+(function(){
+"use strict";
+var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- M3: automatikus sötét mód, ha a felhasználó még nem választott ---------- */
+try {
+  if (!localStorage.getItem('kt-tema') && window.matchMedia &&
+      window.matchMedia('(prefers-color-scheme: dark)').matches) {
+    document.documentElement.setAttribute('data-tema', 'sotet');
+  }
+} catch (e) {}
+
+/* ---------- M4: olvasási folyamatjelző ---------- */
+var jelzo = document.createElement('div');
+jelzo.className = 'olvas-jelzo';
+jelzo.setAttribute('role', 'progressbar');
+jelzo.setAttribute('aria-label', 'Olvasási előrehaladás');
+document.body.appendChild(jelzo);
+
+function frissitJelzo() {
+  var h = document.documentElement;
+  var max = h.scrollHeight - h.clientHeight;
+  var p = max > 0 ? (h.scrollTop / max) : 0;
+  jelzo.style.width = (p * 100).toFixed(2) + '%';
+  jelzo.setAttribute('aria-valuenow', Math.round(p * 100));
+}
+
+/* ---------- M5: vissza a tetejére ---------- */
+var fel = document.createElement('button');
+fel.className = 'fel-gomb';
+fel.type = 'button';
+fel.setAttribute('aria-label', 'Vissza a tetejére');
+fel.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';
+fel.addEventListener('click', function () {
+  window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+  var first = document.querySelector('.skip');
+  if (first) first.focus({ preventScroll: true });
+});
+document.body.appendChild(fel);
+
+var rafPending = false;
+function onScroll() {
+  if (rafPending) return;
+  rafPending = true;
+  requestAnimationFrame(function () {
+    frissitJelzo();
+    fel.classList.toggle('lathato', window.scrollY > 600);
+    rafPending = false;
+  });
+}
+window.addEventListener('scroll', onScroll, { passive: true });
+window.addEventListener('resize', onScroll, { passive: true });
+onScroll();
+
+/* ---------- megosztás ---------- */
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('[data-megoszt]');
+  if (!b) return;
+  var mod = b.getAttribute('data-megoszt');
+  var url = location.href;
+  var cim = document.title;
+  if (mod === 'link' || mod === 'nativ') {
+    if (mod === 'nativ' && navigator.share) {
+      navigator.share({ title: cim, url: url }).catch(function () {});
+      return;
+    }
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(url).then(function () {
+        var eredeti = b.textContent;
+        b.textContent = 'Link kimásolva ✓';
+        setTimeout(function () { b.textContent = eredeti; }, 2000);
+      }).catch(function () {});
+    }
+    return;
+  }
+  var cel = {
+    x: 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(cim) + '&url=' + encodeURIComponent(url),
+    facebook: 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url),
+    linkedin: 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(url),
+    email: 'mailto:?subject=' + encodeURIComponent(cim) + '&body=' + encodeURIComponent(url)
+  }[mod];
+  if (cel) window.open(cel, '_blank', 'noopener,noreferrer,width=720,height=560');
+});
+
+/* ---------- fogalom-tooltip a leckeszövegben ---------- */
+(function () {
+  var torzs = document.querySelector('.lecke-torzs, .cikk-torzs');
+  if (!torzs) return;
+  var buborek = null;
+  var aktiv = null;
+
+  function bezar() {
+    if (buborek) { buborek.remove(); buborek = null; }
+    aktiv = null;
+  }
+
+  function mutat(el) {
+    bezar();
+    var jel = el.getAttribute('data-fogalom');
+    var mit = el.getAttribute('data-mit') || '';
+    if (!jel) return;
+    aktiv = el;
+    buborek = document.createElement('div');
+    buborek.className = 'fogalom-buborek';
+    buborek.setAttribute('role', 'tooltip');
+    buborek.innerHTML = '<strong style="display:block;margin-bottom:.25rem;color:var(--arany-erintet)">' +
+      jel.replace(/[<>&]/g, '') + '</strong>' + mit;
+    document.body.appendChild(buborek);
+    var r = el.getBoundingClientRect();
+    var br = buborek.getBoundingClientRect();
+    var left = Math.min(Math.max(8, r.left + r.width / 2 - br.width / 2), window.innerWidth - br.width - 8);
+    var top = r.bottom + window.scrollY + 8;
+    if (r.bottom + br.height + 20 > window.innerHeight) {
+      top = r.top + window.scrollY - br.height - 8;
+    }
+    buborek.style.left = left + 'px';
+    buborek.style.top = top + 'px';
+  }
+
+  torzs.querySelectorAll('[data-fogalom]').forEach(function (el) {
+    el.tabIndex = 0;
+    el.setAttribute('role', 'button');
+    el.addEventListener('mouseenter', function () { mutat(el); });
+    el.addEventListener('focus', function () { mutat(el); });
+    el.addEventListener('mouseleave', bezar);
+    el.addEventListener('blur', bezar);
+    el.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape') bezar();
+    });
+  });
+  document.addEventListener('click', function (e) {
+    if (aktiv && !e.target.closest('[data-fogalom]') && !e.target.closest('.fogalom-buborek')) bezar();
+  });
+  window.addEventListener('scroll', bezar, { passive: true });
+})();
+
+/* ---------- tartalomjegyzék: aktív szakasz kiemelése ---------- */
+(function () {
+  var toc = document.querySelector('.toc');
+  if (!toc) return;
+  var links = [].slice.call(toc.querySelectorAll('a[href^="#"]'));
+  var targets = links.map(function (a) {
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if (!targets.length) return;
+
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (!en.isIntersecting) return;
+      links.forEach(function (a) { a.style.fontWeight = ''; a.removeAttribute('aria-current'); });
+      var idx = targets.indexOf(en.target);
+      if (idx >= 0 && links[idx]) {
+        links[idx].style.fontWeight = '700';
+        links[idx].setAttribute('aria-current', 'true');
+      }
+    });
+  }, { rootMargin: '-80px 0px -70% 0px', threshold: 0 });
+  targets.forEach(function (t) { io.observe(t); });
+})();
+
+})();
+
+/* ---------- lecke haladás (oldalsáv + élő frissítés) ---------- */
+(function () {
+  function keszLista() {
+    try { return JSON.parse(localStorage.getItem('kt-kesz') || '[]'); } catch (e) { return []; }
+  }
+  function mutat() {
+    var doboz = document.querySelector('[data-lecke-haladas]');
+    if (!doboz) return;
+    var id = doboz.getAttribute('data-lecke-haladas');
+    var megvan = keszLista().indexOf(id) >= 0;
+    doboz.textContent = megvan ? '✓ Ez a lecke kész' : 'Még nincs késznek jelölve.';
+    doboz.style.color = megvan ? 'var(--siker)' : '';
+  }
+  mutat();
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.kesz-gomb')) setTimeout(mutat, 80);
+  });
+  window.addEventListener('storage', mutat);
+})();

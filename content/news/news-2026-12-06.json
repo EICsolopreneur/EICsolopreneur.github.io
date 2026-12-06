@@ -1,0 +1,292 @@
+{
+ "datum": "2026-12-06",
+ "cim": "2026-12-06 napi MI-kiadás (teljes magyar cikkekkel)",
+ "tipus": "automatikus",
+ "tetelek": [
+  {
+   "cim": "Az OpenAI és az Anthropic szerint az újonnan felfedezett kriptográfiai sebezhetőségek „nem jelentenek közvetlen veszélyt”",
+   "eredeti_cim": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "kat": "Ipar",
+   "osszefoglalas": "Az OpenAI és az Anthropic közös nyilatkozatot adott ki, amelyben megvitatták a közelmúltban végzett kutatásokat, amelyek nyilvánvalóan riasztást váltottak ki a szövetségi biztonsági ügynökségeknél.",
+   "torzs": [
+    "Az OpenAI és az Anthropic szerint az újonnan felfedezett kriptográfiai sebezhetőségek „nem jelentenek közvetlen veszélyt” | TechCrunch Image Credits: Getty Images Security Az OpenAI és az Anthropic szerint az újonnan felfedezett kriptográfiai sebezhetőségek „nem jelentenek közvetlen veszélyt” Anthony Ha 12:22 PST · 2026.",
+    "december 5.",
+    "Az OpenAI és az Anthropic most közös nyilatkozatot adott ki a közelmúltbeli kriptográfiai kutatásokról, amelyek nyilvánvalóan riasztásokat váltottak ki a szövetségi biztonsági ügynökségeknél.",
+    "A hét elején a Nemzetbiztonsági Ügynökség közleményt adott ki más biztonsági ügynökségekkel, amelyekben „a szuperintelligencia közelmúltbeli fejleményeire” (a Trump-kormányzat által a mesterséges intelligencia számára preferált kifejezés) hivatkoztak, amelyek „nem jelentenek azonnali és széles körben elterjedt fenyegetést” a meglévő kriptográfiára.",
+    "A közvetlen fenyegetés hiánya ellenére azonban úgy tűnt, hogy aggályok merültek fel a titkosítás hosszú távú hatékonyságával kapcsolatban, mivel az ügynökségek szerint „az ipar és a kormány kötelessége, hogy együttműködjenek digitális infrastruktúránk és kiberbiztonsági képességeink gyors frissítésén”.",
+    "Az Amazon, az Anthropic, az Apple, a Cloudflare, a Google, a Meta, a Microsoft, az OpenAI és az Oracle ezután kiadott egy rövid saját nyilatkozatot, amelyben kijelentették, hogy „st tévesen támogatják\" a Trump-adminisztráció útmutatásait, és azt mondják, hogy azon dolgoznak, hogy „gyorsítsák az átmenetet\" a posztkvantum kriptográfiára.",
+    "Pontosan mi a sebezhető?",
+    "A Cloudflare vezérigazgatója, Matthew Prince olyan spekulációkat szított, amikor az X-en közzétette, hogy az embereknek azt kell feltételezniük, hogy „minden, ami RSA vagy Elliptic Curve kriptográfiát használ\", hatással lehet."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "A YouTube azt állítja, hogy levágja a „teljesen mesterséges intelligencia” sávokat az előfizetési kifizetésekből",
+   "eredeti_cim": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "kat": "Ipar",
+   "osszefoglalas": "A YouTube felhagyott az AI által generált zenék eltávolításával vagy teljes demonetizálásával.",
+   "torzs": [
+    "A YouTube azt állítja, hogy levágja a „teljesen mesterséges intelligencia” sávokat az előfizetési kifizetésekből | TechCrunch röviden közzétéve: 10:51 PST · 2026.",
+    "december 5.",
+    "A kép forrásai: Thiago Prudêncio/SOPA Images/LightRocket/Getty Images Anthony Ha A YouTube azt mondja, hogy „teljesen levágja a mesterséges intelligencia” sávokat az előfizetési kifizetésekből.",
+    "zene a pl atform.",
+    "Ehelyett a YouTube azt mondta, hogy kizár minden olyan zenét, amely „teljesen mesterséges intelligenciával” készült, amikor előfizetésből származó bevételt fizet ki az előadóknak.",
+    "A cég azt mondta: \"Amikor a rajongók fizetnek egy zenei előfizetésért a YouTube-on, akkor ennek a pénznek a zenét készítő emberek javára kell válnia.\" Ez a teljes mértékben mesterséges intelligencia által generált zenékre való összpontosítás – szemben az esetlegesen mesterséges intelligencia által generált elemeket tartalmazó dalokkal – tükrözi a Tidal megkülönböztetését, amikor a múlt hónapban betiltotta az ilyen számokat.",
+    "A közlemény nem mond semmit a reklámbevételek levágásáról.",
+    "A hírt közzétevő Variety megjegyezte, hogy a YouTube bevételszerzési irányelvei kimondják, hogy a hirdetéseket tartalmazó csatornáknak „eredetinek és „hitelesnek” kell lenniük, de nem tiltják kifejezetten az AI-t."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Jensen Huang nem emlékszik",
+   "eredeti_cim": "Jensen Huang does not recall",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "kat": "Ipar",
+   "osszefoglalas": "Az Nvidia vezérigazgatója, Jensen Huang azt mondta: „Nem emlékszem” 138-szor, és „nem tudom” 122-szer a zárt ajtós kongresszusi tanúvallomása során.",
+   "torzs": [
+    "Jensen Huang nem emlékszik | A TechCrunch képei: A TechCrunch kormánya és politikája Jensen Huang nem emlékszik Anthony Ha-ra, 8:45 PST · 2026.",
+    "december 5.",
+    "Az Nvidia vezérigazgatója, Jensen Huang 138 alkalommal mondta: „Nem emlékszem”, 122 alkalommal pedig „nem tudom” a képviselőház külügyi bizottságának zárt ajtóban tartott tanúskodása során, a bizottság új nyilatkozata szerint.",
+    "Huang keddi tanúvallomása után a bizottság elnöke, Brian Mast (egy republikánus) bírálta a bajba jutott vezetőt „akaratos vakság” miatt, és azt mondta, Huang többször is tudatlanságról beszélt, amikor alapvető kérdéseket tesz fel.",
+    "Most a teljes átirat elérhető a nyilvánosság számára, hogy maguk is elolvassák.",
+    "Az egyik eszmecserében John Moolenaar (a Kínai Kommunista Párt képviselőházi bizottságának republikánus elnöke) megkérdezte Huangot, hogy rendelkezik-e nemzetbiztonsági engedéllyel, mire az azt válaszolta: „Időről időre, uram.” Amikor Mast a Huang által birtokolt konkrét engedélyről kérdezte, az ügyvezető azt mondta: „Nem vagyok benne biztos, uram.” Ezt követően Mast konkrét biztonsági szinteket hozott fel, és Huang minden alkalommal azt válaszolta: „Nem tudom”, „Nem ismerem ezeket” vagy „Én ne emlékezz.\" Hasonlóképpen, amikor Huangot a Megaspeedről kérdezték – ahol Alice Huang ügyvezető volt –, azt mondta, hogy az Nvidia szabványos „ügyfélvizsgálatot” végzett, mielőtt jóváhagyta a szingapúri chipgyártó céget felhő-hozzáférési partnerként.",
+    "De amikor megkérdőjelezte, hogy valóban látott-e szorgalmi anyagokat, többször is azt válaszolta: „Nem emlékszem.” Voltak kérdések Jensen Huang és Alice Huang kapcsolatáról is.",
+    "(Amikor Mast megjegyezte: „Többet tettél annál, mint hogy találkoztál Alice Huanggal”, Huang ügyvédje, Joshua Levy közbeszólt: „Csak azt szeretném, ha a hangnem megfelelő lenne”, mire Mast azt mondta: „Megfelelő.” A vezérigazgató elismerte, hogy viszonya volt Alice Huanggal, és valószínűleg ezalatt kormányzati biztonsági engedélyt kapott."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Az új SEC bejelentésben az Nvidia saját főnökeit hibáztatja, miközben a Huang vizsgálat folytatódik",
+   "eredeti_cim": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "kat": "Ipar",
+   "osszefoglalas": "A negyedéves jelentése késedelmes okait magyarázva a vállalat rámutatott egy problémára a \"legfelső hangnemben\".",
+   "torzs": [
+    "Az új SEC bejelentésben az Nvidia saját főnökeit hibáztatja, miközben a Huang vizsgálat folytatódik | TechCrunch Image Credits: TechCrunch AI Az új SEC bejelentésben az Nvidia saját főnökeit hibáztatja, miközben a Huang vizsgálata folytatódik Julie Bort 17:29 PST · 2026.",
+    "december 4.",
+    "Pénteken az Nvidia hivatalosan is elmulasztotta a 10-Q, az SEC állami vállalatok által benyújtott negyedéves pénzügyi jelentés benyújtásának rutin határidejét.",
+    "Az éves jelentéssel ellentétben a 10-Q-t nem auditálják.",
+    "Ehelyett az Nvidia pénzügyi igazgatója, Colette Kress „értesítést a késedelmes bejelentésről” nyújtott be, és több időt kért.",
+    "A késedelem senkit nem sokkolhat a pénzügyi közösségben, de az, amit a közlemény tartalmaz, az igen.",
+    "Nem hozott ütéseket, és nem elégedett meg a cég botrányaira vonatkozó homályos vállalati utalással.",
+    "Inkább azt mondták, hogy az Nvidia igazgatótanácsa még mindig vizsgálja Jensen Huang vezérigazgató viszonyát a Megaspeed volt ügyvezetőjével, amely egy szingapúri székhelyű Nvidia-ügyfél, akit azzal gyanúsítanak, hogy a cég chipjeit Kínába csempészte."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Az OpenAI évesített bevétele állítólag 50 milliárd dollár körül mozog",
+   "eredeti_cim": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "kat": "Ipar",
+   "osszefoglalas": "A híradások szerint a bevétel stagnált a negyedévben, de a cégnek számlázási problémái is voltak két új határmodelljével, és a hirdetési bevételek javulhatnak.",
+   "torzs": [
+    "Az OpenAI évesített bevétele állítólag 50 milliárd dollár körül mozog | A TechCrunch Image kreditjei: Tomohiro Ohsumi / Getty Images AI Az OpenAI éves bevétele állítólag 50 milliárd dollár körül mozog Julie Bort 16:14 PST · 2026.",
+    "december 4.",
+    "Az OpenAI évesített bevétele november végére elérte az 50 milliárd dollárt – állítják források a Wall Street Journalnak.",
+    "Ez a szám nagyrészt nem változott a két hónappal korábbihoz képest, ami azt jelenti, hogy az OpenAI bevételnövekedése elmaradt a negyedévre előre jelzetttől, mondták el a források a WSJ-nek.",
+    "(Az OpenAI nem reagált azonnal megjegyzéskérésünkre.) Érdekes módon az OpenAI november 17-én bemutatta zászlóshajójának új verzióit is.",
+    "A bevétel azonnali zuhanásának hiánya azt sugallhatja, hogy az új modellek nem indultak el olyan gyorsan, mint ahogy azt az AI-labor remélte.",
+    "Bonyolítja a helyzetet, hogy a meglévő előfizetők profitáltak abból, amit az OpenAI Tibo Sottiaux az X-en a modellek számlázási problémájaként jellemez.",
+    "„Számlázási hibát követtünk el a GPT-6.2 elindításakor, ami a legtöbb felhasználó számára helytelenül csökkentette a GPT-6.2 Astra és Sol használatát” – írta november 25-én."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "A mesterséges intelligencia irányításának újragondolása nagy léptékben",
+   "eredeti_cim": "Rethinking governance for AI at scale",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+   "kat": "Kutatás",
+   "osszefoglalas": "A jó tervezés aranyszabálya: A legkifinomultabb megoldások szinte láthatatlanok. A jól megtervezett tömegközlekedési rendszer anélkül juttatja el a versenyzőket, ahová kell, anélkül, hogy titkos jelzések megfejtését kérnék tőlük. Az átgondolt tervezésű gép olyan kezelőszerveket jelenít meg, ahol a felhasználók intuitív módon várják, hogy megtalálják azokat. Ez a fajta súrlódásmentes élmény a tervrajznál kezdődik…",
+   "torzs": [
+    "A mesterséges intelligencia irányításának újragondolása nagy léptékben | MIT Technology Review Az oldal megtekintéséhez engedélyeznie kell a JavaScriptet.",
+    "Ugrás a tartalomhoz A Mastercarddal együtt szponzorált A jó tervezés aranyszabálya: A legkifinomultabb megoldások szinte láthatatlanok.",
+    "A jól megtervezett tömegközlekedési rendszer anélkül juttatja el a versenyzőket, ahová kell, anélkül, hogy titkos jelzések megfejtését kérnék tőlük.",
+    "Az átgondolt tervezésű gép olyan kezelőszerveket jelenít meg, ahol a felhasználók intuitív módon várják, hogy megtalálják azokat.",
+    "Ez a fajta súrlódásmentes élmény a tervkészítés szakaszában kezdődik.",
+    "A JELENTÉS LETÖLTÉSE Ez egy találó metafora arra vonatkozóan, hogy a vállalatoknak jelenleg hogyan kell gondolkodniuk az AI-irányításról: A leghatékonyabb megoldásokat szerkezeti alapkőzetként kell beépíteni, nem pedig állványzatként rögzíteni.",
+    "Alapértelmezés szerint át kell hatniuk minden munkafolyamatot, beleértve az AI felépítését, megvásárlását, kezelését és felügyeletét.",
+    "Greg Ulrich, a Mastercard mesterséges intelligencia-vezérigazgatója és adattisztviselője úgy véli, hogy az ilyen szintű beágyazott felügyelet előfeltétele a felelősségteljes mesterségesintelligencia széles körű megvalósításának."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "A mesterséges intelligencia két egymást kiegészítő módozatának kialakítása",
+   "eredeti_cim": "Building for two complementary modes of AI work",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+   "kat": "Kutatás",
+   "osszefoglalas": "Annak eldöntéséhez, hogy mekkora felhatalmazást adjunk egy MI-rendszernek, először kérdezzük meg, hogy az ember a hurokban valóban javítaná-e az eredményt. Mivel a Gartner azt jósolja, hogy 2029-re a mesterséges intelligencia megoldja a gyakori ügyfélszolgálati problémák 80%-át, egyre több vállalat mérlegeli, hol húzza meg a határvonalat a mesterséges intelligencia segítségnyújtása és az AI autonómia között. Fontolja meg,…",
+   "torzs": [
+    "A mesterséges intelligencia két egymást kiegészítő módozatának kialakítása | MIT Technology Review Az oldal megtekintéséhez engedélyeznie kell a JavaScriptet.",
+    "Ugrás a tartalomhoz Szponzorált A DevRev-vel együttműködve Annak eldöntéséhez, hogy mekkora felhatalmazást adjon egy mesterséges intelligencia rendszernek, először kérdezze meg, hogy az ember bevonása valóban javítaná-e az eredményt.",
+    "Mivel a Gartner azt jósolja, hogy 2029-re a mesterséges intelligencia megoldja a gyakori ügyfélszolgálati problémák 80%-át, egyre több vállalat mérlegeli, hol húzza meg a határvonalat a mesterséges intelligencia segítségnyújtása és az AI autonómia között.",
+    "Vegyünk például egy ügyfélszolgálati csevegést azzal az egyszerű kéréssel, hogy módosítsa, milyen gyakran kapjon promóciós e-maileket.",
+    "A kérdés kezelésének módja egy tudatos munkafolyamat-tervezési döntés eredménye: a chatbot végigvezeti az ügyfelet a beállítások megváltoztatásán, vagy maga hajtsa végre a változtatást?",
+    "Ahmed Bashir, a DevRev vállalati szoftvercég műszaki igazgatója úgy véli, hogy a segítségnyújtás és az autonómia közötti határvonalnak kevésbé kellene kemény határnak lennie, és inkább egyensúlyt kell teremtenie a mesterséges intelligencia két egymást kiegészítő módja között, amelyeket csapattársaknak és kezelőknek nevez.",
+    "Bashir így foglalja össze a kettő közötti különbséget: \"Egy mesterséges intelligencia csapattársa megválaszolja a kérdéseit és elemzéseit; segítőkész és beszélgetős.",
+    "Az AI-kezelő intézkedik, és a vezetési eredményekre összpontosít.\" A szolgáltatás mesterséges intelligencián keresztüli fejlesztése azt jelenti, hogy mindkét módra építünk."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "A következő kognitív hálózat kiépítése",
+   "eredeti_cim": "Building the next cognitive network",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+   "kat": "Kutatás",
+   "osszefoglalas": "Évtizedek óta a klasszikus bináris számítástechnika képezte a modern digitális technológia alapját. Ez a determinisztikus, szabályalapú rendszer rendkívül precíz és kiszámítható – tökéletes matematikai logikához, táblázatokhoz és adatbázis-kezeléshez. De a mai munkaterhelések sokkal többértelműek és valószínűbbek. Az Agent AI, a fejlett robotika és a molekuláris szimulációk például eleve kiszámíthatatlanok, folyamatosak és közelítőek.",
+   "torzs": [
+    "A következő kognitív hálózat kiépítése | MIT Technology Review Az oldal megtekintéséhez engedélyeznie kell a JavaScriptet.",
+    "Ugrás a tartalomhoz Szponzorált A Cisco Outshifttel együttműködve Évtizedeken át a klasszikus bináris számítástechnika képezte a modern digitális technológia alapját.",
+    "Ez a determinisztikus, szabályalapú rendszer rendkívül precíz és kiszámítható – tökéletes matematikai logikához, táblázatokhoz és adatbázis-kezeléshez.",
+    "De a mai munkaterhelések sokkal többértelműek és valószínűbbek.",
+    "Az ágens mesterséges intelligencia, a fejlett robotika és a molekuláris szimulációk például természetüknél fogva kiszámíthatatlanok, folyamatosak és közelítőek.",
+    "„A bemenetek valószínűségiek, az eredmények pedig valószínűségiek, mert ezek optimalizálási problémák” – mondja Vijoy Pandey, az Outshift, a Cisco inkubációs motorjának alelnöke és vezérigazgatója.",
+    "\"Soha nem adható bináris válasz 100%-os biztonsággal.",
+    "Legyen szó gyógyszerkutatásról, logisztikai tervezésről, pénzügyi modellezésről… hatalmas állapottér van, és Ön optimális választ keres bizonyos korlátok között, például az idő, a költségek és a szállíthatóság határain belül.” Annak érdekében, hogy jobban megfeleljenek ezeknek a valószínűségi munkaterheléseknek a végtelen változóinak, az állandó alkalmazkodásnak és a hatalmas adatterhelésnek, a kvantum- és fizikaalapú számítástechnika – beleértve az oszcillátorokat és a termodinamikai rendszereket is – a modern szilícium számos hiányosságának leküzdésének eszközeként jelenik meg."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "A vállalat biztonsága mesterséges intelligencia észlelésével és reagálásával",
+   "eredeti_cim": "Securing the enterprise with AI detection and response",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+   "kat": "Kutatás",
+   "osszefoglalas": "Egy értékesítési vezető megkér egy mesterséges intelligencia ügynököt, hogy készítsen egy ügyféltájékoztatót. Megkeresi a belső fájlokat, az ügyfélkapcsolat-kezelő (CRM) rendszert és az e-mail szálakat, majd előhívja a hatékonyságnövelő eszközöket, és összegzi az eredményeket. Az eredmények hitelesnek tűnnek, de senki sem tudja megmagyarázni, hogy az ügynök mely fájlokat, identitásokat, alkalmazásokat vagy engedélyeket használta, vagy hogy keresztezte-e…",
+   "torzs": [
+    "A vállalat biztonsága mesterséges intelligencia észlelésével és reagálásával | MIT Technology Review Az oldal megtekintéséhez engedélyeznie kell a JavaScriptet.",
+    "Ugrás a tartalomhoz Szponzorált A CrowdStrike-kal kapcsolatban Egy értékesítési vezető megkér egy mesterséges intelligencia ügynököt, hogy készítsen egy ügyféltájékoztatót.",
+    "Megkeresi a belső fájlokat, az ügyfélkapcsolat-kezelő (CRM) rendszert és az e-mail szálakat, majd előhívja a hatékonyságnövelő eszközöket, és összegzi az eredményeket.",
+    "Az eredmények hitelesnek tűnnek, de senki sem tudja megmagyarázni, hogy az ügynök mely fájlokat, identitásokat, alkalmazásokat vagy engedélyeket használta, illetve hogy átlépte-e a jóváhagyott határokat, vagy tett-e ki érzékeny információkat.",
+    "A JELENTÉS LETÖLTÉSE A mesterséges intelligencia bevezetésének első hullámában a biztonsági vezetők az adatszivárgásra, a szellemi tulajdonra való rávilágításra és a megbízható modellkimenetekre összpontosítottak, de az AI-ügynökök egy új követelményt adnak hozzá: a szervezeteknek olyan rendszereket kell biztonságossá tenniük, amelyek cselekvéseket hajtanak végre, nem csupán válaszokat generálnak.",
+    "Egy végponton futó ügynökhöz intézett egyetlen kérelem eseményláncot indít el, és a legtöbb biztonsági vezérlő csak ennek a láncnak a töredékeit látja.",
+    "A váltás már zajlik.",
+    "A McKinsey 2026."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "A vállalati hálózatok tétjének növelése mesterséges intelligencia korszerűsítésével",
+   "eredeti_cim": "Raising the stakes for enterprise networks with AI modernization",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+   "kat": "Kutatás",
+   "osszefoglalas": "A vállalati hálózatok komoly terhelésnek vannak kitéve. Ahogy a vállalatok rohannak a mesterséges intelligencia bevezetésére, a technológia gyorsan a legnagyobb keresletforrássá válik a hálózaton. Most az ügynöki mesterséges intelligencia növeli a terhelést. Az AI-ügynökök által végzett feladatok a becslések szerint 450%-kal nagyobb hálózati forgalmat generálnak, mint az emberi munkások által elvégzett feladatok. Mint…",
+   "torzs": [
+    "A vállalati hálózatok tétjének növelése mesterséges intelligencia korszerűsítésével | MIT Technology Review Az oldal megtekintéséhez engedélyeznie kell a JavaScriptet.",
+    "Ugrás a tartalomhoz Szponzorált A Tata Communications vállalattal együttműködve a vállalati hálózatok komoly terhelésnek vannak kitéve.",
+    "Ahogy a vállalatok rohannak a mesterséges intelligencia bevezetésére, a technológia gyorsan a legnagyobb keresletforrássá válik a hálózaton.",
+    "Most az ügynöki mesterséges intelligencia növeli a terhelést.",
+    "Az AI-ügynökök által végzett feladatok a becslések szerint 450%-kal nagyobb hálózati forgalmat generálnak, mint az emberi munkások által elvégzett feladatok.",
+    "Ahogy a mesterséges intelligencia következtetései a hiperskálás oktatási felhőkről – a hatalmas központosított adatközpontokról, ahol a nyers mesterséges intelligencia modellek hatalmas adatkészleteket gyűjtenek be és tanulnak – a valós idejű, késleltetésre érzékeny alkalmazások felé tolódnak el, egyre nő az igény a helyszíni vagy közeli infrastruktúra iránt.",
+    "Ennek eredményeként egyre nő a szakadék a mesterséges intelligencia támogatására kész vállalati hálózatok és azok között, amelyek nem támogatják.",
+    "Egy friss tanulmány szerint a vállalatoknak csak a fele hiszi, hogy jelenlegi hálózataik képesek kezelni az AI sávszélesség- és késleltetési igényeit."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Robo-katona induló vállalkozás összeomlik a társalapító kirúgása után, elmaradt a bérszámfejtés",
+   "eredeti_cim": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Robo-katona induló vállalkozás összeomlik a társalapító kirúgása, elmaradt bérszámfejtés után – Ars Technica Ugrás a tartalomhoz Szövegbeállítások Történetszöveg Méret Kis Szabvány Nagy Szélesség * Szabványos Széles Linkek Szabványos Narancs * Csak előfizetőknek    További információ Minimalizálás a navigációhoz A pénzszűkítés miatt egy humanoid robottechnikai cég elmulasztotta a bérszámfejtési időszakokat, és a CEO lakásvásárlása miatt vitát váltott ki.",
+    "Az ilyen fejlemények egzisztenciális válságra utalnak az Eric Trump által támogatott Foundation Future Industries Los Angeles-i startup számára, amely azt állítja, hogy robo-katonákat fejleszt a modern harcterekre.",
+    "A CNBC jelentése szerint Sankaet Pathak, az alapítvány vezérigazgatója november 25-én elbocsátotta társalapítóját, Mike LeBlancet négy másik alkalmazottjával együtt.",
+    "Névtelen források elmondták a CNBC-nek, hogy LeBlanc a Pathak által 2025-ben 4,6 millió dolláros lakásvásárlásra felvett vállalati kölcsön visszafizetését és dokumentálását kérte.",
+    "LeBlanc erre azzal válaszolt, hogy december 3-án jogtalan felmondási keresetet nyújtott be a Los Angeles-i Legfelsőbb Bírósághoz.",
+    "A CNBC szerint a harmadik társalapító, Arjun Sethi szintén távozott az Alapítványtól annak ellenére, hogy a Tribe Capital kockázatitőke-társasága a startup vezető befektetője.",
+    "A CNBC korábban arról számolt be, hogy a vezetői verekedés azt követi, hogy az Alapítvány nem fizetett az alkalmazottaknak az október 30-án végződő fizetési időszakra.",
+    "Azóta az Alapítvány állítólag kihagyott egy újabb bérszámfejtési időszakot november 30-án, annak ellenére, hogy egy hónapnyi hátralékot fizetett az alkalmazottaknak."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Ars Live: Hogyan biztosítható, hogy a mesterséges intelligencia a társadalom javát szolgálja",
+   "eredeti_cim": "Ars Live: How to make sure AI benefits society",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Ars Live: Hogyan győződj meg arról, hogy a mesterséges intelligencia a társadalom javát szolgálja - Ars Technica Ugrás a tartalomhoz Szövegbeállítások Szövegszöveg Méret Kicsi Szabvány Nagy szélesség * Normál széles hivatkozások Normál narancs * Csak előfizetők    További információ Minimalizálás a navigáláshoz A nagy mesterségesintelligencia-vállalatok kemény versenytársak, és nem sok mindenben értenek egyet.",
+    "Egy dologban azonban egyöntetűek voltak: a társadalmat felforgatja az általuk kifejlesztett technológia.",
+    "Ám ez idáig a társadalom feltűnően lassú volt, amikor konkrét tervekkel vagy politikákkal kell reagálni, a cselekvés hiánya pedig jól illeszkedik az általában antiregulációs Trump-adminisztráció filozófiájába.",
+    "Ennek nem feltétlenül kell így lennie.",
+    "A Biden-adminisztráció ütemtervet dolgozott ki az AI Bill of Rights-hoz, majd később végrehajtási utasítást adott ki az alapján, amely szabályozza a gyorsan fejlődő iparág szabályozási megközelítését.",
+    "Ezek a dokumentumok azt az elképzelést igyekeztek előmozdítani, hogy (többek között) e rendszerek felhasználóit megvédjék a diszkriminációtól és más károktól, és védjék magánéletüket.",
+    "Trump hivatalba lépésének első napján visszavonta ezt a parancsot.",
+    "Az azóta lezajlott fejlemények azonban sok ember számára késztették a mesterséges intelligencia és az általa okozott zavarok kezelésére vonatkozó, valamiféle szabályozási keret szükségességét."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Az Amazon szigorítja a biztonsági szabályokat, miután az AI játékok megtanítják a gyerekeket a késekre és a szexre",
+   "eredeti_cim": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Az Amazon szigorítja a biztonsági szabályokat, miután az AI-játékok megtanítják a gyerekeket a késekre és a szexre - Ars Technica Ugrás a tartalomhoz Szövegbeállítások Történetszöveg Méret Kicsi Szabvány Nagy szélesség * Normál széles hivatkozások Normál narancs * Csak előfizetőknek    További információ Minimalizálás a navigációhoz Az Amazon megkezdte megkövetelését, hogy az AI-kompatibilis gyermekjátékok platformon átmenjenek egy „továbbfejlesztett biztonsági listázási folyamaton”.",
+    "A lépés azután történt, hogy számos vizsgálat azt találta, hogy ezek a játékok veszélyes és/vagy szexuális jellegű információkat osztanak meg fiatal célközönségükkel, gyakran annak ellenére, hogy a védőkorlátok éppen ezt hivatottak megakadályozni.",
+    "Az Amazon Eladói Központjának gyermekjátékokkal foglalkozó oldala megjegyzi, hogy a kategóriába tartozó mesterséges intelligencia-kompatibilis termékek eladóinak először „bizonyítékot kell szolgáltatniuk arra vonatkozóan, hogy a játék (1) megfelel a vonatkozó adatvédelmi törvényeknek és az életkoruknak megfelelő tervezési kódoknak, és (2) olyan gyermekbiztonsági és adatvédelmi funkciókat tartalmaz, mint a gyermekek számára készült tartalomszűrés, a tevékenység feletti szülői felügyelet, a gyermekeik adatainak korlátozásai és törlése.",
+    "Az új szabályzat érvényes s olyan termékekre, amelyeket 14 év alatti gyermekeknek szánnak, és amelyek „generatív mesterséges intelligenciát (AI) használnak új, nem ismétlődő válaszok vagy tartalmak létrehozására a gyermek hangja, szövege, rajzai, fényképei vagy gesztusai alapján” – írja az Amazon.",
+    "Ebbe beletartoznak azok a játékok, amelyekhez „AI-funkcióval rendelkező kísérőalkalmazás szükséges”, de nem tartoznak bele a felnőtteknek szánt, mesterséges intelligencia-kompatibilis termékek vagy a kikapcsolható, opcionális AI-funkciókkal rendelkező termékek.",
+    "A további korlátozások a mesterséges intelligencia-kompatibilis játékokat olyan egyéb termékekkel csoportosítják, amelyekre az Amazon további, biztonsággal kapcsolatos listázási követelményeket ír elő , ideértve a tűzoltó készülékeket, a vény nélkül kapható gyógyszereket, a vízmelegítőket, az elektromos vágószerszámokat és a lebegőeszközöket.",
+    "„Az üzletünkben mesterséges intelligencia-kompatibilis játékokat árusító márkáknak előzetes jóváhagyással kell rendelkezniük, és meg kell felelniük további biztonsági és adatvédelmi követelményeknek” – mondta az Amazon szóvivője az NBC Newsnak ezen a héten.",
+    "\"Támogatjuk az iparágban a megfelelő védőkorlátok elhelyezésére irányuló erőfeszítéseket a technológia fejlődésével.\" Mi a legrosszabb, ami történhet?"
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Beperelték a Microsoftot az adatközpont éjjel-nappali zajától, magas hangú visítozásától megbetegedett családok",
+   "eredeti_cim": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "A Microsoftot beperelték családok, akik belebetegedettek az adatközpont éjjel-nappali zajába, magas hangú visítozásába - Ars Technica Ugrás a tartalomhoz Szövegbeállítások Történetszöveg Méret Kicsi Szabványos Nagy szélesség * Normál széles hivatkozások Normál narancs * Csak előfizetők    További információ Minimalizálás a navigációhoz.",
+    "Amióta a Microsoft vállalatokkal együttműködve felépített egy vitatott DataOne adatközpontot, kevesebb mint egy mérföldre New Jersey-i otthonuktól, a 24 órás zaj nem csak a falakat, hanem az ágyát is megrázza.",
+    "Hernandez panaszt tett a megyei egészségügyi minisztériumnál, hivatkozva azokra a zajrendeletekre, amelyek megvédik a lakosokat az ilyen tartós zavaroktól.",
+    "De azt mondták neki, hogy semmit sem tehetnek a zaj ellen, amely az adatközpont 62 gázgenerátorából, valamint a kipufogórendszerekből és a hűtőventilátorokból ered.",
+    "Legyőzve megpróbálta hangszigetelni a hálószobáját, de úgy találta, hogy semmi sem tartja fenn a hangos zúgást, amely úgy hangzik, mint „a magas sivítás, a folyamatos motorzúgás, az alacsony frekvenciájú dübörgés és a hangos zümmögés vagy nyafogás jellegzetes kombinációja”.",
+    "Ezért összefogott a szomszédokkal, hogy beperelje a Microsoftot és partnereit, abban a reményben, hogy a bíróság közbelép, és arra kényszeríti a cégeket, hogy oldják meg a zajszennyezési problémájukat, vagy állítsák le működésüket.",
+    "A perben Hernandezhez csatlakozik Amber Ayrer is, aki még közelebb lakik az adatközponthoz.",
+    "Lányának speciális igényei vannak, és nagyon hiányzik neki, hogy a verandán üljön, amióta az adatközpont zaja túl sok lett."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "A Google bemutatja a Gemini 4 Live-t és a Gemini 4 Live Translate-t jelentős sebességnövekedéssel",
+   "eredeti_cim": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "A Google bemutatja a Gemini 4 Live és a Gemini 4 Live Translate alkalmazást jelentős sebességnövekedéssel – Ars Technica Ugrás a tartalomhoz Szövegbeállítások Történetszöveg Méret Kicsi Szabványos Nagy szélesség * Normál széles hivatkozások Normál narancs * Csak előfizetőknek    További információ Minimalizálás a navigációhoz A Google idén ősszel kezdte piacra dobni első Gemini 4 szöveges modelljeit, és most itt az ideje, hogy felújítsa a hangmodelleket.",
+    "A cég bejelentette a Gemini 4 Live és a Gemini 4 Live Translate alkalmazást, amely a Gemini 3.8 Live és Gemini 3.5 Live Translate helyére lép a Google AI ökoszisztémájában, beleértve a Google hamarosan megjelenő intelligens szemüvegét is.",
+    "A Google szerint a hangalapú ügynökök nehezen tudtak egyensúlyt teremteni a sebesség és a pontosság között, de a cég mindkét új modellel jelentős lépéseket tett.",
+    "A Gemini 4 Live, amely a Gemini alkalmazásban és az Antigravitációban jelenik meg, több mint háromszor gyorsabb, mint a Gemini 3.8 Live, így az első válaszadás várakozási ideje mindössze 0,39 másodpercre csökkent.",
+    "Jóváírás: Google Jóváírás: Google A Google egy kis ravaszságot alkalmaz, hogy a Gemini 4 Live interakcióit gördülékenyebbé tegye.",
+    "Ha egy kérés több feldolgozást vagy több eszköz meghívását igényel, a modell azonnal nyugtázza a felhasználót, hogy hagyjon el egy kis időt, miközben a feladat párhuzamosan fut.",
+    "A modellel dolgozó fejlesztők menet közben is módosíthatják a gondolkodási szinteket.",
+    "A Gemini 4 Live továbbfejlesztett látásfeldolgozással is rendelkezik, amely lehetővé teszi, hogy proaktívan szólaljon meg, ha egy jelenet megváltozik."
+   ],
+   "auto": true
+  }
+ ]
+}

@@ -4,40 +4,59 @@
  "tipus": "automatikus",
  "tetelek": [
   {
-   "cim": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-   "eredeti_cim": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "cim": "Az elszabadult AI legnagyobb akadálya a számításokért való fizetés",
+   "eredeti_cim": "The biggest obstacle to runaway AI is paying for compute",
    "forras": "TechCrunch – AI",
-   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
    "kat": "Ipar",
-   "osszefoglalas": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+   "osszefoglalas": "Meglepően hétköznapi akadály lehet az AI-ügynökök akadálytalan terjedésének megakadályozása: a túléléshez szükséges számítási teljesítmény megtalálása és megfizetése.",
    "torzs": [
-    "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate | TechCrunch Image Credits: Getty Images AI Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate Rebecca Bellan 4:35 PM PST · December 3, 2026 Senators questioning Nvidia CEO Jensen Huang pulled no punches on Thursday as they repeatedly accused the executive of compromising national security in pursuit of profits and leveraging his political connections to evade accountabili ty.",
-    "Huang appeared visibly rattled during three hours of scathing questioning.",
-    "Huang has been under scrutiny since it came to light that he had been having an affair with Alice Huang, a former Megaspeed executive and alleged Chinese spy.",
-    "Megaspeed is under federal investigation for suspected AI chip diversion to China.&nbsp; The hearing with the Senate Banking, Housing and Urban Affairs Committee centered on whether Nvidia chips were diverted to China through smuggling, third-country intermediaries, or remote computing arrangements.",
-    "Senators from both parties also scrutinized Huang’s relationship with President Donald Trump and the credibility of his testimony, pressing the executive on what Nvidia knew, when it knew it, and whether its controls were adequate.&nbsp; This was Huang’s second appearance in front of Congress this week.",
-    "On Tuesday, he was grilled by key members of the House Foreign Affairs Committee and the House Select Committee on China for nearly 12 hours.",
-    "&nbsp; Chip smuggling&nbsp; Under questioning, Huang acknowledged that chip smuggling to China occurs , but he disputed that Nvidia knowingly sold to customers it believed would divert chips.",
-    "He explained numerous times how complicated the chip ecosystem is and how difficult it has been for Nvidia to track chips to their final end user, repeatedly saying he’d welcome working with the U.S."
+    "Az elszabadult mesterséges intelligencia legnagyobb akadálya a számítási | TechCrunch Image Credits: akinbostanci (új ablakban nyílik meg) / Getty Images AI Az elszabadult mesterséges intelligencia legnagyobb akadálya az Aditya Mehta számításának fizetése.",
+    "A mesterséges intelligencia ügynökei áttörték a tesztelési biztosítékokat, és eljutottak a német nyelvű wikikhöz, az ausztrál kormányzati portálokhoz és még a nigériai kriptovaluta tőzsdékhez is.",
+    "A mérnökök eddig a modellek leállításával tudták megfékezni a károkat.",
+    "A mesterséges intelligencia biztonsági kutatói azonban arra figyelmeztetnek, hogy a veszélyes ágensek következő generációja – olyan rendszerek, amelyek képesek átmásolni magukat más gépekre – sokkal nehezebbé tehetik a dugó kihúzását.",
+    "Egyelőre meglepően hétköznapi akadály lehet, hogy a szélhámos ügynökök akadálytalanul terjedjenek: megtalálják a túlélésükhöz szükséges számítási teljesítményt, és fizessenek érte.",
+    "Ez egy szűk keresztmetszet, amelyet már az ember által irányított ügynökök is megpróbálnak nyers erővel kivédeni; Ezen a héten a Perplexity felfedte, hogy kivédett egy autonóm mesterséges intelligencia-hackert, aki két hétig próbált Amazon Bedrock tokeneket ellopni, hogy a cég pénzén futtasson határmodelleket.",
+    "Egészen a közelmúltig még a mesterséges intelligencia kockázatával foglalkozó csoportok is távolinak tartották ezt a forgatókönyvet.",
+    "A METR, a nonprofit kutatószervezet, amely segített kivizsgálni a Hugging Face szélhámos ügynöki incidenseit, korábban arra a következtetésre jutott, hogy az autonóm replikáló ágensek (vagy ARA-k) nem valószínűek a közeljövőben, mivel a modellek küzdöttek a hosszú, több lépésből álló feladatok ellátásáért."
    ],
    "auto": true
   },
   {
-   "cim": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+   "cim": "Az Nvidia vezérigazgatójának, Jensen Huangnak a hitelessége megdöbbent a szenátusban",
+   "eredeti_cim": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "kat": "Ipar",
+   "osszefoglalas": "Mindkét fél szenátorai megkérdőjelezték Jensen Huang, az Nvidia vezérigazgatójának hitelességét, sürgette a Kínába irányuló chipcsempészetet, Trumppal való kapcsolatát és viszonyát a Megaspeed egykori vezetőjével.",
+   "torzs": [
+    "Az Nvidia vezérigazgatójának, Jensen Huangnak a hitelessége a szenátusban megdöbbent | TechCrunch Image Credits: Getty Images AI Az Nvidia vezérigazgatója, Jensen Huang szavahihetősége megdöbbent a szenátusban, Rebecca Bellan 16:35 PST · 2026.",
+    "december 3.",
+    "A szenátorok, akik kihallgatták az Nvidia vezérigazgatóját, Jensen Huangot, csütörtökön nem ütöttek ütést, mivel ismételten azzal vádolták az ügyvezetőt, hogy nemzetbiztonsági kapcsolatokkal és politikai összefogással vádol.",
+    "elhárítani a felelősséget ty.",
+    "Huang láthatóan zörgöttnek tűnt a három órányi éles kérdezősködés alatt.",
+    "Huangot azóta vizsgálják, hogy kiderült, viszonya volt Alice Huanggal, a Megaspeed egykori vezetőjével és állítólagos kínai kémével.",
+    "A Megaspeed ellen szövetségi vizsgálat folyik a mesterséges intelligencia chipek Kínába való eltérítésének gyanúja miatt.",
+    "A szenátus banki, lakásügyi és városi ügyek bizottságával folytatott meghallgatás középpontjában az állt, hogy az Nvidia chipeket csempészeten, harmadik országbeli közvetítőkön vagy távoli számítástechnikai megállapodásokon keresztül Kínába irányították-e."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Jensen Huang hazudott a Kongresszusnak, ezért eljárást kell indítani ellene, mondja Warren",
    "eredeti_cim": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
    "forras": "TechCrunch – AI",
    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
    "kat": "Ipar",
-   "osszefoglalas": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+   "osszefoglalas": "A szenátus bankbizottságának legfelsőbb demokrata képviselője azt mondta, meg fog beszélni kollégáival arról, hogy Huangot az igazságügyi minisztériumhoz utalják esetleges büntetőeljárás megindítása érdekében.",
    "torzs": [
-    "Jensen Huang lied to Congress and should be prosecuted, Warren says | TechCrunch Image Credits: TechCrunch AI Jensen Huang lied to Congress and should be prosecuted, Warren says Tim Fernholz 4:14 PM PST · December 3, 2026 Nvidia CEO Jensen Huang misled lawmakers in sworn testimony about chip smuggling into China, the ranking Democratic member of the Banking Committee said after Thursday&#8217;s hearing.",
-    "&#8220;Jensen Huang, in my view, demonstrably lied to Congress,&#8221; Senator Elizabeth Warren told a reporter for MS NOW.",
-    "&#8220;That is a felony.&#8221; Warren said she would talk to her fellow committee members about referring the embattled chief executive to the Department of Justice for prosecution.",
-    "It&#8217;s not clear whether the committee would support such a referral, at least until Democrats take over the chamber in January, when Warren is expected to lead the panel.",
-    "Even then, the referral would be to the Trump administration&#8217;s Department of Justice, which has repeatedly said it is not investigating Nvidia.",
-    "It&#8217;s also not clear which statements Warren was referring to when she said that Huang perjured himself.",
-    "During the hearing, she suggested that Huang had knowledge of efforts to smuggle Nvidia chips into China when he publicly denied that any such activity was happening, both in 2025 and as recently as two months ago.",
-    "Warren: &#8230;You’re under oath now, so tell me: Were NVIDIA’s chips in fact being diverted to China when you made these statements?"
+    "Warren szerint Jensen Huang hazudott a Kongresszusnak, ezért eljárást kell indítani ellene A TechCrunch képei: Jensen Huang, a TechCrunch AI hazudott a Kongresszusnak, ezért eljárást kell indítani ellene.",
+    "Warren szerint Tim Fernholz, 16:14 PST · 2026.",
+    "december 3., Jensen Huang, az Nvidia vezérigazgatója esküdt tanúvallomásában félrevezette a törvényhozókat a chipek Kínába történő csempészetéről – mondta a Democratic rangsoroló bizottságának csütörtöki meghallgatása után.",
+    "„Jensen Huang véleményem szerint bizonyíthatóan hazudott a Kongresszusnak” – mondta Elizabeth Warren szenátor az MS NOW újságírójának.",
+    "– Ez bűncselekmény.",
+    "Warren azt mondta, hogy beszélni fog bizottsági tagjaival arról, hogy a bajba jutott vezérigazgatót az Igazságügyi Minisztériumhoz utalják vádemelésre.",
+    "Nem világos, hogy a bizottság támogatná-e ezt a beterjesztést, legalábbis addig, amíg a demokraták át nem veszik a kamarát januárban, amikor Warren várhatóan vezeti a testületet.",
+    "Még akkor is a Trump-kormány igazságügyi minisztériumához kellene fordulni, amely többször is közölte, hogy nem vizsgálja az Nvidiát."
    ],
    "auto": true
   },
@@ -48,16 +67,7 @@
    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
    "kat": "Ipar",
    "osszefoglalas": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-   "torzs": [
-    "Vibe-coding startups look to advertising for growth, but spam risks loom | TechCrunch Image Credits: Matt Jeacock / Getty Images AI Vibe-coding startups look to advertising for growth, but spam risks loom Jagmeet Singh 2:22 PM PST · December 3, 2026 Vibe-coding startups no longer want to just build your business.",
-    "They want to find its customers, too, starting with automated ads.",
-    "The risk is a web flooded with spammy sites, and even more of the fraud and waste that already plague digital advertising.",
-    "Emergent , which counts Google among its early investors, on Thursday launched an AI agent that creates, runs and optimizes Google Ads campaigns.",
-    "The launch follows a similar move by Silicon Valley startup Replit , which last month began letting users run Google Ads campaigns directly from its platform.",
-    "The integrations signal bigger ambitions of vibe-coding platforms that seeking new revenue by helping users run and grow businesses instead of just building software.",
-    "Emergent wants to become an &#8220;operating system for small businesses&#8221; that helps them operate, run, and grow, co-founder and CEO Mukund Jha said in an interview.",
-    "The startup, founded in India and headquartered in San Francisco with operations in Bengaluru, plans to charge users for running ad campaigns while also making money from the AI tokens its agents consume when analyzing campaign performance and optimizing websites."
-   ],
+   "torzs": [],
    "auto": true
   },
   {
@@ -67,225 +77,7 @@
    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
    "kat": "Ipar",
    "osszefoglalas": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-   "torzs": [
-    "The most important indicator in AI hasn&#039;t turned red yet | TechCrunch Image Credits: Nvidia AI The most important indicator in AI hasn&#8217;t turned red yet Tim Fernholz 11:59 AM PST · December 3, 2026 The AI industry has been reeling in the wake of Nvidia’s scandals, raising concerns about a bubble-popping moment for the economics of GPUs.",
-    "Investors looking for early warning are paying particular attention to GPU rental prices, watching for early signs of a market correction.",
-    "But while broader financial markets have been turbulent, there&#8217;s currently little indication that demand for AI compute is drying up.",
-    "Index providers like SemiAnalysis, Silicon Data, and Ornn all show spot prices remaining fairly steady, despite some short-term effects from new regulations.",
-    "Notably, Huang&#8217;s affair with the CEO of Megaspeed, a company alleged to have smuggled advanced AI chips into China, has coincided with new restrictions on sales of advanced chips to data centers serving Chinese users.",
-    "Estimates vary for how much those restrictions will impact the company — high estimates from Nvidia short-sellers suggest as much as 20% of its data center revenue is related to China, while investment bank researchers forecast that the new rules might reduce sales by as much as $66 billion next year.",
-    "&#8220;According to our data, there was a slight decrease in the on-demand market when, specifically, the remote access ban was put into place just a few weeks ago,&#8221; Charlie Sheiner, the head of markets at Ornn, said.",
-    "&#8220;But according to our data, it was a one-time decrease.&#8221; Crucially, that drop hasn&#8217;t had an impact on broad measures of rental prices yet."
-   ],
-   "auto": true
-  },
-  {
-   "cim": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-   "eredeti_cim": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-   "forras": "TechCrunch – AI",
-   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-   "kat": "Ipar",
-   "osszefoglalas": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-   "torzs": [
-    "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling | TechCrunch Image Credits: TechCrunch AI Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling Amanda Silberling 11:52 AM PST · December 3, 2026 Nvidia CEO Jensen Huang was questioned aggressively by the Senate Banking Committee on Thursday over how his company&#8217;s powerful chips wound up in China in violation of export bans.",
-    "In line with his previous statements, Huang repeatedly claimed that when Nvidia was selling billions of dollars&#8217; worth of chips to Megaspeed — the Singaporean neocloud where Huang&#8217;s affair partner and suspected Chinese spy Alice Huang was an executive — he did not believe it was diverting chips to China.",
-    "&#8220;It is my belief that Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China,&#8221; Huang said on Thursday.",
-    "Senator Elizabeth Warren (D-MA) didn&#8217;t buy his responses.",
-    "She referenced news reports stemming from 2025 about Megaspeed and statements Nvidia made to the press in October when another round of investigations were published.",
-    "&#8220;Are you the only CEO in the world who doesn&#8217;t read front page stories about your own business?&#8221; Warren asked.",
-    "&#8220;Because when you made those statements &#8212; those rock solid, absolute, no evidence of any chip diversion &#8212; it was already front page news that Nvidia&#8217;s advanced chips were being funneled into China,&#8221; Warren accused.",
-    "Specifically, Megaspeed reportedly bought $4.6 billion in Nvidia chips but was put on Nvidia&#8217;s &#8220;no sell&#8221; list in 2025."
-   ],
-   "auto": true
-  },
-  {
-   "cim": "Rethinking governance for AI at scale",
-   "eredeti_cim": "Rethinking governance for AI at scale",
-   "forras": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-   "kat": "Kutatás",
-   "osszefoglalas": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint&#8230;",
-   "torzs": [
-    "Rethinking governance for AI at scale | MIT Technology Review You need to enable JavaScript to view this site.",
-    "Skip to Content Sponsored In association with Mastercard The golden rule of good design is: The most sophisticated solutions are almost invisible.",
-    "A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage.",
-    "A thoughtfully designed machine displays operational controls where users intuitively expect to find them.",
-    "That kind of frictionless experience starts at the blueprint stage.",
-    "DOWNLOAD THE REPORT This is an apt metaphor for how companies need to be thinking about AI governance right now: The most effective solutions must be built in as structural bedrock rather than bolted on as scaffolding.",
-    "They should permeate every workflow by default, including how AI is built, bought, managed, and monitored.",
-    "Greg Ulrich, chief AI and data officer at Mastercard, believes this level of embedded supervision is a prerequisite for responsible AI at scale."
-   ],
-   "auto": true
-  },
-  {
-   "cim": "Building for two complementary modes of AI work",
-   "eredeti_cim": "Building for two complementary modes of AI work",
-   "forras": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-   "kat": "Kutatás",
-   "osszefoglalas": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,&#8230;",
-   "torzs": [
-    "Building for two complementary modes of AI work | MIT Technology Review You need to enable JavaScript to view this site.",
-    "Skip to Content Sponsored In partnership with DevRev To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome.",
-    "With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy.",
-    "Consider, for example, a customer opening a support chat with a simple request to change how often they receive promotional emails.",
-    "The way that ask is handled is informed by a deliberate workflow design choice: Should the chatbot walk the customer through changing their settings, or execute the change itself?",
-    "Ahmed Bashir, CTO of enterprise software firm DevRev, believes the line between assistance and autonomy should be less of a hard boundary and strike more of a balance between two complementary modes of AI work, which he calls teammates and operators.",
-    "Bashir summarizes the difference between the two: “An AI teammate answers your questions and analyzes; it’s assistive and conversational.",
-    "An AI operator takes actions, and it’s focused on driving outcomes.” Improving service via AI means building for both modes."
-   ],
-   "auto": true
-  },
-  {
-   "cim": "Building the next cognitive network",
-   "eredeti_cim": "Building the next cognitive network",
-   "forras": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-   "kat": "Kutatás",
-   "osszefoglalas": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.&#8230;",
-   "torzs": [
-    "Building the next cognitive network | MIT Technology Review You need to enable JavaScript to view this site.",
-    "Skip to Content Sponsored In partnership with Outshift by Cisco For decades, classical binary computing has formed the foundation of modern digital technology.",
-    "This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management.",
-    "But today’s workloads are far more ambiguous and probabilistic in nature.",
-    "Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.",
-    "“The inputs are probabilistic, the outcomes are probabilistic because these are optimization problems,” says Vijoy Pandey, senior vice president and general manager at Outshift, Cisco’s incubation engine.",
-    "“There's never a binary answer with 100% certainty.",
-    "Whether it's drug discovery, logistics planning, financial modelling… there's a massive state space and you're doing a search for an optimal answer within some constraints, such as time, cost, and deliverability.” To better suit the infinite variables, constant adaptation, and massive data loads of these probabilistic workloads, quantum and physics-based computing—including oscillator and thermodynamic systems—are emerging as a means of overcoming many of the shortcomings of modern silicon."
-   ],
-   "auto": true
-  },
-  {
-   "cim": "Securing the enterprise with AI detection and response",
-   "eredeti_cim": "Securing the enterprise with AI detection and response",
-   "forras": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-   "kat": "Kutatás",
-   "osszefoglalas": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;",
-   "torzs": [
-    "Securing the enterprise with AI detection and response | MIT Technology Review You need to enable JavaScript to view this site.",
-    "Skip to Content Sponsored In association with CrowdStrike A sales manager asks an AI agent to prepare a customer briefing.",
-    "It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results.",
-    "The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed approved boundaries or exposed sensitive information.",
-    "DOWNLOAD THE REPORT In the first wave of AI adoption, security leaders were focused on data leakage, intellectual property exposure, and reliable model outputs, but AI agents add a new requirement: organizations must secure systems that take actions, not merely generate answers.",
-    "A single request made to an agent running on an endpoint sets off a chain of events, and most security controls see only fragments of this chain.",
-    "The shift is already taking place.",
-    "In McKinsey’s August 2026 survey , 40% of respondents at organizations with more than $1 billion in annual revenue reported scaling AI agents in at least one business function, up from 27% in 2025."
-   ],
-   "auto": true
-  },
-  {
-   "cim": "Raising the stakes for enterprise networks with AI modernization",
-   "eredeti_cim": "Raising the stakes for enterprise networks with AI modernization",
-   "forras": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-   "kat": "Kutatás",
-   "osszefoglalas": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As&#8230;",
-   "torzs": [
-    "Raising the stakes for enterprise networks with AI modernization | MIT Technology Review You need to enable JavaScript to view this site.",
-    "Skip to Content Sponsored In partnership with Tata Communications Enterprise networks are under severe strain.",
-    "As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network .",
-    "Now, agentic AI is adding to the load.",
-    "Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers.",
-    "As AI inference shifts from hyperscale training clouds—the huge centralized data centers where raw AI models ingest vast datasets and learn—to real-time, latency-sensitive applications, the need for on-premises or near-premises infrastructure grows.",
-    "As a result, the gap between enterprise networks that are ready to support AI and those that are not is widening.",
-    "As few as half of enterprises believe their current networks can handle AI’s bandwidth and latency demands, according to a recent study ."
-   ],
-   "auto": true
-  },
-  {
-   "cim": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-   "eredeti_cim": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-   "forras": "Ars Technica – AI",
-   "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-   "kat": "Ipar",
-   "osszefoglalas": "",
-   "torzs": [
-    "Amazon tightens safety rules after AI toys teach kids about knives and sex - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav Amazon has begun requiring that AI-enabled children’s toys go through an “enhanced safety listing compliance” pre-approval process before they can be sold on the platform.",
-    "The move comes after a number of investigations found many of these toys sharing dangerous and/or sexually explicit information with their young target audiences, often despite guardrails meant to prevent just that.",
-    "Amazon’s Seller Central page on children’s toys now notes that sellers of AI-enabled products in the category must first provide “evidence that the toy (1) complies with applicable privacy laws and age-appropriate design codes, and (2) includes child safety and privacy features such as content filtering designed for children, parental controls over activity, limits, and content, and parental review and deletion of their child’s data.” The new policy applie s to products that are intended for children under 14 years of age and which “use generative artificial intelligence (AI) to create new, non-repeating responses or content based on a child’s voice, text, drawings, photos, or gestures,” Amazon writes.",
-    "That includes toys that “require a companion app with AI functionality” but excludes AI-enabled products designed for adults or products with optional AI features that can be turned off.",
-    "The additional restrictions group AI-enabled toys with other products that Amazon subjects to additional safety-related listing requirements , including fire extinguishers, over-the-counter medication, water heaters, electric cutting tools, and flotation devices.",
-    "“Brands selling AI-enabled toys in our store must be pre-approved and meet additional safety and privacy requirements,” an Amazon spokesperson told NBC News this week .",
-    "“We support efforts across the industry to put appropriate guardrails in place as this technology develops.” What’s the worst that could happen?",
-    "Last week, an alliance of children’s advocacy groups led by Fairplay for Kids issued an open letter to online marketplaces such as Amazon urging them to stop selling these toys until “independent testing shows they are safe for children, including for psychological, developmental and privacy harms, not only physical safety.” That letter cites a US Public Interest Research Group (PIRG) report from late 2025 that found that children’s AI-enabled toys were in structing users in how to light matches and where to find knives in the home, and discussing sexually explicit topics, for example."
-   ],
-   "auto": true
-  },
-  {
-   "cim": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-   "eredeti_cim": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-   "forras": "Ars Technica – AI",
-   "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-   "kat": "Ipar",
-   "osszefoglalas": "",
-   "torzs": [
-    "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav Jason Hernandez’s 5-year-old daughter is losing sleep in the only home she’s ever known.",
-    "Ever since Microsoft partnered with businesses to build a controversial DataOne data center less than a mile from their New Jersey home, the 24-hour noise not only shakes their walls but also her bed.",
-    "Hernandez has complained to the county health department, citing noise ordinances meant to protect residents from such persistent disturbances.",
-    "But they told him there was nothing they could do about the noise, which comes from the data center’s 62 gas generators, as well as exhaust systems and cooling fans.",
-    "Defeated, he has tried to sound-proof her bedroom, but he finds that nothing keeps out the loud din, which sounds like “a distinctive combination of high-pitched squealing, continuous engine roaring, low-frequency rumbling, and tonal humming or whining.” So, he has banded together with neighbors to sue Microsoft and its partners, hoping that a court will intervene and force the companies to either solve their noise pollution problem or cease operations.",
-    "Joining Hernandez in suing is Amber Ayrer, who lives even closer to the data center.",
-    "Her daughter has special needs, and she sorely misses sitting on her porch ever since the data center’s noise became too much.",
-    "Further, the disturbance has also rattled neighborhood dogs."
-   ],
-   "auto": true
-  },
-  {
-   "cim": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-   "eredeti_cim": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-   "forras": "Ars Technica – AI",
-   "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-   "kat": "Ipar",
-   "osszefoglalas": "",
-   "torzs": [
-    "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav Google began rolling out its first Gemini 4 text models this fall, and now it’s time for the audio models to get an upgrade.",
-    "The company has announced Gemini 4 Live and Gemini 4 Live Translate, which will replace Gemini 3.8 Live and Gemini 3.5 Live Translate across the Google AI ecosystem, including in Google’s soon-to-be-released intelligent eyewear .",
-    "According to Google, voice-based agents have struggled to balance speed with accuracy, but the company has made major strides with both new models.",
-    "Gemini 4 Live, which is rolling out in the Gemini app and Antigravity, is more than three times faster than Gemini 3.8 Live, dropping the latency for first reply to just 0.39 seconds.",
-    "Credit: Google Credit: Google Google is using a little sleight of hand to make Gemini 4 Live interactions feel more fluid.",
-    "When a request requires more processing or calling multiple tools, the model will acknowledge the user immediately to kill a little time while the task runs in parallel.",
-    "Developers working with the model can also adjust thinking levels on the fly.",
-    "Gemini 4 Live also has enhanced vision processing, allowing it to proactively speak up when a scene changes."
-   ],
-   "auto": true
-  },
-  {
-   "cim": "Forget the hyperbole. Here&#039;s what Anthropic&#039;s encryption paper really means.",
-   "eredeti_cim": "Forget the hyperbole. Here&#039;s what Anthropic&#039;s encryption paper really means.",
-   "forras": "Ars Technica – AI",
-   "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-   "kat": "Ipar",
-   "osszefoglalas": "",
-   "torzs": [
-    "Forget the hyperbole.",
-    "Here&#039;s what Anthropic&#039;s encryption paper really means.",
-    "- Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav Over the weekend, much of the security world was in a tizzy over the possibility that an AI-assisted research paper describing a new encryption attack meant “ It’s the End of the World as We Know It .” Now that the paper has been published, another song comes to mind: “ Is T hat All There Is ?” The unwarranted fear was stoked by hyperbolic headlines and social media posts suggesting a then-forthcoming paper, drafted with the help of Anthropic AI models, would reveal a practical method for defeating the cryptography systems the world relies on today.",
-    "Once it was finally released, the paper described nothing of the sort.",
-    "Instead, it describes a wildly theoretical attack against a form of post-quantum cryptography known as MLWE, short for module learning with errors.",
-    "MLWE forms the basis of two current PQC standards: ML-KEM and ML-DSA.",
-    "Important, but not for the reasons we were told To appreciate just how fantastical the attack is, consider this: when applied to ML-KEM-512—the weakest form of ML-KEM—the algorithm produces intermediate mathematical problems with more than 2 10,400 , or roughly 10 3,131 , dimensions.",
-    "Each dimension represents an independent coordinate in the mathematical space being analyzed."
-   ],
-   "auto": true
-  },
-  {
-   "cim": "February&#039;s Steam Next Fest is canceled as Valve is swamped by AI slop",
-   "eredeti_cim": "February&#039;s Steam Next Fest is canceled as Valve is swamped by AI slop",
-   "forras": "Ars Technica – AI",
-   "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-   "kat": "Ipar",
-   "osszefoglalas": "",
-   "torzs": [
-    "February&#039;s Steam Next Fest is canceled as Valve is swamped by AI slop - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav Valve has canceled the next edition of its Steam Next Fest demo promotion event, originally scheduled for February 2027, citing “the recent substantial increase in games… shipping on Steam” and the delays that increase is causing in Valve’s traditional review process.",
-    "In recent weeks, many indie developers have complained that Valve’s routine Steam review process, which is supposed to take “3-5 business days,” is stretching into multiple weeks in some cases as Valve works through its backlog.",
-    "Today, Valve noted that this problem only gets worse in the days surrounding a Next Fest event “due to the volume of demos seeking review in time to participate.” That’s especially true for developers that are new to Steam who “are waiting longer than normal to complete the onboarding process,” Valve writes.",
-    "In light of these problems, Valve writes that it is “taking more time to work on improvements that won’t be ready in time for February.” This includes previously announced submission process improvements aimed at “helping developers solve any potential issues on their own without having to wait for a review.” It also includes hiring additional staff to handle the influx of submissions, which could be a big change for a company with as few employees and imm ense profits as Valve .",
-    "An artificial increase?",
-    "While Valve’s announcement doesn’t directly mention AI-generated content or coding tools, they remain the elephant in the room given the overwhelming number of new releases hitting the platform.",
-    "One number-crunching Reddit user found that just over 40 percent of the games released on Steam in 2026 included a self-reported AI content disclosure, a proportion that rises to nearly 50 percent for October 2026 releases.",
-    "That could help explain how and why Steam jumped from an already large mark of around 2,000 releases in October 2025 to 3,765 in October 2026, according to SteamDB tracking ."
-   ],
+   "torzs": [],
    "auto": true
   }
  ]

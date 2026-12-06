@@ -41,17 +41,18 @@ p{margin:0 0 1em}
 .uj-sor{margin-top:.8rem}
 /* ---------------- MI-pulzus forgó ---------------- */
 .ticker{position:relative;overflow:hidden;background:var(--tinta);color:var(--hatter);border-bottom:2px solid var(--arany);display:flex;align-items:center}
-.ticker-track{display:flex;gap:3.5rem;white-space:nowrap;padding:.55rem 1rem;animation:pulzus 60s linear infinite;will-change:transform}
+.ticker-track{display:flex;gap:3.5rem;white-space:nowrap;padding:.55rem 1rem;animation:pulzus 120s linear infinite;will-change:transform}
+.ticker:hover .ticker-track,.ticker:focus-within .ticker-track{animation-play-state:paused}
 .ticker-item{display:inline-block;font-size:.85rem}
-.ticker-item strong{color:var(--arany);font-weight:700;margin-right:.5rem;letter-spacing:.06em;text-transform:uppercase;font-size:.72rem}
+.ticker-item strong{color:#E7BC4B;font-weight:700;margin-right:.5rem;letter-spacing:.06em;text-transform:uppercase;font-size:.72rem}
 @keyframes pulzus{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.ticker-pause{background:none;border:0;color:var(--hatter);cursor:pointer;padding:.5rem .8rem;line-height:1;flex-shrink:0}
+.ticker-pause{background:none;border:0;color:var(--hatter);cursor:pointer;padding:.5rem;line-height:1;flex-shrink:0;min-width:44px;min-height:44px;display:grid;place-items:center}
 .ticker-pause:hover{color:var(--arany)}
 .ticker.szunet .ticker-track{animation-play-state:paused}
 /* ---------------- Navigáció ---------------- */
 .nav{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--hatter) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--sav)}
 .nav-sor{display:flex;align-items:center;gap:1.2rem;min-height:64px}
-.logo{font-family:var(--fsz);font-weight:700;font-size:1.45rem;text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
+.logo{font-family:var(--fsz);font-weight:700;font-size:1.45rem;text-decoration:none;letter-spacing:-.01em;white-space:nowrap;display:inline-flex;align-items:center;min-height:44px}
 .logo-mi{color:var(--arany);font-style:italic}
 .nav-linkek{display:flex;gap:1.1rem;margin-inline:auto;white-space:nowrap}
 .nav-linkek a{text-decoration:none;font-size:.92rem;font-weight:600;color:var(--tinta-masod);position:relative;padding:.4rem 0}
@@ -59,11 +60,11 @@ p{margin:0 0 1em}
 .nav-linkek a:hover::after,.nav-linkek a[data-akt]::after{width:100%}
 .nav-linkek a:hover,.nav-linkek a[data-akt]{color:var(--eloter)}
 .nav-akciok{display:flex;align-items:center;gap:.6rem}
-.nav-nyit{display:none;background:none;border:1px solid var(--sav);border-radius:var(--rad-kicsi);padding:.55rem;cursor:pointer}
+.nav-nyit{display:none;background:none;border:1px solid var(--sav);border-radius:var(--rad-kicsi);padding:.55rem;cursor:pointer;min-width:44px;min-height:44px;place-items:center}
 .nav-nyit span{display:block;width:20px;height:2px;background:var(--eloter);margin:4px 0}
-.kereso-nyit{display:flex;align-items:center;gap:.4rem;background:none;border:1px solid var(--sav);border-radius:999px;padding:.5rem .9rem;color:var(--tinta-masod);cursor:pointer;font-size:.85rem}
+.kereso-nyit{display:flex;align-items:center;gap:.4rem;background:none;border:1px solid var(--sav);border-radius:999px;padding:.5rem .9rem;min-height:44px;color:var(--tinta-masod);cursor:pointer;font-size:.85rem}
 .kereso-nyit:hover{border-color:var(--arany);color:var(--eloter)}
-.tema-valt{background:none;border:1px solid var(--sav);border-radius:999px;width:38px;height:38px;display:grid;place-items:center;cursor:pointer;color:var(--tinta-masod)}
+.tema-valt{background:none;border:1px solid var(--sav);border-radius:999px;width:44px;height:44px;display:grid;place-items:center;cursor:pointer;color:var(--tinta-masod);flex-shrink:0}
 .tema-valt:hover{border-color:var(--arany);color:var(--eloter)}
 .ikon-hold{display:none}
 [data-tema="sotet"] .ikon-nap{display:block}
@@ -71,8 +72,7 @@ p{margin:0 0 1em}
 [data-tema="vilagos"] .ikon-nap{display:none}
 [data-tema="vilagos"] .ikon-hold{display:block}
 /* ---------------- Gombok ---------------- */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font-family:inherit;font-weight:600;font-size:.95rem;border-radius:999px;padding:.85rem 1.6rem;min-height:44px;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:var(--hilt-valt,transform .18s ease,background-color .2s ease,color .2s ease,border-color .2s ease,box-shadow .2s ease)}
-.btn{transition:transform .18s ease,background-color .2s ease,color .2s ease,border-color .2s ease,box-shadow .2s ease}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font-family:inherit;font-weight:600;font-size:.95rem;border-radius:999px;padding:.85rem 1.6rem;min-height:44px;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:transform .18s ease,background-color .2s ease,color .2s ease,border-color .2s ease,box-shadow .2s ease}
 .btn-primary{background:var(--tinta);color:#fff}
 .btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(22,48,91,.25);background:#1E5ED2;color:#fff}
 [data-tema="sotet"] .btn-primary{background:var(--arany);color:#141210}
@@ -116,7 +116,7 @@ p{margin:0 0 1em}
 [data-tema="sotet"] .age-pill[aria-pressed="true"]{background:var(--arany);border-color:var(--arany);color:#141210}
 .age-reset{border-style:dashed}
 /* ---------------- Kártyák ---------------- */
-.kartya-racs{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.2rem}
+.kartya-racs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:1.2rem}
 .kartya-3{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
 .kartya-4{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
 .card{display:flex;flex-direction:column;gap:.55rem;background:var(--kartya);border:1px solid var(--sav);border-radius:var(--rad-nagy);padding:1.4rem;text-decoration:none;color:var(--eloter);box-shadow:var(--kartya-arnyek);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
@@ -249,7 +249,7 @@ p{margin:0 0 1em}
   .foglalom-sor{grid-template-columns:1fr;gap:.3rem}
   .footer-racs{grid-template-columns:1fr}
   .hero{padding-top:2.6rem}
-  .ticker-track{animation-duration:80s}
+  .ticker-track{animation-duration:150s}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto}
@@ -265,7 +265,7 @@ p{margin:0 0 1em}
 .folytatas-kartya{flex-direction:row;align-items:center;justify-content:space-between;gap:1.2rem;flex-wrap:wrap}
 .folytatas-kartya .hero-cimke{margin-bottom:.3rem}
 /* MI-pulzus kártyák */
-.kartya-2{grid-template-columns:repeat(auto-fill,minmax(340px,1fr))}
+.kartya-2{grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr))}
 .pulzus-kartya{font-family:var(--fsz);font-size:1.15rem;font-style:italic;line-height:1.5;color:var(--tinta-masod)}
 /* Lecke eszközsáv */
 .lecke-eszkozok{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin:1.2rem 0;padding:.8rem 0;border-top:1px dashed var(--sav);border-bottom:1px dashed var(--sav)}
@@ -340,7 +340,7 @@ p{margin:0 0 1em}
 /* ============================================================
    LÁTHATATLAN 12-OSZLOPOS GRID — minden blokk ehhez igazodik
    ============================================================ */
-.grid12{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(.75rem,1.6vw,1.5rem)}
+.grid12{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(.75rem,1.6vw,1.5rem);min-width:0}
 .grid12>*{min-width:0}
 .g-3{grid-column:span 3}.g-4{grid-column:span 4}.g-5{grid-column:span 5}
 .g-6{grid-column:span 6}.g-7{grid-column:span 7}.g-8{grid-column:span 8}.g-9{grid-column:span 9}.g-12{grid-column:span 12}
@@ -352,7 +352,7 @@ p{margin:0 0 1em}
   border-top:1px solid var(--sav);border-bottom:1px solid var(--sav);margin:.5rem 0 1rem}
 .age-bar .age-bar-cimke{min-width:auto;font-size:.78rem;font-weight:700;letter-spacing:.1em;
   text-transform:uppercase;color:var(--arany-erintet);margin-right:.5rem}
-.age-bar .age-pill{padding:.45rem .95rem;min-height:40px;font-size:.83rem}
+.age-bar .age-pill{padding:.45rem .95rem;min-height:44px;font-size:.83rem}
 .age-bar .age-reset{margin-left:auto}
 /* Nav: soha ne törjön két sorba */
 .nav-linkek a{white-space:nowrap}
@@ -413,3 +413,262 @@ p{margin:0 0 1em}
 .nav-fiok{display:inline-flex;align-items:center;gap:.4rem;font-size:.85rem;font-weight:600;color:var(--tinta-masod);text-decoration:none;padding:.5rem .8rem;border-radius:999px;border:1px solid var(--sav);min-height:38px}
 .nav-fiok:hover{border-color:var(--arany);color:var(--arany-erintet)}
 @media (max-width:1100px){.nav-fiok span{display:none}}
+
+/* ============================================================
+   UPGRADE 2026-12-06 — UX/UI audit javítások
+   Minden szám mért (Playwright 390×844 / 1440×900).
+   ============================================================ */
+
+/* ---------- C1: mobil vízszintes túlcsordulás megszüntetése ---------- */
+.nav-sor{min-width:0;gap:.75rem}
+.nav-akciok{flex-shrink:0;gap:.45rem}
+.logo{flex-shrink:0}
+@media (max-width:860px){
+  /* a Hírlevél gomb a mobilmenübe kerül — ez okozta a +49px túlcsordulást */
+  .nav-akciok .btn-primary{display:none}
+  .nav-akciok{gap:.35rem}
+  .nav-akciok .kereso-nyit{padding:.5rem;min-width:44px;justify-content:center}
+}
+/* a Hírlevél link CSAK a lenyíló mobilmenüben látszik */
+.nav-linkek a.mobil-hirlevel{display:none}
+@media (max-width:860px){
+  .nav-linkek.nyitva a.mobil-hirlevel{display:flex;margin-top:.7rem;background:var(--tinta);color:#fff;
+    border-radius:999px;padding:.85rem 1.2rem;justify-content:center;font-weight:700;text-decoration:none}
+  [data-tema="sotet"] .nav-linkek.nyitva a.mobil-hirlevel{background:var(--arany);color:#141210}
+}
+
+/* ---------- C3: érintőfelület minimum 44×44 ---------- */
+.nav-fiok{min-width:44px;min-height:44px;justify-content:center}
+.btn-sm{min-height:44px}
+.age-pill{min-height:44px;display:inline-flex;align-items:center}
+.nav-linkek a{min-height:44px;display:inline-flex;align-items:center}
+.footer a{min-height:32px;display:inline-flex;align-items:center}
+.kereso-reteg button,.kereso-reteg a{min-height:44px}
+
+/* ---------- C4: korosztály-sáv kompakt, egy sor, görgethető ---------- */
+.age-bar-belso{max-width:820px}
+.age-bar{display:flex;flex-wrap:nowrap;align-items:center;gap:.45rem;padding:.7rem 0 .8rem;
+  border-top:1px solid var(--sav);border-bottom:1px solid var(--sav);margin:.5rem 0 .9rem;
+  overflow-x:auto;scrollbar-width:thin;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+.age-bar::-webkit-scrollbar{height:4px}
+.age-bar::-webkit-scrollbar-thumb{background:var(--sav);border-radius:2px}
+.age-bar>*{flex-shrink:0;scroll-snap-align:start}
+.age-bar .age-bar-cimke{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--arany-erintet);margin-right:.35rem}
+.age-bar .age-pill{padding:.4rem .85rem;font-size:.8rem;border-radius:999px}
+.age-bar .age-reset{margin-left:auto;padding:.4rem .8rem;font-size:.8rem}
+@media (max-width:640px){
+  .age-bar{padding:.55rem .1rem .65rem}
+  .age-bar .age-bar-cimke{font-size:.66rem}
+}
+
+/* ---------- H1: a hero ne nyelje el a viewportot ---------- */
+.hero{padding-top:clamp(1.6rem,4vw,2.8rem)!important;padding-bottom:clamp(1.4rem,3vw,2.2rem)!important}
+.hero-cim{font-size:clamp(2rem,4.6vw,3.35rem)!important;line-height:1.08!important;letter-spacing:-.02em}
+.hero-cimke{margin-bottom:.7rem}
+.hero-leiras{font-size:clamp(1rem,1.4vw,1.16rem);max-width:58ch;margin-top:.9rem}
+.hero-akciok{margin-top:1.3rem;gap:.6rem;flex-wrap:wrap}
+.hero-meta{margin-top:1rem;font-size:.82rem;color:var(--halvany-eloter);display:flex;gap:1rem;flex-wrap:wrap}
+/* tartalom-utalás a fold alatt: a hero után látszik valami a következő blokkból */
+.hero-compact{padding-bottom:1rem!important}
+
+/* ---------- H2: cikk fejléc és törzs egy rácson ---------- */
+.cikk-fej .wrap{max-width:var(--cikk-meret)}
+.cikk-torzs{max-width:var(--cikk-meret)}
+:root{--cikk-meret:46rem}
+.cikk-cim{max-width:none}
+.cikk-rovid{max-width:var(--cikk-meret)}
+.cikk-vissza{margin-bottom:.9rem}
+
+/* ---------- H5/H6: egységes olvasási mérték ---------- */
+.lecke-torzs{max-width:44rem;font-size:1.08rem;line-height:1.72}
+.lecke-torzs p{margin-bottom:1.35rem}
+.cikk-torzs{font-size:1.08rem;line-height:1.75}
+.lecke-rovid{max-width:44rem}
+
+/* ---------- H3: napi kérdés kétoszlopos, nincs holt tér ---------- */
+.napi-kerdes-racs{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:1.5rem;align-items:start}
+@media (max-width:820px){.napi-kerdes-racs{grid-template-columns:1fr}}
+.napi-kerdes-info{background:var(--arany-hatter);border:1px solid color-mix(in srgb,var(--arany) 25%,transparent);
+  border-radius:var(--rad-nagy);padding:1.2rem 1.3rem}
+.napi-kerdes-info h3{font-family:var(--fsz-test);font-size:.75rem;text-transform:uppercase;letter-spacing:.11em;
+  color:var(--arany-erintet);margin-bottom:.5rem}
+.napi-kerdes-info p{font-size:.92rem;color:var(--tinta-masod);margin:0}
+
+/* ---------- M2: theme-color a valós világos háttér ---------- */
+/* (a build.py-ban javítva) */
+
+/* ---------- M4: olvasási folyamatjelző ---------- */
+.olvas-jelzo{position:fixed;top:0;left:0;height:3px;width:0;background:var(--arany);z-index:60;
+  transition:width .1s linear;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.olvas-jelzo{transition:none}}
+
+/* ---------- M5: vissza a tetejére ---------- */
+.fel-gomb{position:fixed;right:1.1rem;bottom:1.1rem;z-index:55;width:48px;height:48px;border-radius:50%;
+  border:1px solid var(--sav);background:var(--kartya);color:var(--tinta);display:grid;place-items:center;
+  cursor:pointer;box-shadow:var(--kartya-arnyek);opacity:0;visibility:hidden;transform:translateY(8px);
+  transition:opacity .2s ease,transform .2s ease,visibility .2s}
+.fel-gomb.lathato{opacity:1;visibility:visible;transform:none}
+.fel-gomb:hover{border-color:var(--arany);color:var(--arany-erintet)}
+@media (max-width:640px){.fel-gomb{right:.8rem;bottom:.8rem;width:44px;height:44px}}
+
+/* ---------- ÚJ: morzsamenü ---------- */
+.morzs{font-size:.8rem;color:var(--halvany-eloter);margin-bottom:.9rem;display:flex;gap:.4rem;flex-wrap:wrap;align-items:center}
+.morzs a{color:var(--halvany-eloter);text-decoration:none}
+.morzs a:hover{color:var(--arany-erintet);text-decoration:underline}
+.morzs span[aria-hidden]{opacity:.5}
+
+/* ---------- ÚJ: tartalomjegyzék ---------- */
+.toc{background:var(--kartya);border:1px solid var(--sav);border-radius:var(--rad-nagy);padding:1.1rem 1.3rem;margin-bottom:1.8rem}
+.toc h2{font-family:var(--fsz-test);font-size:.75rem;text-transform:uppercase;letter-spacing:.11em;
+  color:var(--arany-erintet);margin-bottom:.6rem}
+.toc ol{margin:0;padding-left:1.2rem;font-size:.92rem;color:var(--tinta-masod)}
+.toc li{margin-bottom:.35rem}
+.toc a{text-decoration:none;color:var(--tinta-masod)}
+.toc a:hover{color:var(--arany-erintet);text-decoration:underline}
+
+/* ---------- ÚJ: kapcsolódó tartalom ---------- */
+.kapcsolodo{margin-top:2.4rem;padding-top:1.4rem;border-top:1px solid var(--sav)}
+.kapcsolodo h2{font-family:var(--fsz-test);font-size:.78rem;text-transform:uppercase;letter-spacing:.11em;
+  color:var(--arany-erintet);margin-bottom:.8rem}
+.kapcsolodo-lista{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:.8rem}
+.kapcsolodo-lista a{display:block;padding:.85rem 1rem;border:1px solid var(--sav);border-radius:var(--rad);
+  text-decoration:none;background:var(--kartya);transition:border-color .2s ease,transform .2s ease}
+.kapcsolodo-lista a:hover{border-color:var(--arany);transform:translateY(-2px)}
+.kapcsolodo-lista b{display:block;font-family:var(--fsz-test);font-size:.94rem;color:var(--eloter);margin-bottom:.2rem}
+.kapcsolodo-lista span{font-size:.8rem;color:var(--halvany-eloter)}
+
+/* ---------- ÚJ: megosztás sáv cikkekhez ---------- */
+.megosztas{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin-top:2rem;padding-top:1.2rem;border-top:1px solid var(--sav)}
+.megosztas-cimke{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--halvany-eloter)}
+.megosztas button,.megosztas a{min-height:44px;padding:.5rem .9rem;border:1px solid var(--sav);border-radius:999px;
+  background:var(--kartya);color:var(--tinta-masod);font-size:.82rem;font-weight:600;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;text-decoration:none}
+.megosztas button:hover,.megosztas a:hover{border-color:var(--arany);color:var(--arany-erintet)}
+
+/* ---------- ÚJ: fogalom-tooltip a leckeszövegben ---------- */
+.fogalom-hivas{border-bottom:1px dotted var(--arany);cursor:help;position:relative;color:inherit;text-decoration:none}
+.fogalom-hivas:hover,.fogalom-hivas:focus-visible{background:var(--arany-hatter)}
+.fogalom-buborek{position:absolute;z-index:70;max-width:26rem;background:var(--kartya);color:var(--eloter);
+  border:1px solid var(--sav);border-radius:var(--rad);padding:.8rem 1rem;box-shadow:var(--kartya-arnyek);
+  font-size:.86rem;line-height:1.5;font-family:var(--fsz-test);font-weight:400}
+
+/* ---------- ÚJ: szakasz-anchorok ---------- */
+.szakasz-anchor{scroll-margin-top:80px}
+
+/* ---------- ÚJ: nyomtatás cikkhez ---------- */
+@media print{
+  .ticker,.nav,.fel-gomb,.olvas-jelzo,.megosztas,.hero-akciok,.kapcsolodo,.cikk-cta,.footer{display:none!important}
+  .cikk-fej{padding-top:0}
+  body{background:#fff;color:#000;font-size:11pt}
+  .cikk-torzs{max-width:none;font-size:11pt}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-size:9pt;color:#444;word-break:break-all}
+}
+
+/* ---------- ÚJ: jobb fókusz a sötét témában ---------- */
+[data-tema="sotet"] :focus-visible{outline-color:var(--arany)}
+
+/* ---------- M7: aktív mobilmenü pont ---------- */
+@media (max-width:760px){
+  .nav-linkek a[data-akt]{background:var(--arany-hatter);color:var(--arany-erintet);
+    border-radius:var(--rad-kicsi);padding-inline:.7rem;margin-inline:-.7rem}
+  .nav-linkek a::after{display:none}
+}
+
+/* ---------- ÚJ: hero statisztika-sáv (tartalom-utalás a fold alatt) ---------- */
+.hero-statisztika{list-style:none;display:flex;gap:clamp(1.2rem,3vw,2.6rem);margin:1.5rem 0 0;padding:1.1rem 0 0;
+  border-top:1px solid var(--sav);flex-wrap:wrap}
+.hero-statisztika li{display:flex;flex-direction:column;gap:.1rem}
+.hero-statisztika b{font-family:var(--fsz);font-size:1.85rem;line-height:1;color:var(--arany);font-weight:700}
+.hero-statisztika span{font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;color:var(--halvany-eloter);font-weight:600}
+.hero-megjegyzes{display:none}
+
+/* ---------- ÚJ: "összes hír" kártya a rács kiegyensúlyozásához ---------- */
+.hirek-osszes{display:flex;flex-direction:column;justify-content:center;gap:.4rem;height:100%;
+  min-height:200px;padding:1.4rem;border:1px dashed var(--sav);border-radius:var(--rad);
+  text-decoration:none;background:transparent;transition:border-color .2s ease,background-color .2s ease}
+.hirek-osszes:hover{border-color:var(--arany);background:var(--arany-hatter)}
+.hirek-osszes b{font-family:var(--fsz-test);font-size:1rem;color:var(--arany-erintet)}
+.hirek-osszes span{font-size:.82rem;color:var(--halvany-eloter)}
+
+/* ---------- mobil navigáció: garantáltan elfér 390px-en ---------- */
+@media (max-width:480px){
+  .nav-sor{gap:.4rem;padding-inline:.7rem}
+  .logo{font-size:1.22rem;min-height:44px}
+  .nav-akciok{gap:.25rem}
+  .nav-fiok span{display:none}          /* csak az ikon */
+  .nav-fiok{min-width:44px;padding:.4rem}
+  .kereso-nyit{padding:.4rem;min-width:44px}
+  .tema-valt{width:44px;height:44px}
+  .nav-nyit{padding:.45rem;min-width:42px;min-height:42px}
+}
+@media (max-width:360px){
+  .logo{font-size:1.05rem}
+  .nav-akciok .tema-valt{width:40px}
+}
+
+/* ---------- 320px (WCAG 1.4.10 reflow minimum) — utolsó szigorítás ---------- */
+@media (max-width:340px){
+  .wrap{padding-inline:.7rem}
+  .nav-sor{padding-inline:.55rem;gap:.3rem}
+  .logo{font-size:1rem}
+  .nav-nyit{min-width:40px;padding:.4rem}
+  .nav-akciok .kereso-nyit,.nav-fiok,.tema-valt{min-width:40px;width:40px;height:40px}
+  .lecke-eszkozok{gap:.35rem;flex-wrap:wrap}
+  .lecke-eszkozok .eszkoz-gomb,.lecke-eszkozok button,.lecke-eszkozok a{font-size:.76rem;padding:.45rem .6rem;min-height:40px}
+  .hero-cim{font-size:clamp(1.6rem,8vw,2rem)!important}
+  .btn{padding:.75rem 1.1rem;font-size:.88rem}
+  .hero-akciok .btn{width:100%}
+  .quiz-opcio{gap:.45rem}
+  .age-bar-belso{max-width:none}
+  .kartya-racs{gap:.8rem}
+  .card,.lecke-oldal-box,.toc{padding:1rem}
+  .badges,.vizsga-opciok{min-width:0}
+  .lecke-torzs,.cikk-torzs{font-size:1rem}
+  .table-wrap,.mediaajanlat table{display:block;overflow-x:auto}
+}
+
+/* ---------- Tablet (761–1024px): a teljes menü nem fér el, ezért lenyíló ---------- */
+@media (max-width:1024px){
+  .nav-nyit{display:grid;place-items:center}
+  .nav-linkek{display:none;position:absolute;top:100%;left:0;right:0;background:var(--hatter);
+    border-bottom:1px solid var(--sav);flex-direction:column;padding:1rem 1.4rem;gap:.2rem;margin:0;z-index:45}
+  .nav-linkek.nyitva{display:flex}
+  .nav-linkek a{padding:.7rem 0;font-size:1rem;width:100%}
+  .nav-linkek a::after{display:none}
+  .nav-linkek a[data-akt]{background:var(--arany-hatter);color:var(--arany-erintet);
+    border-radius:var(--rad-kicsi);padding-inline:.7rem;margin-inline:-.7rem}
+  .nav-linkek a.mobil-hirlevel{display:none}
+  .nav-linkek.nyitva a.mobil-hirlevel{display:flex;margin-top:.7rem;background:var(--tinta);color:#fff;
+    border-radius:999px;padding:.85rem 1.2rem;justify-content:center;font-weight:700}
+  [data-tema="sotet"] .nav-linkek.nyitva a.mobil-hirlevel{background:var(--arany);color:#141210}
+  .nav-akciok .btn-primary{display:none}
+  .nav-akciok{gap:.35rem}
+  .nav-sor{min-width:0}
+  .logo{flex-shrink:0}
+}
+
+/* ---------- 1025–1380px: a menü sűrítése (a német feliratok hosszabbak) ---------- */
+@media (min-width:1025px) and (max-width:1380px){
+  .nav-sor{gap:.7rem}
+  .nav-linkek{gap:.75rem}
+  .nav-linkek a{font-size:.85rem}
+  .nav-akciok{gap:.3rem}
+  .kereso-nyit span{display:none}      /* csak ikon */
+  .kereso-nyit{padding:.5rem;min-width:44px;justify-content:center}
+  .nav-fiok span{display:none}
+  .nav-fiok{min-width:44px;padding:.5rem;justify-content:center}
+  .btn-sm{padding:.6rem 1rem;font-size:.85rem}
+  .logo{font-size:1.32rem}
+}
+/* ---------- 1025–1180px: a Hírlevél gomb a menübe kerül ---------- */
+@media (min-width:1025px) and (max-width:1180px){
+  .nav-akciok .btn-primary{display:none}
+}
+
+/* ---------- Tipográfiai polish: árva szavak megszüntetése ---------- */
+h1,h2,h3{text-wrap:balance}
+.hero-cim,.cikk-cim,.lecke-cim,.hero-kicsi-cim{text-wrap:pretty}
+p,.lecke-torzs p,.cikk-torzs p{text-wrap:pretty}
+/* hosszú szavak ne lógjanak ki soha */
+.lecke-torzs,.cikk-torzs,.cikk-rovid,.hero-leiras,.card,.news-item{overflow-wrap:break-word;hyphens:auto}
