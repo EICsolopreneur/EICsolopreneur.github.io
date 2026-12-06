@@ -102,7 +102,7 @@ def main():
     if not tetelek:
         print("egyetlen feed sem működött — nem írok üres kiadást"); sys.exit(0)
     kiadas={"datum":ma,"cim":ma+" napi MI-kiadás (teljes magyar cikkekkel)",
-            "tipus":"automatikus","tetelek":tetelek}
+            "forras_tipus":"automatikus","tipus":"automatikus","tetelek":tetelek}
     fajl.write_text(json.dumps(kiadas,ensure_ascii=False,indent=1),encoding="utf-8")
     print("OK:",fajl.name,len(tetelek),"teljes magyar cikk")
 

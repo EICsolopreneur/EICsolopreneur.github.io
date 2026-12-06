@@ -5,6 +5,7 @@ from content_data import MODULES, LESSONS, LEADERS, TOOLS, GLOSSARY, FACTS, SEED
 from content_extra import DIAGNOSTIC, QUIZ_BANK, MOTHOD
 from content_cikkek import torzs_hozzaadas, CIKK_TORZSEK
 import build_badges
+
 import i18n
 LANG="hu"
 PFX=""
@@ -34,20 +35,77 @@ def digests_osszes():
     for f in sorted(NEWS_GLOB.glob("news-*.json")):
         try:
             d = json.loads(f.read_text(encoding="utf-8"))
+            if not isinstance(d, dict) or not d.get("datum"):
+                print("  !! hírkiadás kihagyva (nincs datum):", f.name, file=__import__("sys").stderr)
+                continue
             d.setdefault("forras_tipus", "automatikus")
-            d.setdefault("cim", d["datum"]+" napi MI-kiadás")
+            if not d.get("cim"):
+                d["cim"] = d["datum"] + " napi MI-kiadás"
             osszes.append(d)
-        except Exception:
-            pass
+        except Exception as _e:
+            print("  !! hírkiadás hiba:", f.name, type(_e).__name__, _e, file=__import__("sys").stderr)
     osszes.sort(key=lambda d: d["datum"], reverse=True)
     torzs_hozzaadas(osszes)   # a szerkesztői tételek teljes cikktörzse
+    # A betöltött kiadásokat is fordítjuk — különben az automatikus hírek magyarul
+    # maradnak az /en/ és /de/ alatt (a fordit_adatok csak a SEED_DIGESTS-et látta).
+    if LANG != "hu":
+        osszes = fordit_kiadasok(osszes, LANG)   # az EREDMÉNYT kell visszaadni!
     return osszes
+
+_KIADAS_FORDIT = {}
+ATUGROTT_KIADAS = {"datum", "url", "link", "id", "mid", "ages", "percb", "v",
+                   "fajl", "icona", "tagok", "kategoria", "forras_tipus"}
+
+def fordit_kiadasok(kiadasok, lang):
+    """A hírkiadások szöveges mezőit lefordítja (cache-elt, nyelvenként egyszer)."""
+    if lang == "hu":
+        return kiadasok
+    gyorsito = _KIADAS_FORDIT.setdefault(lang, {})
+
+    def szovegek(x, ki):
+        if isinstance(x, str):
+            ki.append(x)
+        elif isinstance(x, list):
+            for i in x: szovegek(i, ki)
+        elif isinstance(x, dict):
+            for k, v in x.items():
+                if k not in ATUGROTT_KIADAS:
+                    szovegek(v, ki)
+
+    gyujto = []
+    szovegek(kiadasok, gyujto)
+    egyedi = list(dict.fromkeys([t for t in gyujto if t.strip()]))
+    hianyzo = [t for t in egyedi if i18n._kulcs(t) not in gyorsito]
+    if hianyzo:
+        try:
+            import os as _os
+            if _os.environ.get("KIMITTUD_GYORS") == "1":
+                friss = i18n.fordit_cache_csak(hianyzo, lang)
+            else:
+                friss = i18n.fordit_tomeg(hianyzo, lang, keret_masodperc=180)
+        except Exception:
+            friss = {}
+        for t in hianyzo:
+            k = i18n._kulcs(t)
+            if k in friss:
+                gyorsito[k] = friss[k]
+
+    def T(x):
+        if isinstance(x, str):
+            return gyorsito.get(i18n._kulcs(x), x) if x.strip() else x
+        if isinstance(x, list):
+            return [T(i) for i in x]
+        if isinstance(x, dict):
+            return {k: (v if k in ATUGROTT_KIADAS else T(v)) for k, v in x.items()}
+        return x
+
+    return T(kiadasok)
 
 NEWS_GLOB = ROOT/"content"/"news"
 
 def esc(x): return html.escape(str(x), quote=True)
 def slugify(s):
-    m = {"á":"a","é":"e","í":"i","ó":"o","ö":"o","ő":"o","ú":"u","ü":"u","ű":"u","ú":"u","ñ":"n"}
+    m = {"á":"a","é":"e","í":"i","ó":"o","ö":"o","ő":"o","ú":"u","ü":"u","ű":"u","ñ":"n"}
     out=[]
     for ch in s.lower():
         if ch in m: out.append(m[ch])
@@ -336,9 +394,22 @@ def nav_sav():
 # ---------------------------------------------------------------- szövegcsomópont-fordítás
 _SZOVEG_CACHE = None
 
+_SZOVEG_CACHE = None
+_JSONLD_HELY = "\x00KTJSONLD%d\x00"
+_SCRIPT_RE = re.compile(r'(<(script|style)\b[^>]*>)(.*?)(</\2>)', re.S | re.I)
+
 def fordit_szovegcsomopontok(htmlsz, lang):
     """A generált HTML MINDEN látható szövegcsomópontját lefordítja (EN/DE).
-    Így a build.py-ba hardcode-olt oldalszövegek is fordítódnak, nem csak a content_data-ból jöttek."""
+
+    KÉT KRITIKUS SZABÁLY:
+    1) A <script>/<style> blokkokat KIVESSZÜK a fordítás elől, különben a JSON-LD-ben
+       lévő URL-ek és a BreadcrumbList nevei is gépi fordításra kerülnek (az URL-ek
+       elromlanak). A blokkokat helyőrzővel védjük, a végén visszatesszük.
+    2) A szövegcsomópontokat finditer-rel gyűjtjük (>szöveg<). A korábbi re.split-es
+       megoldás off-by-one hibás volt: minden negyedik csomópontot találta csak el,
+       és markup-töredékeket küldött a fordítónak — ez okozta, hogy az EN/DE oldalak
+       részben magyarok maradtak.
+    """
     if lang == "hu":
         return htmlsz
     global _SZOVEG_CACHE
@@ -356,52 +427,56 @@ def fordit_szovegcsomopontok(htmlsz, lang):
             return False
         if not re.search(r"[A-Za-zÁÉÍÓÖŐÚÜŰáéíóöőúüű]", t2):
             return False
-        # ne fordítsunk URL-t, e-mailt, kódot, puszta számot
         if re.match(r"^(https?://|/|mailto:)", t2):
             return False
         if re.fullmatch(r"[\d\s.,:;%–—-]+", t2):
             return False
         return True
 
-    # 1) begyűjtés
-    darabok = re.split(r"(>)([^<]+)(<)", htmlsz)
-    jeloltek = []
-    for i in range(1, len(darabok) - 1, 3):
-        if i + 1 < len(darabok) and alkalmas(darabok[i+1]):
-            jeloltek.append(darabok[i+1])
+    # --- 1) script/style blokkok kiemelése helyőrzővel ---
+    vedett = []
+    def elrejt(m):
+        vedett.append(m.group(0))
+        return _JSONLD_HELY % (len(vedett) - 1)
+    dolgozo = _SCRIPT_RE.sub(elrejt, htmlsz)
+
+    # --- 2) szövegcsomópontok helyes begyűjtése ---
+    jeloltek = [m.group(1) for m in re.finditer(r">([^<]+)<", dolgozo) if alkalmas(m.group(1))]
     if not jeloltek:
-        return htmlsz
+        for i, blokk in enumerate(vedett):
+            dolgozo = dolgozo.replace(_JSONLD_HELY % i, blokk)
+        return dolgozo
+
     egyedi = list(dict.fromkeys(jeloltek))
 
-    # 2) hiányzó fordítások kötegelt lekérése
+    # --- 3) hiányzó fordítások ---
     hianyzo = [t for t in egyedi if i18n._kulcs(t) not in gyorsito]
     if hianyzo:
-        i18n.fordit_tomeg(hianyzo, lang, keret_masodperc=120)
+        i18n.fordit_tomeg(hianyzo, lang, keret_masodperc=180)
         friss = i18n._tolt(lang)
         for t in hianyzo:
             k = i18n._kulcs(t)
             if k in friss:
                 gyorsito[k] = friss[k]
 
-    # 3) visszaírás
+    # --- 4) visszaírás ---
     def csere(m):
-        t = m.group(2)
+        t = m.group(1)
         if not alkalmas(t):
             return m.group(0)
         ford = gyorsito.get(i18n._kulcs(t))
         if not ford:
             return m.group(0)
-        # a szóközöket tartsuk meg
-        elol = t[:len(t)-len(t.lstrip())]
+        elol = t[:len(t) - len(t.lstrip())]
         hatul = t[len(t.rstrip()):]
-        return m.group(1) + elol + ford.strip() + hatul + m.group(3)
+        return ">" + elol + ford.strip() + hatul + "<"
 
-    return re.sub(r"(>)([^<]+)(<)", csere, htmlsz)
+    dolgozo = re.sub(r">([^<]+)<", csere, dolgozo)
 
-
-# ---------------------------------------------------------------- SEO / head
-HREFLANG_MAP = {"hu": "hu", "en": "en", "de": "de"}
-
+    # --- 5) védett blokkok visszahelyezése ---
+    for i, blokk in enumerate(vedett):
+        dolgozo = dolgozo.replace(_JSONLD_HELY % i, blokk)
+    return dolgozo
 
 def morzs(*elemek):
     """Morzsamenü: [('Kezdőlap','/'), ('Tananyag','/tananyag/'), ('Lecke','')]"""
@@ -417,6 +492,9 @@ def morzs(*elemek):
             sor.append('<span aria-hidden="true">/</span>')
     sor.append('</nav>')
     return "".join(sor)
+
+HREFLANG_MAP = {"hu": "hu", "en": "en", "de": "de"}
+
 
 def _nyelvi_ut(alap_hu, cel_lang):
     """A HU alap-útvonalból (pl. 'lecke/abc.html') adott nyelvű abszolút URL.
@@ -501,9 +579,12 @@ def page(fajl, cim, leiras, body, akt=None, og=None, ld=None):
     return base_elotag(i18n_prefixal(htmlout))
 
 # ---------------------------------------------------------------- oldalak
+build_badges.beallit(esc, slugify)   # közös segédek átadása (nincs kód-duplikáció)
+
 def build_index():
     mgrid = "".join(module_card(m) for m in MODULES)
-    mai = SEED_DIGESTS[0]
+    _dig = digests_osszes()
+    mai = _dig[0] if _dig else SEED_DIGESTS[0]
     hirek = "".join('<div class="news-kivonat">'+news_item(it, mai["datum"])+'</div>' for it in mai["tetelek"][:5])
     hirek += ('<div class="news-kivonat"><a class="hirek-osszes" href="/hirek/">'
               '<b>Összes hír és archívum</b><span>Napi kiadások, visszamenőleg</span></a></div>')
@@ -682,9 +763,9 @@ def build_lesson(l, m, elozo, kovetkezo):
            "isPartOf": {"@type": "Course", "name": m["cim"]},
            "url": canonical_url("lecke/" + l["fajl"])}
     ld2 = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Kezdőlap", "item": META["domen"] + "/"},
-        {"@type": "ListItem", "position": 2, "name": "Tananyag", "item": META["domen"] + "/tananyag/"},
-        {"@type": "ListItem", "position": 3, "name": m["cim"], "item": META["domen"] + "/tananyag/" + m["id"] + "/"},
+        {"@type": "ListItem", "position": 1, "name": L("Kezdőlap"), "item": _nyelvi_ut("index.html", LANG)},
+        {"@type": "ListItem", "position": 2, "name": L("Tananyag"), "item": _nyelvi_ut("tananyag/index.html", LANG)},
+        {"@type": "ListItem", "position": 3, "name": m["cim"], "item": _nyelvi_ut("tananyag/" + m["id"] + "/index.html", LANG)},
         {"@type": "ListItem", "position": 4, "name": l["cim"]}]}
     ld = ld_json(ld1) + ld_json(ld2)
     return page("lecke/" + l["fajl"], l["cim"] + " — MI-mini-MBA lecke", l["rovid"], body, akt=["tananyag"], ld=ld)
@@ -799,8 +880,8 @@ def build_helyi_cikk(d, it):
     if kulso:
         ld1["isBasedOn"] = u
     ld2 = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Kezdőlap", "item": META["domen"] + "/"},
-        {"@type": "ListItem", "position": 2, "name": "Hírek", "item": META["domen"] + "/hirek/"},
+        {"@type": "ListItem", "position": 1, "name": L("Kezdőlap"), "item": _nyelvi_ut("index.html", LANG)},
+        {"@type": "ListItem", "position": 2, "name": L("Hírek"), "item": _nyelvi_ut("hirek/index.html", LANG)},
         {"@type": "ListItem", "position": 3, "name": it["cim"]}]}
     ld = ld_json(ld1) + ld_json(ld2)
     return page("hirek/" + d["datum"] + "/" + slug + ".html", it["cim"] + " — Kimit tud?",
@@ -977,7 +1058,9 @@ def fordit_adatok(lang):
         G(ds)
     egyedi=list(dict.fromkeys([t for t in gyujto if t.strip()]))
     if gyors_mod:
-        fordit={i18n._kulcs(t):t for t in egyedi}
+        # GYORS: a commitolt cache-ből dolgozunk, hálózat nélkül.
+        # (Korábban identity map volt — az mindent magyarul hagyott a CI-ben!)
+        fordit=i18n.fordit_cache_csak(egyedi,lang)
     else:
         fordit=i18n.fordit_tomeg(egyedi,lang)
     print(" fordítandó:",len(egyedi),"kifejezés;",len(fordit),"friss fordítás")
@@ -1150,25 +1233,35 @@ def epites(OUT):
         "  Cache-Control: public, max-age=0, must-revalidate\n", encoding="utf-8")
     # assets másolás
     shutil.copytree(ROOT/"assets", OUT/"assets", dirs_exist_ok=True)
-    # keresési index
+    # keresési index — az útvonalak NYELVENKÉNT honosítva (különben az EN keresés a HU fába vitt)
+    def _u(p):
+        # a vezető perjelet LE KELL venni, különben a slug_fordit első eleme üres
+        # marad és nem honosítja a szegmenst (tananyag -> curriculum).
+        tiszta = p.lstrip("/")
+        hp = i18n.slug_fordit(tiszta, LANG) if LANG != "hu" else tiszta
+        return ((PFX + "/") if PFX else "") + hp.lstrip("/")
     idx = []
     for m in MODULES:
-        idx.append({"t":"Modul: "+m["cim"],"u":"/tananyag/"+m["id"]+"/","d":m["rovid"],"k":"modul"})
+        idx.append({"t":L("Modul")+": "+m["cim"],"u":_u("/tananyag/"+m["id"]+"/"),"d":m["rovid"],"k":"modul"})
     for l in LESSONS:
-        idx.append({"t":l["cim"],"u":"/lecke/"+l["fajl"],"d":l["rovid"],"k":"lecke"})
-    idx += [{"t":"Fogalom: "+k,"u":"/fogalmak/","d":v,"k":"fogalom"} for k,v in GLOSSARY]
-    for t in TOOLS: idx.append({"t":"Eszköz: "+t["nev"],"u":"/eszkozok/","d":t["mit"],"k":"eszköz"})
+        idx.append({"t":l["cim"],"u":_u("/lecke/"+l["fajl"]),"d":l["rovid"],"k":"lecke"})
+    idx += [{"t":L("Fogalom")+": "+k,"u":_u("/fogalmak/"),"d":v,"k":"fogalom"} for k,v in GLOSSARY]
+    for t in TOOLS: idx.append({"t":L("Eszköz")+": "+t["nev"],"u":_u("/eszkozok/"),"d":t["mit"],"k":"eszköz"})
     (OUT/"assets/search-index.json").write_text(json.dumps(idx, ensure_ascii=False), encoding="utf-8")
     (OUT/"assets"/("search-index-"+LANG+".json")).write_text(json.dumps(idx, ensure_ascii=False), encoding="utf-8")
-    # legfrissebb digest a böngészőnek
-    mai = SEED_DIGESTS[0]
+    # legfrissebb digest a böngészőnek — a LEGFRISSEBB kiadás (nem a seed!)
+    _osszes = digests_osszes()
+    mai = _osszes[0] if _osszes else SEED_DIGESTS[0]
     (OUT/"assets/news-latest.json").write_text(json.dumps(mai, ensure_ascii=False), encoding="utf-8")
     # RSS + sitemap + robots
-    (OUT/"kimit-tud.xml").write_text(build_rss(SEED_DIGESTS), encoding="utf-8")  # build_rss maga tölti az összeset
+    (OUT/"kimit-tud.xml").write_text(build_rss(_osszes), encoding="utf-8")  # build_rss maga tölti az összeset
     sm = ['<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    for rel,_ in pages:
-        u = rel[:-len("index.html")].rstrip("/") if rel.endswith("index.html") else rel
-        sm.append("<url><loc>"+META["domen"]+PFX+"/"+u+"</loc></url>")
+    _domen = META["domen"].rstrip("/")
+    for rel, _ in pages:
+        # az ÍRÁSKOR használt (honosított) útvonalat használjuk, nem a nyers magyar rel-t
+        rel_h = i18n.slug_fordit(rel, LANG) if LANG != "hu" else rel
+        u = rel_h[:-len("index.html")] if rel_h.endswith("index.html") else rel_h
+        sm.append("<url><loc>" + _domen + "/" + ((PFX + "/") if PFX else "") + u.lstrip("/") + "</loc></url>")
     sm.append("</urlset>")
     (OUT/"sitemap.xml").write_text("\n".join(sm), encoding="utf-8")
     # leckék térkép az Olvasnivalónak + llms.txt
@@ -1187,10 +1280,10 @@ def epites(OUT):
     if LANG!="hu":
         kozos=ROOT/"site"/"assets"; kozos.mkdir(parents=True,exist_ok=True)
         (kozos/("search-index-"+LANG+".json")).write_text(json.dumps(idx,ensure_ascii=False),encoding="utf-8")
-        (kozos/("news-latest-"+LANG+".json")).write_text(json.dumps(SEED_DIGESTS[0],ensure_ascii=False),encoding="utf-8")
-        (kozos/("pages-map-"+LANG+".json")).write_text(json.dumps({l["id"]:{"t":l["cim"],"u":"/lecke/"+l["fajl"],"m":l["mid"]} for l in LESSONS},ensure_ascii=False),encoding="utf-8")
+        (kozos/("news-latest-"+LANG+".json")).write_text(json.dumps(_osszes[0] if _osszes else SEED_DIGESTS[0],ensure_ascii=False),encoding="utf-8")
+        (kozos/("pages-map-"+LANG+".json")).write_text(json.dumps({l["id"]:{"t":l["cim"],"u":_u("/lecke/"+l["fajl"]),"m":l["mid"]} for l in LESSONS},ensure_ascii=False),encoding="utf-8")
         (kozos/("tools-"+LANG+".json")).write_text(json.dumps([{"nev":t["nev"],"kat":t["kat"],"ar":t["ar"],"link":t["link"],"mit":t["mit"]} for t in TOOLS],ensure_ascii=False),encoding="utf-8")
-        (kozos/("modulok-"+LANG+".json")).write_text(json.dumps({m["id"]:{"cim":m["cim"],"u":"/tananyag/"+m["id"]+"/"} for m in MODULES},ensure_ascii=False),encoding="utf-8")
+        (kozos/("modulok-"+LANG+".json")).write_text(json.dumps({m["id"]:{"cim":m["cim"],"u":_u("/tananyag/"+m["id"]+"/")} for m in MODULES},ensure_ascii=False),encoding="utf-8")
     print("OK:", len(pages), "oldal a site/ mappába")
 
 if __name__=="__main__":

@@ -1,7 +1,10 @@
+function esc(x){return String(x==null?'':x).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function biztonsagosUrl(u){u=String(u||'');return /^https?:\/\//i.test(u)?esc(u):'#';}
 /* Kimit tud? — klienst réteg */
 (function(){
 "use strict";
 var NYELV=document.documentElement.getAttribute('lang')||'hu';
+var kuszob=70;   // modul-szintű: a tanúsítvány is használja
 var ELT=NYELV==='hu'?'':'/'+NYELV;
 var UT='/assets/';
 var $=function(s,c){return (c||document).querySelector(s)};
@@ -129,11 +132,12 @@ function indexBetolt(){
 }
 function keres(q){
   var t=q.trim().toLowerCase(); if(t.length<2){ered.innerHTML='<p class="kicsi" style="padding:.8rem">Írj legalább két betűt…</p>';return;}
+  var qBiztos=esc(q);
   var talal=index.filter(function(x){return (x.t+' '+x.d).toLowerCase().indexOf(t)>-1}).slice(0,9);
   ered.innerHTML=talal.length?talal.map(function(x){
     var kiemelt=x.t.replace(new RegExp('('+q.trim().replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<em>$1</em>');
     return '<a class="kereso-talalat" href="'+x.u+'"><span class="kt-cim">'+kiemelt+'</span><span class="kt-leiras">'+x.d.slice(0,110)+'…</span></a>';
-  }).join(''):'<p class="kicsi" style="padding:.8rem">Nincs találat erre: „'+q+'”</p>';
+  }).join(''):'<p class="kicsi" style="padding:.8rem">Nincs találat erre: „'+qBiztos+'”</p>';
 }
 document.addEventListener('keydown',function(e){
   if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();reteg.hidden=false;mezo.focus();indexBetolt();}
@@ -178,8 +182,8 @@ if(elevo){
     if(!osszes.length){elevo.innerHTML='<p class="kicsi">Az élő frissítés most nem érhető el — a fenti szerkesztői kiadás naprakész.</p>';return;}
     var dobozok=osszes.map(function(x,i){
       return '<div class="news-kivonat"><article class="news-item"><div class="news-fej">'
-        +'<span class="badge badge-kat">Élő</span><span class="news-forras">'+x.forras+'</span></div>'
-        +'<h3 class="news-cim"><a href="'+x.link+'" target="_blank" rel="noopener">'+x.cim+'</a></h3>'
+        +'<span class="badge badge-kat">Élő</span><span class="news-forras">'+esc(x.forras||'')+'</span></div>'
+        +'<h3 class="news-cim"><a href="'+biztonsagosUrl(x.link)+'" target="_blank" rel="noopener noreferrer">'+esc(x.cim||'')+'</a></h3>'
         +'<p class="news-osszefoglalas" data-i="'+i+'">Fordítás…</p></article></div>';
     }).join('');
     elevo.innerHTML=dobozok;
@@ -199,6 +203,7 @@ if(elevo){
 (function(){
 "use strict";
 var NYELV=document.documentElement.getAttribute('lang')||'hu';
+var kuszob=70;   // modul-szintű: a tanúsítvány is használja
 var ELT=NYELV==='hu'?'':'/'+NYELV;
 var UT='/assets/';
 var $=function(s,c){return (c||document).querySelector(s)};
@@ -246,7 +251,7 @@ if(diagBox){
       Object.keys(pont).forEach(function(m){ if(pont[m]>max){max=pont[m];legjobb=m;} });
       var a=$('[data-diag-ajanlas]');
       if(a&&legjobb){
-        fetch('/assets/modulok.json').then(function(r){return r.json()}).then(function(mapa){
+        fetch('/assets/modulok-'+NYELV+'.json').then(function(r){return r.ok?r.json():fetch('/assets/modulok.json').then(function(q){return q.json()})}).then(function(mapa){
           var cim=(mapa[legjobb]&&mapa[legjobb].cim)||legjobb;
           a.textContent=cim+' — '+max+' helyes válaszod volt ebben.';
           a.setAttribute('href','/tananyag/'+legjobb+'/');
@@ -274,12 +279,16 @@ if(nk){
 var vw=$('[data-varazslo]');
 if(vw){
   var valasz={cel:null,szint:null,ar:null};
-  var KATS={
-    "Szövegeket írni és javítani":["Chat / általános","Irodai integráció"],
-    "Kutatni és tájékozódni":["Kereső / kutatás","Tanulás / dokumentum"],
-    "Képet/videót alkotni":["Képgenerálás","Videógenerálás","Zene / beszéd"],
-    "Folyamatokat automatizálni":["Automatizálás"],
-    "Tanulni, jegyzetelni":["Tanulás / dokumentum","Modellek / fejlesztő"]};
+  // A cél -> kategória leképezést a data-vk kulcsokra építjük, nyelven függetlenül.
+  // (Korábban magyar kategória-literálokhoz hasonlított, ezért az EN/DE varázsló
+  //  mindig üres volt — a tools-<lang>.json kategóriái fordítottak.)
+  var CEL_KULCS = {
+    "iras":      ["Chat","Irodai","chat","office","Schreiben","Büro"],
+    "kutatas":   ["Keres","Kutat","Tanul","Such","Forsch","Lern"],
+    "kreativ":   ["Kép","Vide","Zene","Bild","Video","Musik","Image","gener"],
+    "automat":   ["Automat"],
+    "tanulas":   ["Tanul","Modellek","Lern","Modell","Learn","Model"]
+  };
   vw.addEventListener('click',function(e){
     var b=e.target.closest('.varazslo-opcio'); if(!b)return;
     var kulcs=b.getAttribute('data-vk');
@@ -288,17 +297,19 @@ if(vw){
     valasz[kulcs]=b.getAttribute('data-vj');
     if(valasz.cel&&valasz.szint&&valasz.ar){
       fetch('/assets/tools-'+NYELV+'.json').then(function(r){return r.json()}).then(function(toolok){
+        var celKulcs=b.getAttribute('data-vk')||'';
+        var mintak=CEL_KULCS[celKulcs]||null;
         var tali=toolok.filter(function(t){
-          var katJo=KATS[valasz.cel].some(function(k){return t.kat.indexOf(k.split(' /')[0])>-1||t.kat===k});
+          var katJo=!mintak?true:mintak.some(function(k){return String(t.kat||'').toLowerCase().indexOf(k.toLowerCase())>-1});
           var arJo=valasz.ar==="Először ingyenes"?/Ingyenes|próba|kiinduló|modellek/i.test(t.ar):true;
           return katJo&&arJo;
         }).slice(0,3);
         var ered=$('.varazslo-eredmeny',vw);
         ered.innerHTML=tali.length?
           '<div class="kartya-racs">'+tali.map(function(t){
-            return '<a class="card tool-card" href="'+t.link+'" target="_blank" rel="noopener sponsored">'
-              +'<span class="card-katsor"><span class="badge badge-kat">'+t.kat+'</span><span class="badge">'+t.ar+'</span></span>'
-              +'<h3 class="card-cim">'+t.nev+'</h3><p class="card-leiras">'+t.mit+'</p>'
+            return '<a class="card tool-card" href="'+biztonsagosUrl(t.link)+'" target="_blank" rel="noopener sponsored">'
+              +'<span class="card-katsor"><span class="badge badge-kat">'+esc(t.kat)+'</span><span class="badge">'+esc(t.ar)+'</span></span>'
+              +'<h3 class="card-cim">'+esc(t.nev)+'</h3><p class="card-leiras">'+esc(t.mit)+'</p>'
               +'<span class="card-nyil">Az eszköz megnyitása →</span></a>';
           }).join('')+'</div>'
           :'<p class="kicsi">Erre a kombinációra most nincs pontos találat — nézd meg a teljes eszköztárat.</p>';
@@ -400,6 +411,7 @@ if(katSor){
 (function(){
 "use strict";
 var NYELV=document.documentElement.getAttribute('lang')||'hu';
+var kuszob=70;   // modul-szintű: a tanúsítvány is használja
 function kulf(m){try{return localStorage.getItem(m)}catch(e){return null}}
 function kulr(m,v){try{localStorage.setItem(m,v)}catch(e){}}
 function jl(m){try{return JSON.parse(kulf(m)||'null')}catch(e){return null}}
@@ -408,7 +420,7 @@ var urlap=document.querySelector('[data-vizsga]');
 // FONTOS: ne lépjünk ki az egész blokkból, ha nincs vizsga — a fiók/badge kód ezután is fusson.
 if(urlap){
 var szint=urlap.getAttribute('data-vizsga');
-var kuszob=parseInt(urlap.getAttribute('data-kuszob'),10)||70;
+kuszob=parseInt(urlap.getAttribute('data-kuszob'),10)||70;
 var kulcs=null;
 
 fetch('/assets/vizsga-kulcs.json').then(function(r){return r.json()}).then(function(d){kulcs=d;})

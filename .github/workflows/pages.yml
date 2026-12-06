@@ -24,9 +24,16 @@ jobs:
           python-version: "3.12"
       # A fordítás cache-e a repóban van, ezért a build hálózat nélkül is teljes.
       - name: Build site
+        # KIMITTUD_GYORS=1 = CSAK a commitolt fordítás-cache-ből dolgozik (nincs hálózat).
+        # FONTOS: ez a mód a cache-t OLVASSA, ne pedig identitás-leképezést csináljon —
+        # korábban utóbbi miatt a publikált EN/DE oldalak magyarul jelentek meg.
         run: python3 build.py
         env:
           KIMITTUD_GYORS: "1"
+      # Kapu: megbukik, ha az EN/DE kimenet magyart tartalmaz vagy a sitemap hibás.
+      # Ez fogja meg a csendes fordításkimaradást, mielőtt bármi kimegy élesbe.
+      - name: Verify trilingual output
+        run: python3 automation/verify_build.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

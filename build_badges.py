@@ -3,17 +3,15 @@
 import json, html, urllib.parse
 from content_badges import BADGE_SZINTEK, VIZSGAK, BADGE_LEIRAS
 
-def esc(x): return html.escape(str(x), quote=True)
-def slugify(s):
-    m={"á":"a","é":"e","í":"i","ó":"o","ö":"o","ő":"o","ú":"u","ü":"u","ű":"u"}
-    o=[]
-    for ch in s.lower():
-        if ch in m: o.append(m[ch])
-        elif ch.isalnum(): o.append(ch)
-        elif ch.isspace() or ch in "-–—,.:;!?/()": o.append("-")
-    t="".join(o)
-    while "--" in t: t=t.replace("--","-")
-    return t.strip("-")
+# Az esc/slugify-t a build.py adja át (injektálás a build_badges_beallit()-tal),
+# hogy ne legyen két, egymástól elcsúszó másolat.
+esc = None
+slugify = None
+
+def beallit(e, s):
+    """A build.py hívja: átadja a közös esc() és slugify() implementációt."""
+    global esc, slugify
+    esc, slugify = e, s
 
 IKONOK = {
  "bronz":'<svg viewBox="0 0 24 24" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-2.5L17 22l-1.5-8"/></svg>',

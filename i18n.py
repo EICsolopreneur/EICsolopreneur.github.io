@@ -332,10 +332,33 @@ def _fordit_lancban(text, lang):
                 _HIBA_SOR+=1; break
             except Exception:
                 _HIBA_SOR+=1; break
-    _HIBA_SOR=0
+    # NEM nullázunk itt: a számláló a hívások KÖZÖTT halmozódik, hogy a megszakító
+    # tényleg működjön. Sikeres fordítás nullázza (feljebb).
     return text
 
 ELVALASZTO = "@@KIMIT@@"
+
+
+def fordit_cache_csak(szovegek, lang):
+    """CSAK a lemezen lévő fordítás-cache-t használja, hálózat nélkül.
+    A GYORS build ezt hívja: nem találgat, hanem a commitolt cache-ből dolgozik.
+    Ami nincs a cache-ben, az eredeti marad (és a következő teljes futás pótolja)."""
+    if lang == "hu":
+        return {}
+    cache = _tolt(lang)
+    talalt = {}
+    hiany = 0
+    for t in szovegek:
+        if not t.strip():
+            continue
+        k = _kulcs(t)
+        if k in cache:
+            talalt[k] = cache[k]
+        else:
+            hiany += 1
+    if hiany:
+        print(f"  {lang}: {hiany} kifejezés nincs a cache-ben (marad eredeti)")
+    return talalt
 
 def fordit_tomeg(szovegek, lang, keret_masodperc=1500):
     """Több szöveg kevés kéréssel: 10-es kötegek, egy gtx-hívás kötegenként. Vissza: {hash: forditas}.
@@ -398,12 +421,17 @@ def fordit(text, lang):
     if kulcs in cache: return cache[kulcs]
     try:
         ered=_brand_vissza(_fordit_lancban(_brand_ved(text),lang))
-        cache[kulcs]=ered
-        if ered.strip()==text: NINCS_HALADAS+=1
-        else: NINCS_HALADAS=0
+        if ered and ered.strip() and ered.strip()!=text.strip():
+            # CSAK a valódi fordítást mentjük. Ha az eredeti jött vissza,
+            # nem cache-elünk — különben örökre magyar maradna (nem lenne újrapróbálva).
+            cache[kulcs]=ered
+            NINCS_HALADAS=0
+            _ment(lang,cache)
+            return ered
+        NINCS_HALADAS+=1
         if NINCS_HALADAS>=40:
             print("MEGSZAKITO: a fordítók nem elérhetők — a maradék szövegek eredetiek maradnak.",file=__import__('sys').stderr)
-        _ment(lang,cache)
-        return ered
+        return text
     except Exception:
+        NINCS_HALADAS+=1
         return text

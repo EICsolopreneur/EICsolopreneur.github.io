@@ -3,10 +3,12 @@
 1) FIXEK: kézzel lektorált csere-tábla (angolszász szerkezetek, elütések).
 2) LINTEK: mintaalapú gyanús minták (szórendi kalkük, dupla szóköz, hiányzó névelő…).
 Futtatás: python3 automation/hu_lint.py [--fix]"""
-import re, sys, pathlib
+import re, sys, pathlib, os, tempfile
 
 ROOT = pathlib.Path(__file__).parent.parent
-CELU = ["content_data.py","content_extra.py","i18n.py","build.py"]
+# A build.py és az i18n.py KI VAN ZÁRVA: a build közben fut a lint, és a
+# forrás önátírása nem-atomi írással crash esetén kárt tenne. Csak tartalom.
+CELU = ["content_data.py","content_extra.py","content_cikkek.py"]
 
 # — Kézzel lektorált javítások (pontos, egyező csere) —
 FIXEK = {
@@ -69,13 +71,28 @@ def futtat_fix():
     """Futtatja a javításokat build-elés előtt (watchguard-hívás)."""
     main_fix()
 
+def _atomir(ut, tartalom):
+    """Atomikus fájlírás: temp fájl ugyanabban a mappában, majd os.replace.
+    Így félbeszakítás esetén sem marad félig írt forrás."""
+    ut = pathlib.Path(ut)
+    fd, tmp = tempfile.mkstemp(dir=str(ut.parent), prefix=ut.name + ".", suffix=".tmp")
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            f.write(tartalom)
+        os.replace(tmp, ut)
+    except Exception:
+        try: os.unlink(tmp)
+        except Exception: pass
+        raise
+
 def main_fix():
     fix=True; ossz_fix=0
     for p in fajlok():
         t=p.read_text(encoding="utf-8"); eredeti=t
         for a,b in FIXEK.items():
             if a in t: t=t.replace(a,b); ossz_fix+=1
-        if t!=eredeti: p.write_text(t,encoding="utf-8")
+        if t!=eredeti:
+            _atomir(p,t)
     return ossz_fix
 
 if __name__=="__main__":

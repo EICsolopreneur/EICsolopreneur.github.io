@@ -7,8 +7,8 @@ OVERRIDES = {
 "Rólunk": ("About", "Über uns"),
 "Miért Kimit tud?": ('Why "Kimit tud?"', 'Warum „Kimit tud?"'),
 "A név egy szójáték: a Kimit tud? úgy is olvasható, hogy „K(i)mit tud?” — és a MI a mesterséges intelligencia magyar rövidítése. Tehát: mit tud az MI? Ezt a kérdést kérjük el naponta, magyarul.": (
- "The name is a pun: **Kimit tud?** can also be read as *\"K(i)mit tud?\"* (\"who knows what?\") — and **MI** is the Hungarian abbreviation for *mesterséges intelligencia* (artificial intelligence). So: what does AI know? We ask that question every day, in Hungarian.",
- "Der Name ist ein Wortspiel: **Kimit tud?** lässt sich auch als *„K(i)mit tud?“* („wer weiß was?“) lesen — und **MI** ist die ungarische Abkürzung für *mesterséges intelligencia* (künstliche Intelligenz). Also: Was weiß die KI? Diese Frage stellen wir jeden Tag, auf Ungarisch."),
+ "The name is a pun: <strong>Kimit tud?</strong> can also be read as <em>\"K(i)mit tud?\"</em> (\"who knows what?\") — and <strong>MI</strong> is the Hungarian abbreviation for <em>mesterséges intelligencia</em> (artificial intelligence). So: what does AI know? We ask that question every day, in Hungarian.",
+ "Der Name ist ein Wortspiel: <strong>Kimit tud?</strong> lässt sich auch als <em>„K(i)mit tud?“</em> („wer weiß was?“) lesen — und <strong>MI</strong> ist die ungarische Abkürzung für <em>mesterséges intelligencia</em> (künstliche Intelligenz). Also: Was weiß die KI? Diese Frage stellen wir jeden Tag, auf Ungarisch."),
 "Nem hírgép vagyunk: minden kiadást emberi kéz válogat és foglalja össze, a nemzetközi forrásokkal együtt. A tananyagot pedagógiai célra építettük: leckék, gyakorlás, gyorsteszt — és korosztályra szűrhető tartalom.": (
  "We are not a news machine: every edition is curated and summarised by a human editor, together with the international sources. The curriculum is built for teaching: lessons, practice, quick tests — and content filtered by age group.",
  "Wir sind keine Nachrichtenmaschine: jede Ausgabe wird von einem menschlichen Redakteur kuratiert und zusammengefasst, gemeinsam mit den internationalen Quellen. Der Lehrplan ist für den Unterricht gebaut: Lektionen, Übungen, Schnelltests — und altersgefilterte Inhalte."),
@@ -156,4 +156,11 @@ OVERRIDES = {
 "Minden lecke 5–8 perc, gyakorlati feladatokkal és gyorstesztel. Állítsd be a korosztályodat — a lista csak azt mutatja, ami neked való.": (
  "Every lesson takes 5–8 minutes, with practical tasks and a quick test. Set your age group — the list shows only what suits you.",
  "Jede Lektion dauert 5–8 Minuten, mit praktischen Aufgaben und einem Schnelltest. Stelle deine Altersgruppe ein — die Liste zeigt nur, was zu dir passt."),
+
+"Kezdőlap": ("Home", "Startseite"),
+"Tananyag": ("Curriculum", "Lehrplan"),
+"Hírek": ("News", "Nachrichten"),
+"Modul": ("Module", "Modul"),
+"Fogalom": ("Term", "Begriff"),
+"Eszköz": ("Tool", "Werkzeug"),
 }
