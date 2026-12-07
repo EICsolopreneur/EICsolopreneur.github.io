@@ -1,0 +1,293 @@
+{
+ "datum": "2026-12-07",
+ "cim": "2026-12-07 napi MI-kiadás (teljes magyar cikkekkel)",
+ "forras_tipus": "automatikus",
+ "tipus": "automatikus",
+ "tetelek": [
+  {
+   "cim": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+   "eredeti_cim": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "kat": "Ipar",
+   "osszefoglalas": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+   "torzs": [
+    "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations | TechCrunch Image Credits: Jagmeet Singh / TechCrunch Government &amp; Policy OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations Anthony Ha Rebecca Bellan 7:47 AM PST · December 7, 2026 OpenAI asked federal courts on Monday to dismiss lawsuits stemming from the Tumbler Ridge school shooting, arguing tha t it had no legal duty to alert law enforcement to shooter Jesse Van Rootselaar&#8217;s interactions with ChatGPT or her criminal acts.",
+    "The motion comes days after U.S.",
+    "District Judge Jacqueline Corley ruled that the portions of the lawsuits that include Van Rootselaar’s ChatGPT logs can be made public, with limited redactions for tactical advice and mentions of living people.",
+    "The Tumbler Ridge litigation is one of several lawsuits filed against OpenAI after ChatGPT users went on to harm themselves or others.",
+    "At the heart of these cases is a broader legal question facing OpenAI and the AI industry as to whether chatbot makers have a duty of care to their users and those who might be harmed by them.",
+    "OpenAI is arguing that it cannot be held legally responsible for the actions of its users.",
+    "On February 10, Van Rootselaar killed eight people and injured dozens more before committing suicide.",
+    "OpenAI faces numerous lawsuits from victims of the shooting, as well as victims’ family members, who accuse the company not only of negligence but also of aiding and abetting the shooter."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "eredeti_cim": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "kat": "Ipar",
+   "osszefoglalas": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+   "torzs": [
+    "Tesla, SpaceX call off merger over disagreements on valuation | TechCrunch Image Credits: Michael Nagle/Bloomberg / Getty Images Transportation Tesla, SpaceX call off merger over disagreements on valuation Ivan Mehta 6:09 AM PST · December 7, 2026 Elon Musk&#8217;s Tesla said on Monday that talks to merge with his other company, SpaceX, have fallen through due to disagreements over valuations.",
+    "The company said in a regulatory filing that it is dissolving a committee that it had set up in October to navigate the merger.",
+    "At that time, the two companies&#8217; CEO, Musk, said the committees were meant to remove him from the discussions between the two companies&#8217; boards.",
+    "&#8220;The special committees of both companies have been negotiating the terms of a potential business combination but have been unable to reach agreement on the terms, including, among other things, with respect to valuation.",
+    "Accordingly, the companies have terminated discussions regarding a potential business combination, the Tesla Special Committee has been dissolved, and the engagements of advisors to the Tesla Special Committee have been terminated,&#8221; the filing read.",
+    "Reports of a merger between the two companies started circulating earlier this year, and gained momentum after xAI merged with SpaceX in February .",
+    "The resulting space-and-AI-and-social-media company went public in June in a blockbuster IPO.",
+    "A merger between Tesla and SpaceX would have brought under one umbrella two of Musk&#8217;s biggest successes so far, giving him more control over Tesla&#8217;s AI and robotics operations, as well as helping him more easily run his projects, which already span across companies."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Cohere updates its open-source transcription model, launches a nano version",
+   "eredeti_cim": "Cohere updates its open-source transcription model, launches a nano version",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "kat": "Ipar",
+   "osszefoglalas": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+   "torzs": [
+    "Cohere updates its open-source transcription model, launches a nano version | TechCrunch Image Credits: ANDREJ IVANOV / Contributor AI Cohere updates its open-source transcription model, launches a nano version Ivan Mehta 6:00 AM PST · December 7, 2026 On Monday, Canadian AI company Cohere launched a new version of its transcription model called Transcribe 2 with a lower word error rate than its previous version.",
+    "It also launched a new Nano version of the model with 450 million parameters, which can run on consumer devices.",
+    "The company released its first transcription model in March with support for 14 languages .",
+    "The company then released an Arabic version of the model in July .",
+    "The Transcribe 2 is still a 2-billion-parameter model, but Cohere said it has a lower word error rate (WER) than its predecessor.",
+    "Plus, the new model gains word-level timestamps and automatic language detection.",
+    "It also has a verbatim and clean model, with the latter being useful for dictation apps like Superwhisper, Handy, and TypeWhisper that allow users to use their own models.",
+    "The company claimed that the Transcribe 2 model is the highest-ranked open model on HuggingFace&#8217;s OpenASR leaderboard, and that it also beats closed models like ElevenLabs Scribe v3 ."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+   "eredeti_cim": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+   "kat": "Ipar",
+   "osszefoglalas": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+   "torzs": [
+    "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety | TechCrunch Image Credits: QIZ Security AI QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety Lucas Ropek 5:00 AM PST · December 7, 2026 Cybersecurity is going through a rough patch.",
+    "In recent months, concerns have mounted over the potential weaponization of AI by cybercriminals and fears have arisen over what new kinds of attacks might mean for legacy encryption systems .",
+    "Much of the internet&#8217;s security infrastructure seems poised for a mishap.",
+    "One company well positioned to capitalize on the current moment of cyber anxiety is QIZ Security.",
+    "The startup, which was founded in Israel last summer, sells a novel security service designed to assess the strength of an organization&#8217;s encryption, test it for weak spots, and help plot remediations where necessary.",
+    "QIZ announced Monday that it had raised $19 million in a series A led by the venture capital firm Team8.",
+    "The round, which also included participation by existing investors like Bessemer Venture Partners and Merlin Ventures, brings the company&#8217;s total haul to $36 million after a $17 million seed round in July .",
+    "What QIZ offers is a &#8220;Cryptographic Posture Management platform&#8221; — a service that assesses all of the kinds of encryption that an enterprise currently uses before helping the company conjure a plan to migrate its security systems (if necessary) to federally recommended standards of protection."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "eredeti_cim": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "kat": "Ipar",
+   "osszefoglalas": "Anything is recommending that its app-building customers migrate to rival Replit.",
+   "torzs": [
+    "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation | TechCrunch Image Credits: Anything (Screenshot) AI Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation Jagmeet Singh 1:42 PM PST · December 6, 2026 Anything , a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation .",
+    "The startup notified users of the shutdown in an email over the weekend.",
+    "In a notice on its website, it also said it will disable its app editor on December 11 and discontinue hosting services on January 4, 2027, taking apps running on the platform offline.",
+    "Users will have until March 4 to export or migrate their projects before their code, databases, and other assets are permanently deleted, the startup said.",
+    "On its website, Anything is recommending that users migrate their apps to rival vibe-coding platform Replit.",
+    "Users can alternatively export their code, databases, assets, and secrets in a single ZIP file and transfer their domains to another registrar.",
+    "Anything competes with the likes of Lovable and Replit in the crowded vibe-coding market, where users can build apps by describing what they want in plain English.",
+    "Founded by Dhruv Amin and Marcus Lowe, the startup raised $11 million at a $100 million valuation last year from investors including Footwork, Uncork Capital, Bessemer Venture Partners, and M13."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "OpenAI&#8217;s chief scientist: “We must establish a stopping point”",
+   "eredeti_cim": "OpenAI&#8217;s chief scientist: “We must establish a stopping point”",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "kat": "Kutatás",
+   "osszefoglalas": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that&#8230;",
+   "torzs": [
+    "OpenAI’s chief scientist: “We must establish a stopping point” | MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content EXECUTIVE SUMMARY Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before .",
+    "“The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday.",
+    "“I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.” The idea that AI is making gains so fast that it could soon outpace human intelligence and outstrip our abilities to control it has been an ongoing concern in AI safety circles for years.",
+    "This summer it went electric.",
+    "Both Pachocki’s employer, OpenAI, and its rival Anthropic have published a series of blog posts in the past few months addressing just those concerns.",
+    "Pachocki typically avoids the limelight and gives few interviews.",
+    "But he now wants to get a message out: Without cooperation and coordination between companies, at home and abroad, we could be headed for disaster."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Rethinking governance for AI at scale",
+   "eredeti_cim": "Rethinking governance for AI at scale",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+   "kat": "Kutatás",
+   "osszefoglalas": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint&#8230;",
+   "torzs": [
+    "Rethinking governance for AI at scale | MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content Sponsored In association with Mastercard The golden rule of good design is: The most sophisticated solutions are almost invisible.",
+    "A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage.",
+    "A thoughtfully designed machine displays operational controls where users intuitively expect to find them.",
+    "That kind of frictionless experience starts at the blueprint stage.",
+    "DOWNLOAD THE REPORT This is an apt metaphor for how companies need to be thinking about AI governance right now: The most effective solutions must be built in as structural bedrock rather than bolted on as scaffolding.",
+    "They should permeate every workflow by default, including how AI is built, bought, managed, and monitored.",
+    "Greg Ulrich, chief AI and data officer at Mastercard, believes this level of embedded supervision is a prerequisite for responsible AI at scale."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Building for two complementary modes of AI work",
+   "eredeti_cim": "Building for two complementary modes of AI work",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+   "kat": "Kutatás",
+   "osszefoglalas": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,&#8230;",
+   "torzs": [
+    "Building for two complementary modes of AI work | MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content Sponsored In partnership with DevRev To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome.",
+    "With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy.",
+    "Consider, for example, a customer opening a support chat with a simple request to change how often they receive promotional emails.",
+    "The way that ask is handled is informed by a deliberate workflow design choice: Should the chatbot walk the customer through changing their settings, or execute the change itself?",
+    "Ahmed Bashir, CTO of enterprise software firm DevRev, believes the line between assistance and autonomy should be less of a hard boundary and strike more of a balance between two complementary modes of AI work, which he calls teammates and operators.",
+    "Bashir summarizes the difference between the two: “An AI teammate answers your questions and analyzes; it’s assistive and conversational.",
+    "An AI operator takes actions, and it’s focused on driving outcomes.” Improving service via AI means building for both modes."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Building the next cognitive network",
+   "eredeti_cim": "Building the next cognitive network",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+   "kat": "Kutatás",
+   "osszefoglalas": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.&#8230;",
+   "torzs": [
+    "Building the next cognitive network | MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content Sponsored In partnership with Outshift by Cisco For decades, classical binary computing has formed the foundation of modern digital technology.",
+    "This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management.",
+    "But today’s workloads are far more ambiguous and probabilistic in nature.",
+    "Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.",
+    "“The inputs are probabilistic, the outcomes are probabilistic because these are optimization problems,” says Vijoy Pandey, senior vice president and general manager at Outshift, Cisco’s incubation engine.",
+    "“There's never a binary answer with 100% certainty.",
+    "Whether it's drug discovery, logistics planning, financial modelling… there's a massive state space and you're doing a search for an optimal answer within some constraints, such as time, cost, and deliverability.” To better suit the infinite variables, constant adaptation, and massive data loads of these probabilistic workloads, quantum and physics-based computing—including oscillator and thermodynamic systems—are emerging as a means of overcoming many of the shortcomings of modern silicon."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Securing the enterprise with AI detection and response",
+   "eredeti_cim": "Securing the enterprise with AI detection and response",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+   "kat": "Kutatás",
+   "osszefoglalas": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;",
+   "torzs": [
+    "Securing the enterprise with AI detection and response | MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content Sponsored In association with CrowdStrike A sales manager asks an AI agent to prepare a customer briefing.",
+    "It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results.",
+    "The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed approved boundaries or exposed sensitive information.",
+    "DOWNLOAD THE REPORT In the first wave of AI adoption, security leaders were focused on data leakage, intellectual property exposure, and reliable model outputs, but AI agents add a new requirement: organizations must secure systems that take actions, not merely generate answers.",
+    "A single request made to an agent running on an endpoint sets off a chain of events, and most security controls see only fragments of this chain.",
+    "The shift is already taking place.",
+    "In McKinsey’s August 2026 survey , 40% of respondents at organizations with more than $1 billion in annual revenue reported scaling AI agents in at least one business function, up from 27% in 2025."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Tidal is getting rid of 29 million AI songs nobody asked for",
+   "eredeti_cim": "Tidal is getting rid of 29 million AI songs nobody asked for",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Tidal is getting rid of 29 million AI songs nobody asked for - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav It happened to me—I accidentally listened to AI music.",
+    "On a recent run, I let the YouTube Music algorithm pick songs until a dance track hit my ears with uncanny repetition; it sounded just a bit off.",
+    "When I looked at the ChatGPT-style cover art, it confirmed my suspicions: I was unwittingly jamming out to AI slop .",
+    "I’m not alone in this experience, as AI music has increasingly infiltrated every streaming service .",
+    "Whether it’s a synthetic dancehall beat or an over-the-top satire, like BannedVinylCollection’s “ Make Love to My Shitter ,” you can encounter AI music through streaming apps without ever seeking it out.",
+    "Tidal is over it.",
+    "Starting December 9 , Tidal will remove every song the platform deems likely 100-percent AI-generated.",
+    "An estimated 29 million tracks will be scrubbed from the streaming service."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "eredeti_cim": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Robo-soldier startup imploding after co-founder firing, missed payrolls - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav A cash crunch has led a humanoid robotics company to miss payroll periods and sparked a leadership dispute over a company loan used to purchase the CEO’s luxury home.",
+    "Such developments suggest an existential crisis for Foundation Future Industries, a Los Angeles startup backed by Eric Trump that claims to be developing robo-soldiers for modern battlefields.",
+    "Foundation CEO Sankaet Pathak fired his co-founder, Mike LeBlanc, along with four other employees on November 25, according to reporting by CNBC .",
+    "Anonymous sources told CNBC that LeBlanc had asked for repayment and documentation of a company loan taken by Pathak to buy a $4.6 million home in 2025.",
+    "LeBlanc responded by filing a wrongful termination lawsuit with the Los Angeles Superior Court on December 3.",
+    "In the lawsuit, he reportedly describes Pathak as a “serial fraudster” who misled investors about the loan.",
+    "A third co-founder, Arjun Sethi, has also departed Foundation despite his venture capital firm Tribe Capital being the startup’s lead investor, according to CNBC.",
+    "The leadership brawl follows Foundation’s failure to pay employees for the payroll period ending on October 30, CNBC previously reported ."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Ars Live: How to make sure AI benefits society",
+   "eredeti_cim": "Ars Live: How to make sure AI benefits society",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Ars Live: How to make sure AI benefits society - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav The big AI companies are fierce competitors, and there’s not a whole lot they necessarily agree on.",
+    "But they’ve been unanimous on one thing: that society will be upended by the technology they’re developing.",
+    "But so far, society has been remarkably slow when it comes to responding with specific plans or policies, a lack of action that fits in well with the governing philosophy of the generally anti-regulatory Trump administration.",
+    "It doesn’t necessarily have to be that way.",
+    "The Biden administration laid out a roadmap for an AI Bill of Rights , and later issued an executive order based on it that would govern its regulatory approach to the rapidly developing industry.",
+    "Those documents sought to promote the idea that (among other things) users of these systems would be protected from discrimination and other harms and have their privacy protected.",
+    "Trump rescinded this order on his first day back in office.",
+    "But developments since then have, for many people, driven home the need for some sort of regulatory framework addressing AI and the disruptions it’s creating."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+   "eredeti_cim": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Amazon tightens safety rules after AI toys teach kids about knives and sex - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav Amazon has begun requiring that AI-enabled children’s toys go through an “enhanced safety listing compliance” pre-approval process before they can be sold on the platform.",
+    "The move comes after a number of investigations found many of these toys sharing dangerous and/or sexually explicit information with their young target audiences, often despite guardrails meant to prevent just that.",
+    "Amazon’s Seller Central page on children’s toys now notes that sellers of AI-enabled products in the category must first provide “evidence that the toy (1) complies with applicable privacy laws and age-appropriate design codes, and (2) includes child safety and privacy features such as content filtering designed for children, parental controls over activity, limits, and content, and parental review and deletion of their child’s data.” The new policy applie s to products that are intended for children under 14 years of age and which “use generative artificial intelligence (AI) to create new, non-repeating responses or content based on a child’s voice, text, drawings, photos, or gestures,” Amazon writes.",
+    "That includes toys that “require a companion app with AI functionality” but excludes AI-enabled products designed for adults or products with optional AI features that can be turned off.",
+    "The additional restrictions group AI-enabled toys with other products that Amazon subjects to additional safety-related listing requirements , including fire extinguishers, over-the-counter medication, water heaters, electric cutting tools, and flotation devices.",
+    "“Brands selling AI-enabled toys in our store must be pre-approved and meet additional safety and privacy requirements,” an Amazon spokesperson told NBC News this week .",
+    "“We support efforts across the industry to put appropriate guardrails in place as this technology develops.” What’s the worst that could happen?",
+    "Last week, an alliance of children’s advocacy groups led by Fairplay for Kids issued an open letter to online marketplaces such as Amazon urging them to stop selling these toys until “independent testing shows they are safe for children, including for psychological, developmental and privacy harms, not only physical safety.” That letter cites a US Public Interest Research Group (PIRG) report from late 2025 that found that children’s AI-enabled toys were in structing users in how to light matches and where to find knives in the home, and discussing sexually explicit topics, for example."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+   "eredeti_cim": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav Jason Hernandez’s 5-year-old daughter is losing sleep in the only home she’s ever known.",
+    "Ever since Microsoft partnered with businesses to build a controversial DataOne data center less than a mile from their New Jersey home, the 24-hour noise not only shakes their walls but also her bed.",
+    "Hernandez has complained to the county health department, citing noise ordinances meant to protect residents from such persistent disturbances.",
+    "But they told him there was nothing they could do about the noise, which comes from the data center’s 62 gas generators, as well as exhaust systems and cooling fans.",
+    "Defeated, he has tried to sound-proof her bedroom, but he finds that nothing keeps out the loud din, which sounds like “a distinctive combination of high-pitched squealing, continuous engine roaring, low-frequency rumbling, and tonal humming or whining.” So, he has banded together with neighbors to sue Microsoft and its partners, hoping that a court will intervene and force the companies to either solve their noise pollution problem or cease operations.",
+    "Joining Hernandez in suing is Amber Ayrer, who lives even closer to the data center.",
+    "Her daughter has special needs, and she sorely misses sitting on her porch ever since the data center’s noise became too much.",
+    "Further, the disturbance has also rattled neighborhood dogs."
+   ],
+   "auto": true
+  }
+ ]
+}
