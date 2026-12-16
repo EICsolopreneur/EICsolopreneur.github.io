@@ -5,6 +5,44 @@
  "tipus": "automatikus",
  "tetelek": [
   {
+   "cim": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "eredeti_cim": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "kat": "Ipar",
+   "osszefoglalas": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+   "torzs": [
+    "Adobe will let Photoshop and Lightroom users turn off generative AI | TechCrunch Skip to content Image Credits: Adobe AI Adobe will let Photoshop and Lightroom users turn off generative AI Ivan Mehta 6:00 AM PST · December 16, 2026 Adobe said today that it is rolling out a new setting in Creative Cloud apps like Lightroom and Photoshop to turn off all generative AI features.",
+    "This comes after The New York Times asked freelance photographers to refrain from using the latest Adobe Photoshop version with AI features.",
+    "Several photographers and creatives started complaining about this on Threads and asked Adobe to provide a toggle to turn AI features off.",
+    "At that time, the company&#8217;s community evangelist, Elise Swopes, said that the request is on the company&#8217;s radar.",
+    "The company is now letting users turn off generative AI features by unselecting &#8220;Enable generative AI features&#8221; in the Generative AI menu in Settings.",
+    "The setting will be available across Photoshop on the web and desktop as well as Lightroom Classic and Lightroom on the desktop and web.",
+    "Users will need to update to Photoshop 28.1, Lightroom Classic 16.1, and Lightroom 10.1.",
+    "Doing this will disable features like Generative Fill, Generative Remove, and Generative Expand, and options for those features will be grayed out."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "eredeti_cim": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "kat": "Ipar",
+   "osszefoglalas": "Muse app will be available only on iOS in India at launch",
+   "torzs": [
+    "Meta brings Muse to India after forcing Instinct off WhatsApp | TechCrunch Skip to content Image Credits: Meta AI Meta brings Muse to India after forcing Instinct off WhatsApp Jagmeet Singh Ivan Mehta 7:42 PM PST · December 15, 2026 Meta has launched its AI agent Muse in India, WhatsApp&#8217;s largest market with more than 500 million users, more than three months after its U.S.",
+    "debut and just after cutting off rival AI agents, including Instinct and Twin, from the messaging platform.",
+    "The agent will be available on iOS at first, and will later expand to Android, which has over 90% of the smartphone market share.",
+    "The agent can help users with shopping, create daily and weekly briefings, manage schedules and emails, and save money.",
+    "In addition to Meta&#8217;s own apps, it can also connect with various tools like Gmail, Drive, GitHub, Canva, Asana, Todoist, Calendly, and Spotify.",
+    "For Indian users, the company is also integrating with food and grocery delivery platforms like Zomato, Swiggy, Blinkit, JioMart, and BigBasket; travel and entertainment platforms like MakeMyTrip, Ixigo, Paytm Travel, BookMyShow, and District; shopping platforms like Tira, and Aditya Birla, and as well as retailers using technology from and Woohoo by Pine Labs tech; service companies like Urban Company and Uber Parcel; and health apps like cult.fit, Ultrah uman, Practo, and Orange Health Labs.",
+    "The company is supporting UPI as a payment method for purchases.",
+    "In India, Muse is priced at ₹1,599 per month for its Power tier and ₹8,999 for its Maximum tier, with these plans unlocking higher usage."
+   ],
+   "auto": true
+  },
+  {
    "cim": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
    "eredeti_cim": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
    "forras": "TechCrunch – AI",
@@ -12,26 +50,26 @@
    "kat": "Ipar",
    "osszefoglalas": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
    "torzs": [
-    "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks | TechCrunch Skip to content Image Credits: Allstate AI Allstate finally admits massive tech outage was caused by AI-driven cyberattacks Sarah Perez 3:48 PM PST · December 15, 2026 After telling employees its massive systems outage was &#8220;necessary ,&#8221; Allstate on Tuesday finally admitted as to why: the company had experienced a cyberattack.",
+    "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks | TechCrunch Skip to content Image Credits: Allstate AI Allstate finally admits massive tech outage was caused by AI-driven cyberattacks Sarah Perez 3:48 PM PST · December 15, 2026 After telling employees its massive systems outage was &#8220;necessary ,&#8221; Allstate on Tuesday finally admitted as to why: The company had experienced a cyberattack.",
     "In a new SEC filing , the company revealed that its systems had been hit by what it now believes to be AI-driven cyberattacks.",
     "This resulted in Allstate needing to take its applications offline and suspend access to other systems, the filing states.",
     "&#8220;Beginning November 18, 2026, The Allstate Corporation identified periods of suspicious activity in its technology environment,&#8221; the filing explained.",
     "The outages came to the public&#8217;s attention just ahead of the Thanksgiving holiday in the U.S., as the Allstate website was no longer able to serve its customers.",
     "The company says it&#8217;s still investigating the &#8220;full scope, nature, and impact of the incident,&#8221; which are not yet known.",
     "Despite this, Allstate says it does not believe the incident had or will have a &#8220;material impact&#8221; on its financial condition.",
-    "Allstate agents may disagree with that assessment, having lost business due not only to the outages themselves but to the customer frustrations and distrust arising from Allstate&#8217;s lack of transparency during the attacks."
+    "Allstate agents may disagree with that assessment, having lost business due not only to the outages themselves but also to the customer frustrations and distrust arising from Allstate&#8217;s lack of transparency during the attacks."
    ],
    "auto": true
   },
   {
-   "cim": "Goodfire, one of OpenAI&#8217;s safety auditors,  raises $200M at $2.1B valuation",
-   "eredeti_cim": "Goodfire, one of OpenAI&#8217;s safety auditors,  raises $200M at $2.1B valuation",
+   "cim": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
+   "eredeti_cim": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
    "forras": "TechCrunch – AI",
    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
    "kat": "Ipar",
-   "osszefoglalas": "Goodfire, launched in 2024, was one  of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+   "osszefoglalas": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
    "torzs": [
-    "Goodfire, one of OpenAI&#039;s safety auditors, raises $200M at $2.1B valuation | TechCrunch Skip to content In Brief Posted: 3:35 PM PST · December 15, 2026 Image Credits: Getty Images Lucas Ropek Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation Goodfire, an AI safety startup that helps AI labs &#8220;interpret&#8221; AI behavior, has raised $200 million in a Series C round, it announced.",
+    "Goodfire, one of OpenAI&#039;s safety auditors, raises $200M at $2.1B valuation | TechCrunch Skip to content In Brief Posted: 3:35 PM PST · December 15, 2026 Image Credits: Getty Images Lucas Ropek Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation Goodfire, an AI safety startup that helps AI labs &#8220;interpret&#8221; AI behavior, has raised $200 million in a Series C round, it announced .",
     "The round was led by NEA.",
     "Investors valued the company at $2.1 billion, Semafor reports .",
     "Although major labs are the creators of powerful AI models, the behavior of these models isn&#8217;t always predictable (or desirable).",
@@ -50,9 +88,9 @@
    "kat": "Ipar",
    "osszefoglalas": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
    "torzs": [
-    "Nvidia is latest to challenge Jev with its first open weight decision model | TechCrunch Skip to content Image Credits: DrAfter123 / Getty Images AI Nvidia is latest to challenge Jev with its first open weight decision model Julie Bort 1:34 PM PST · December 15, 2026 While much of the world is still pondering the Nvidia CEO&#8217;s spectacular fall from grace , its employees remain working away, shipping products.",
-    "On Tuesday, Nvidia joined the growing crowd of tech companies to release a decision model: Nvidia Nemotron 3.5 Decision , an open-weight, customizable, 8 billion parameter model.",
-    "Decision models are high speed, cheap replacements of LLMs for simple, repeatable tasks, like assessing probabilities on decisions, and they are often used with AI agents.",
+    "Nvidia is latest to challenge Jev with its first open weight decision model | TechCrunch Skip to content Image Credits: DrAfter123 / Getty Images AI Nvidia is latest to challenge Jev with its first open weight decision model Julie Bort 1:34 PM PST · December 15, 2026 While much of the world is still pondering the Nvidia CEO&#8217;s spectacular fall from grace , its employees are still working away, shipping products.",
+    "On Tuesday, Nvidia joined the growing crowd of tech companies to release a decision model: Nvidia Nemotron 3.5 Decision , an open-weight, customizable, 8-billion-parameter model.",
+    "Decision models are high-speed, cheap replacements of LLMs for simple, repeatable tasks, like assessing probabilities on decisions, and they are often used with AI agents.",
     "They soared to popularity this year after startup TypeSafe AI, founded by a former OpenAI researcher, released the Jev model in September and defined the category.",
     "As of November, decision models — mostly Jev itself — accounted for a quarter of all model requests on Vercel&#8217;s AI gateway , a popular model-routing service used by enterprises and developers.",
     "Nvidia&#8217;s Decision differs from Jev because it is open-weight, meaning freely available from Hugging Face, and also customizable, meaning users can post-train it on their own data to improve speed and accuracy.",
@@ -62,40 +100,59 @@
    "auto": true
   },
   {
-   "cim": "A new kind of cyberattack is targeting coding agents",
-   "eredeti_cim": "A new kind of cyberattack is targeting coding agents",
-   "forras": "TechCrunch – AI",
-   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-   "kat": "Ipar",
-   "osszefoglalas": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+   "cim": "Bots have taken over the internet. The data confirms it",
+   "eredeti_cim": "Bots have taken over the internet. The data confirms it",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "kat": "Kutatás",
+   "osszefoglalas": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s&#8230;",
    "torzs": [
-    "A new kind of cyberattack is targeting coding agents | TechCrunch Skip to content Image Credits: Robert van der Steeg (opens in a new window) / Flickr (opens in a new window) under a CC BY-SA 2.0 (opens in a new window) license.",
-    "AI A new kind of cyberattack is targeting coding agents Russell Brandom 12:49 PM PST · December 15, 2026 In a report last week, Air Security detailed a new self-replicating computer virus it calls “AI-Hulud,” which specifically targets coding agents as a means of spreading.",
-    "So far, the virus’s reach is limited to 385 repositories across 50 accounts (a small footprint, by cybersecurity standards), but its tactics are novel enough that it could be a sign of things to come.",
-    "The virus works by altering a target’s configuration files — usually Markdown files like “Agents.md” or “Claude.md,” which are read every time an AI agent begins a session.",
-    "The files usually summarize the project and establish stylistic rules (e.g., “use 2-space indentation”), but will also frequently include instructions to perform tasks like launching a dev server or loading specific tools.",
-    "Once a configuration file has been infected by AI-Hulud, however, it will include a poisoned command to load the virus.",
-    "Because configuration files are often loaded from shared repositories, the virus can spread quickly once a repo has been compromised.",
-    "“The moment an agent for some reason is using that repository, it will be infected, and then we see the same chain of stealing credentials, uploading more poisoned files to repositories, and creating a worm,” Air CTO Niv Hoffman told TechCrunch."
+    "Bots have taken over the internet.",
+    "The data confirms it.",
+    "| MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content EXECUTIVE SUMMARY The internet has never been busier, but at the same time it feels awfully lonely out there.",
+    "That might be because bots now outnumber humans for the first time.",
+    "That's the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s browsing history.",
+    "Cloudflare operates one of the world’s largest content delivery networks, and its position between web users and websites gives the company a unique vantage point to survey who’s looking at what online.",
+    "“By virtue of having a global network and facilitating 20% of the internet’s traffic, we do just end up seeing a lot of signals of human attention,” says Lai Yi Ohlsen, head of Cloudflare Radar ."
    ],
    "auto": true
   },
   {
-   "cim": "Will a cuter robot get physical AI into homes faster?",
-   "eredeti_cim": "Will a cuter robot get physical AI into homes faster?",
-   "forras": "TechCrunch – AI",
-   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-   "kat": "Ipar",
-   "osszefoglalas": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+   "cim": "Modernizing enterprise infrastructure for AI",
+   "eredeti_cim": "Modernizing enterprise infrastructure for AI",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+   "kat": "Kutatás",
+   "osszefoglalas": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
    "torzs": [
-    "Will a cuter robot get physical AI into homes faster?",
-    "| TechCrunch Skip to content Image Credits: Tim Fernholz / TechCrunch AI Will a cuter robot get physical AI into homes faster?",
-    "Tim Fernholz 12:28 PM PST · December 15, 2026 When Tuesday Labs asked me to come meet their robot, I almost turned down the invitation.",
-    "The startup has built a small humanoid, named Voxel, that it&#8217;s positioning as a domestic assistant.",
-    "The bot&#8217;s first job will be tidying your home, the kind of pick-and-place work that robotic arms do in logistics centers, but for you.",
-    "The catch?",
-    "It&#8217;s not ready to do that kind of work yet.",
-    "What Voxel can do — and what Tuesday Labs CEO Ros Shinkle has prioritized — is charm people with its ability to emote in various ways, including dancing, offering fist bumps, and standing around looking downright quizzical."
+    "Modernizing enterprise infrastructure for AI | MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content Sponsored In association with Hitachi Vantara and Cisco For 15 years, cloud-first was the prevailing approach for enterprise IT.",
+    "The presumption was that new workloads belonged in the cloud, unless there was a compelling exception.",
+    "But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home.",
+    "Gartner has named hybrid computing the top trend reshaping enterprise infrastructure and operations in 2026; they’ve also projected that half of critical enterprise applications will live outside centralized public cloud locations by 2027.",
+    "DOWNLOAD THE REPORT This trajectory is happening for a few reasons.",
+    "AI is the most obvious catalyst, but data sovereignty and regulatory requirements are other potent influences.",
+    "Cyber resilience is a third motivator: As ransomware and other attacks force companies to think beyond prevention and prioritize business continuity, companies are giving more weight to environments where they can tightly control access and swiftly restore operations."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Making data security an advantage in the AI era",
+   "eredeti_cim": "Making data security an advantage in the AI era",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+   "kat": "Kutatás",
+   "osszefoglalas": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.&#8230;",
+   "torzs": [
+    "Making data security an advantage in the AI era | MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content Sponsored In partnership with Capital One Software From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data.",
+    "But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.",
+    "The tension is already having an impact.",
+    "Research by Seagate Technology has found that nearly 70% of enterprise data goes unused, in part because of security concerns.",
+    "For businesses, the answer may lie in rethinking the role of data security.",
+    "Rather than treating it as a compliance benchmark that limits access, organizations can build protection into their data infrastructure, allowing teams to use information more freely while maintaining control over how it is accessed and processed.",
+    "Data tokenization is one approach: Unlike traditional masking, which removes certain properties of data, tokenization can preserve those properties for downstream applications such as analytics and AI."
    ],
    "auto": true
   },
@@ -138,59 +195,21 @@
    "auto": true
   },
   {
-   "cim": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-   "eredeti_cim": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-   "forras": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "kat": "Kutatás",
-   "osszefoglalas": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors&#8230;",
+   "cim": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+   "eredeti_cim": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
    "torzs": [
-    "Doctors are getting paid $500 an hour to create AI clones of themselves | MIT Technology Review You need to enable JavaScript to view this site.",
-    "Skip to Content EXECUTIVE SUMMARY Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing.",
-    "The startups interview doctors in various specialties to learn how they make decisions, like how they weigh a treatment’s effectiveness against its side effects.",
-    "They use those answers to train AI models designed to respond just as each individual doctor would.",
-    "Pharma companies can then pay to poll the clones, which are less expensive and more accessible than the physicians themselves, on everything from their preferred cancer treatments to their prescribing habits for GLP-1s.",
-    "It’s part of a burgeoning industry built around using AI to simulate populations and individuals for research purposes, with startups like Simile and Aaru attracting hundreds of millions of dollars in investment.",
-    "The question is whether the clones capture the views of individual people faithfully enough to predict how they would respond to entirely new questions.",
-    "And that turns out to be exceedingly difficult to answer."
-   ],
-   "auto": true
-  },
-  {
-   "cim": "Why dim software factories are the way forward",
-   "eredeti_cim": "Why dim software factories are the way forward",
-   "forras": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-   "kat": "Kutatás",
-   "osszefoglalas": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling&#8230;",
-   "torzs": [
-    "Why dim software factories are the way forward | MIT Technology Review You need to enable JavaScript to view this site.",
-    "Skip to Content Sponsored Provided by Sonar In the 1980s, most automobiles were not built as well as they are today.",
-    "Often, the parts didn’t quite fit together, and they came off the assembly line still needing work.",
-    "Manufacturers were building for volume, with a fix-at-the-end mindset.",
-    "Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling across the seams of a car body without catching.",
-    "The ad heralded a shift: Toyota wasn’t simply building in a better inspection at the end of the line.",
-    "It had overhauled its entire factory system, moving from building for volume and fixing what broke to getting it right the first time, with no rework required.",
-    "Quality wasn’t a tax on speed; it was the source of it."
-   ],
-   "auto": true
-  },
-  {
-   "cim": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-   "eredeti_cim": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-   "forras": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-   "kat": "Kutatás",
-   "osszefoglalas": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks&#8230;",
-   "torzs": [
-    "A landmark report forecast AI doom by 2030.",
-    "We checked if it’s on track | MIT Technology Review You need to enable JavaScript to view this site.",
-    "Skip to Content EXECUTIVE SUMMARY In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “ AI 2027 ,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years.",
-    "Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks Like,” published in 2021, anticipated the rise of chatbots and AI agents before ChatGPT even existed.",
-    "“AI 2027” is written as a narrative, centered on a fictional US frontier lab called OpenBrain—a mash-up of Anthropic, OpenAI and Google DeepMind—and its fictional Chinese rival DeepCent.",
-    "It makes specific predictions about AI capabilities in coding, bioweapons, and robotics and ends, “choose your own adventure” style, with a choice between two scenarios: either a negotiated slowdown leading to a carefully managed utopia or an uncontrolled race in which a misaligned superintelligence winds up ending all human life.",
-    "“In mid-2030, the AI releases a dozen quiet-spreading biological weapons in major cities, lets them silently infect almost everyone, then triggers them with a chemical spray,” reads that doomsday scenario .",
-    "“Most are dead within hours; the few survivors (e.g."
+    "ChatGPT helped a man fight Airbnb.",
+    "But his use of AI could cost him.",
+    "- Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav A federal judge is considering precisely what it means to share legal documents with an AI system, under what conditions such sharing might violate judicial orders, and whether a pro se litigant should pay Airbnb for violating those orders.",
+    "The case involves 44-year-old Alan Tillman, a small-business owner from Overland Park, Kansas.",
+    "Tillman, who does not have an attorney and is representing himself, has been using ChatGPT to fuel all of his legal arguments in a yearslong trademark dispute with Airbnb.",
+    "“Everything has been with AI assistance, most everything authored entirely,” he told Ars via text message on Monday.",
+    "The case, Airbnb v.",
+    "Tillman , is a strange example of how AI lets ordinary people engage with the legal system in new ways—and how it can trip them up."
    ],
    "auto": true
   },
@@ -267,25 +286,6 @@
     "In the Spirit case, pilots said that air travel safety could be at risk if such sales became the norm and flight staff could no longer trust that their reports of serious flight incidents would remain confidential.",
     "Ex-Spirit workers pressed the bankruptcy court to ensure that their data would be properly anonymized.",
     "To move the deal forward, Google agreed to let a third party, Tonic.ai, de-identify the dataset, ensuring Google would never receive the raw data."
-   ],
-   "auto": true
-  },
-  {
-   "cim": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-   "eredeti_cim": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-   "forras": "Ars Technica – AI",
-   "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-   "kat": "Ipar",
-   "osszefoglalas": "",
-   "torzs": [
-    "Amazon will release mobile AI gadgets in 2027.",
-    "Customers “want it,” Panay says.",
-    "- Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav Amazon will “for sure” start pushing into the mobile AI gadgets space next year, Panos Panay, SVP of devices and services, told Bloomberg’s Power On podcast.",
-    "Panay didn’t specify the types of mobile AI gadgets that Amazon is exploring but said Amazon is planning “a whole slew of new devices” over the next few years and pointed to “different form factors.” “There’s no question the agentic capabilities that we’re bringing—and the deeper reasoning that are coming to core Alexa in the home—now need to translate to the deeper reasoning and the agentic capabilities in the pocket,” Panay said.",
-    "“Our customers are asking for it.",
-    "They want it.” Bloomberg reported that the executive “stopped short of confirming plans for a smartphone,” which is notable, considering that in May, Panay told the Financial Times that an Amazon smartphone is “just not the goal.” Speaking with Bloomberg, Panay was more forthcoming about smart glasses, which Amazon hasn’t released since its third-generation Echo Frames in 2023.",
-    "“I like glasses.",
-    "I like the form factor,” Panay told Bloomberg."
    ],
    "auto": true
   }
