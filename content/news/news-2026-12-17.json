@@ -1,0 +1,293 @@
+{
+ "datum": "2026-12-17",
+ "cim": "2026-12-17 napi MI-kiadás (teljes magyar cikkekkel)",
+ "forras_tipus": "automatikus",
+ "tipus": "automatikus",
+ "tetelek": [
+  {
+   "cim": "How Higgsfield built a fast-growing business around AI video",
+   "eredeti_cim": "How Higgsfield built a fast-growing business around AI video",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "kat": "Ipar",
+   "osszefoglalas": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+   "torzs": [
+    "How Higgsfield built a fast-growing business around AI video | TechCrunch Skip to content Image Credits: Paul Devlin / Contributor AI How Higgsfield built a fast-growing business around AI video Kate Park 8:53 PM PST · December 16, 2026 Higgsfield, which makes AI tools that let creators and businesses produce professional-looking video, is one of the fastest-growing companies in the competitive AI startup sector.",
+    "Earlier this month, the three-year-old company was reportedly preparing to close an extension to its funding round that would value it at approximately $15 billion, nearly tripling its valuation in four months.",
+    "In an interview with TechCrunch, Yerzat Dulat , co-founder and CTO of Higgsfield, discussed the company&#8217;s rapid growth and competitive strategy.",
+    "Higgsfield is headquartered in San Francisco and has an office in Kazakhstan, where it got its start.",
+    "Dulat has been CTO since day one.",
+    "In a LinkedIn post , Higgsfield co-founder and CEO Alex Mashrabov credited him with helping take the company from zero revenue to a $333 million annualized run rate in a year.",
+    "Mashrabov is a repeat founder.",
+    "He sold his first company, AI Factory , which developed face-filter technology, to Snap for $166 million in 2020."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Meta&#8217;s Muse can now make images and videos, so brace for holiday AI slop",
+   "eredeti_cim": "Meta&#8217;s Muse can now make images and videos, so brace for holiday AI slop",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "kat": "Ipar",
+   "osszefoglalas": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+   "torzs": [
+    "Meta&#039;s Muse can now make images and videos, so brace for holiday AI slop | TechCrunch Skip to content Image Credits: Meta AI Meta&#8217;s Muse can now make images and videos, so brace for holiday AI slop Lucas Ropek 5:09 PM PST · December 16, 2026 Meta has announced new image and video generation capabilities for its popular consumer agent Muse.",
+    "Founder and CEO Mark Zuckerberg revealed the update in a social media post Wednesday, unveiling two new AI models that make the newfound media-generating capabilities possible: Muse Video 2 and Muse Image 2,&nbsp;both of which were developed by Meta&#8217;s Superintelligence Labs.",
+    "As you might expect, Meta&#8217;s models allow users to create videos and pictures via prompt from inside their Muse app.",
+    "A promotional video shows a person telling the agent to &#8220;create a video of me and my Muse, DJing a packed &#8217;90s warehouse rave.&#8221; The app dutifully generates the scene.",
+    "The app also allows users to edit and iterate videos once they&#8217;ve been created.",
+    "In an additional promotional video, a Muse user is seen prompting the app to edit a video of a man getting sprayed in the face with steam.",
+    "&#8220;Party hat on guy with glasses&#8221; and then &#8220;swap steam for confetti,&#8221; the user writes.",
+    "The app then transmogrifies the scene with the requested changes."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "eredeti_cim": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "kat": "Ipar",
+   "osszefoglalas": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+   "torzs": [
+    "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive | TechCrunch Skip to content Image Credits: Tomohiro Ohsumi and Samyukta Lakshmi/Bloomberg / Getty Images AI Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive Rebecca Bellan 4:21 PM PST · December 16, 2026 Eight days before Anthropic launched Claude Opus 4 in May 2025, the AI company allegedly loosened its own security requi rements.",
+    "At rival OpenAI, safety researchers say they were told to put a positive spin on evidence of AI misbehavior, while the teams responsible for launching models signed off on their own safety cases.&nbsp; These allegations, detailed in newly public sworn statements from former Anthropic and OpenAI researchers, provide a rare look at how the companies building the world’s most powerful AI systems make safety decisions behind closed doors.",
+    "They also suggest that commercial pressures, financial incentives, and the desire to win the AI race could have allegedly influenced those decisions.",
+    "The statements were filed Wednesday as part of a lawsuit from four state attorneys general who are suing AI firms to halt the development of frontier AI until the safety of their models can be independently verified by safety experts.",
+    "OpenAI did not respond to a request for comment prior to publication.",
+    "Anthropic directed TechCrunch to its previous statement, in which it agrees with states that AI needs strong government oversight but disagrees with this lawsuit.",
+    "Anthropic didn&#8217;t address the sworn statements provided by the former workers.",
+    "Both Anthropic and OpenAI have made considerable investments in safety over the last year, but the researchers’ accounts raise a crucial question: Can AI companies be trusted to determine what constitutes acceptable risk?"
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Google launches Titanium, its first dedicated frontier cyber model",
+   "eredeti_cim": "Google launches Titanium, its first dedicated frontier cyber model",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "kat": "Ipar",
+   "osszefoglalas": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+   "torzs": [
+    "Google launches Titanium, its first dedicated frontier cyber model | TechCrunch Skip to content Image Credits: Matteo Della Torre/NurPhoto (opens in a new window) / Getty Images AI Google launches Titanium, its first dedicated frontier cyber model Lucas Ropek 2:01 PM PST · December 16, 2026 Google has launched Titanium, its first dedicated cybersecurity frontier model, to a small coterie of partner organizations, the company announced Wednesday.",
+    "The search giant calls the model &#8220;state-of-the-art,&#8221; and boasts that it bests the cyber models of rival companies on certain benchmarks.",
+    "Titanium has been designed to handle seven specific areas of security work: vulnerability discovery, exploitation, penetration testing, bug patching, malware reverse engineering, security operations assistance, and AI red teaming.",
+    "The company claims that, after it shared the model with five cybersecurity researchers and research groups, those parties were able to use it to uncover more than 100 zero-day vulnerabilities in &#8220;critical systems across the internet&#8221; in just 48 hours.",
+    "Google also says Titanium outperforms its rivals — including OpenAI&#8217;s GPT Astra and Anthropic&#8217;s Claude Fable — on several prominent benchmarks designed to measure how well cyber tools work, including WebExploitBench, SRE Bench, and SEC-bench Pro.",
+    "&#8220;As attackers begin using agents to automate cyberattacks, standard defense is no longer enough,&#8221; Google said in a blog post Wednesday.",
+    "&#8220;Titanium is built to go beyond what general-purpose models can safely offer, delivering end-to-end frontier performance across the most challenging security-testing workflows.&#8221; Titanium follows Gemini 4 Carbon , Google&#8217;s most recent frontier model, which was released in late October.",
+    "That model — while not a dedicated cyber model — was engineered with enhanced cyber capabilities and demonstrated significant powers in areas like finding and patching vulnerabilities."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "State AGs say they don’t need new laws to rein in frontier AI",
+   "eredeti_cim": "State AGs say they don’t need new laws to rein in frontier AI",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "kat": "Ipar",
+   "osszefoglalas": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+   "torzs": [
+    "State AGs say they don’t need new laws to rein in frontier AI | TechCrunch Skip to content Image Credits: Photo by Prateek Katyal on Unsplash AI State AGs say they don’t need new laws to rein in frontier AI Rebecca Bellan 12:48 PM PST · December 16, 2026 Last year, when I was interviewing groups lobbying Congress to prevent states from regulating AI , I kept hearing a version of the same argument: We already have laws on the books to address AI harms.",
+    "We don’t need new ones.",
+    "The AI industry may come to regret that argument.",
+    "A bipartisan group of state attorneys general filed a lawsuit on Wednesday against Alphabet, Anthropic, Google, OpenAI, Meta, and SpaceX, as well as against Chinese companies Alibaba, DeepSeek, Moonshot AI, and Z.ai., arguing that the laws needed to rein in frontier AI already exist.",
+    "In the complaint, four state AGs — including Rhode Island, Kentucky, New Mexico, and New Hampshire — asked a federal judge to halt the development and release of new high-risk AI systems until their safety can be independently verified.&nbsp; Rather than waiting for new AI safety legislation to pass, the attorneys general are leaning on decades-old legal doctrines governing public nuisance, negligence, inherently dangerous activities, and the federal Child ren’s Online Privacy Protection Act.",
+    "“We are using established legal principles to address a harm that&#8217;s presented by new technology, but we are not creating new law,” New Mexico Attorney General Raúl Torrez told reporters in a press briefing Wednesday afternoon.&nbsp; He said state AGs have the ability to enforce a number of actions against tech companies, including privacy protections for children and protecting the public from a “public nuisance or from a negligent company.” “The mos t novel argument that&#8217;s being made is that [AI companies] are engaged in an abnormally dangerous activity, an ultra-hazardous activity,” Torrez said.",
+    "“It effectively empowers us to go to a court and outline the potential harm, the catastrophic harm that a particular product or activity could lead to with respect to our own citizens or the public at large, and tell the court that we are not required to wait for the manifestation of that harm because the consequences are so severe.” The legal doctrine of abnormally dangerous activities dates back centuries.",
+    "The AGs are calling it forth, arguing that frontier AI development presents such an extraordinary degree of risk that its dangers outweigh the potential benefits under current practices.&nbsp; The AGs’ negligence claims, meanwhile, accuse the companies of breaching their duty of care by automating AI research without sufficient human oversight — a process that is working up to recursive self-improvement (RSI), which companies say is essential to their busi ness growth."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "These 10 charts show what changed in AI in 2026",
+   "eredeti_cim": "These 10 charts show what changed in AI in 2026",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "kat": "Kutatás",
+   "osszefoglalas": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;",
+   "torzs": [
+    "These 10 charts show what changed in AI in 2026 | MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content EXECUTIVE SUMMARY It’s been a crazy year for AI.",
+    "The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself .",
+    "At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US.",
+    "AI is propping up the US economy and profoundly changing people’s lives, yet the public has very little say in how it’s governed.",
+    "Little wonder, then, that this year also saw a backlash pick up speed.",
+    "Here’s what happened in AI in 2026, as captured in 10 charts.",
+    "Scaling is under pressure Until now, large language models behind chatbots like ChatGPT and Claude have improved by getting bigger."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Bots have taken over the internet. The data confirms it",
+   "eredeti_cim": "Bots have taken over the internet. The data confirms it",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "kat": "Kutatás",
+   "osszefoglalas": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s&#8230;",
+   "torzs": [
+    "Bots have taken over the internet.",
+    "The data confirms it.",
+    "| MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content EXECUTIVE SUMMARY The internet has never been busier, but at the same time it feels awfully lonely out there.",
+    "That might be because bots now outnumber humans for the first time.",
+    "That's the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s browsing history.",
+    "Cloudflare operates one of the world’s largest content delivery networks, and its position between web users and websites gives the company a unique vantage point to survey who’s looking at what online.",
+    "“By virtue of having a global network and facilitating 20% of the internet’s traffic, we do just end up seeing a lot of signals of human attention,” says Lai Yi Ohlsen, head of Cloudflare Radar ."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Modernizing enterprise infrastructure for AI",
+   "eredeti_cim": "Modernizing enterprise infrastructure for AI",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+   "kat": "Kutatás",
+   "osszefoglalas": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
+   "torzs": [
+    "Modernizing enterprise infrastructure for AI | MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content Sponsored In association with Hitachi Vantara and Cisco For 15 years, cloud-first was the prevailing approach for enterprise IT.",
+    "The presumption was that new workloads belonged in the cloud, unless there was a compelling exception.",
+    "But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home.",
+    "Gartner has named hybrid computing the top trend reshaping enterprise infrastructure and operations in 2026; they’ve also projected that half of critical enterprise applications will live outside centralized public cloud locations by 2027.",
+    "DOWNLOAD THE REPORT This trajectory is happening for a few reasons.",
+    "AI is the most obvious catalyst, but data sovereignty and regulatory requirements are other potent influences.",
+    "Cyber resilience is a third motivator: As ransomware and other attacks force companies to think beyond prevention and prioritize business continuity, companies are giving more weight to environments where they can tightly control access and swiftly restore operations."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Making data security an advantage in the AI era",
+   "eredeti_cim": "Making data security an advantage in the AI era",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+   "kat": "Kutatás",
+   "osszefoglalas": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.&#8230;",
+   "torzs": [
+    "Making data security an advantage in the AI era | MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content Sponsored In partnership with Capital One Software From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data.",
+    "But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.",
+    "The tension is already having an impact.",
+    "Research by Seagate Technology has found that nearly 70% of enterprise data goes unused, in part because of security concerns.",
+    "For businesses, the answer may lie in rethinking the role of data security.",
+    "Rather than treating it as a compliance benchmark that limits access, organizations can build protection into their data infrastructure, allowing teams to use information more freely while maintaining control over how it is accessed and processed.",
+    "Data tokenization is one approach: Unlike traditional masking, which removes certain properties of data, tokenization can preserve those properties for downstream applications such as analytics and AI."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "AI taught robots to think. Now they need to learn to move.",
+   "eredeti_cim": "AI taught robots to think. Now they need to learn to move.",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "kat": "Kutatás",
+   "osszefoglalas": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at&#8230;",
+   "torzs": [
+    "AI taught robots to think.",
+    "Now they need to learn to move.",
+    "| MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough.",
+    "No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person.",
+    "Each job has to be practiced on the robot’s own body.",
+    "To understand why, look at the two types of thinking we employ, as described by the Nobel Prize–winning psychologist Daniel Kahneman in the book Thinking Fast and Slow .",
+    "System 2 is slow and thoughtful, while System 1 is fast and reactive."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Russia lured foreigners to fight in Ukraine using Silicon Valley&#039;s AI tools",
+   "eredeti_cim": "Russia lured foreigners to fight in Ukraine using Silicon Valley&#039;s AI tools",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Russia lured foreigners to fight in Ukraine using Silicon Valley&#039;s AI tools - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav A shadowy operation trying to recruit foreign nationals to fight for the Russian military in Ukraine used AI-generated images, vibe-coded software, and social media apps such as Facebook and Ins tagram.",
+    "This revelation comes as Russia attempts to replenish its military ranks while experiencing record battlefield casualties during Russian President Vladimir Putin’s invasion of Ukraine .",
+    "The Russian recruitment campaign was revealed in several posts by Anthropic , OpenAI , and Meta , with each US tech company explaining how it subsequently disrupted the Russian recruiters’ use of their respective AI and social media tools.",
+    "The Russian recruiters The Russian campaign originated from a supposed software company registered in Moscow that acted as a front for “recruiting economically vulnerable job seekers in low-income countries such as Zimbabwe, the Democratic Republic of Congo, and Ecuador,” according to the Anthropic blog post published on December 15, 2026.",
+    "“They offered noncombat work with the Russian Armed Forces in roles such as drivers, plumbers, and technicians, promising a one-time payment of around $15,000 USD and a monthly salary of around $2,500,” Anthropic wrote in its blog post.",
+    "“The offers were deceptive: based on the records we reviewed, the operation never intended to make the one-time payment in full, and recruits were meant to be enlisted as frontline soldiers when they arrived in Russia.” The Russian organization, named SKALA Technologies, employed at least 50 people to build the technical infrastructure for the shadowy recruitment operation, according to the OpenAI blog post .",
+    "They targeted people across at least 20 countries in Africa, South America, the Middle East, and Asia.",
+    "The recruiters claimed to have generated about 70,000 leads globally based on anyone who may have engaged either positively or negatively with social media ads and posts, but the records also suggest they only signed 70 recruits in total since 2025, according to OpenAI’s team."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Google’s hard stance on AI search in schools just cost it $1 billion",
+   "eredeti_cim": "Google’s hard stance on AI search in schools just cost it $1 billion",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Google’s hard stance on AI search in schools just cost it $1 billion - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav On Wednesday, Google agreed to pay $1 billion to resolve Federal Trade Commission claims that it deceptively rolled out Gemini to users under the age of 13 and improperly collected children’s data.",
+    "An FTC official told Reuters that the settlement also represents a big win for parents who objected to Google’s initial plan to offer no way to disable AI features when kids use its search tools at school.",
+    "Amid calls for AI moratoriums in public schools in major cities, Google insisted that the inclusion of the features was “non-negotiable,” but the FTC deal forced a reversal.",
+    "Google will now “let parents and schools use its online search engine without AI mode,” Reuters reported.",
+    "Exact terms of the settlement will be filed later today, Reuters’ report said.",
+    "In a press release , the FTC confirmed “penalty is the largest amount ever obtained for a violation of the Children’s Online Privacy Protection Rule” (COPPA).",
+    "It prohibits Google from misrepresenting children’s access to AI tools and required Google to delete “any personal information collected from any child through Gemini, unless it has notified and obtained parental consent to retain such information, or where deletion of such information is managed by schools.” Google also agreed to implement a program to ensure its AI tools comply with COPPA.",
+    "In a statement, Christopher Mufarrige, Director of the FTC’s Bureau of Consumer Protection, said that “parents, not technology companies, get to decide when and how their children interact with powerful new technologies."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+   "eredeti_cim": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "ChatGPT helped a man fight Airbnb.",
+    "But his use of AI could cost him.",
+    "- Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav A federal judge is considering precisely what it means to share legal documents with an AI system, under what conditions such sharing might violate judicial orders, and whether a pro se litigant should pay Airbnb for violating those orders.",
+    "The case involves 44-year-old Alan Tillman, a small-business owner from Overland Park, Kansas.",
+    "Tillman, who does not have an attorney and is representing himself, has been using ChatGPT to fuel all of his legal arguments in a yearslong trademark dispute with Airbnb.",
+    "“Everything has been with AI assistance, most everything authored entirely,” he told Ars via text message on Monday.",
+    "The case, Airbnb v.",
+    "Tillman , is a strange example of how AI lets ordinary people engage with the legal system in new ways—and how it can trip them up."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+   "eredeti_cim": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav Wikipedia’s publisher is grappling with significantly higher hardware costs because of competing demand from data centers.",
+    "It’s just the latest challenge for the Wikimedia Foundation as the organization has come under pressure on multiple fronts during Silicon Valley’s AI infrastructure buildout and the spread of AI-powered chatbots.",
+    "The nonprofit organization reported its annual hardware purchases soaring from between $4 million and $5 million in recent years to $13 million this fiscal year.",
+    "“Our hardware costs have tripled since December 2025 with no sign of easing in the near future,” according to a Wikimedia Foundation blog post on December 11, 2026.",
+    "The Wikimedia Foundation has stuck to the principle of hosting all its projects on about 2,500 of its own servers rather than paying cloud providers to host.",
+    "This strategy has allowed the organization to typically keep costs down and better protect user privacy—and it described the hardware budget as having “remained relatively stable” for many years despite the rapid growth of Wikipedia and other projects.",
+    "But budgeting has become much harder as AI data center demand strains chip supplies and drives up hardware costs for both deep-pocketed corporations and consumers buying new laptops or smartphones .",
+    "The rising costs of Wikimedia’s hardware purchases come in addition to other infrastructure operating costs, including paying for rack space, power and cooling, network connectivity, and keeping the necessary technical staff on payroll."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Google announces Lyria 4 music AI with more &quot;creative control&quot;",
+   "eredeti_cim": "Google announces Lyria 4 music AI with more &quot;creative control&quot;",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Google announces Lyria 4 music AI with more &quot;creative control&quot; - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav Google’s spree of AI model releases continues today with Lyria 4 , a music-generation model that can create up to five minutes of audio that some people would consider music.",
+    "While the response to AI music has been, to put it kindly, unfavorable, Google is seemingly on a quest to make it respectable with Lyria 4.",
+    "The DeepMind team compares Lyria 4 to the recent Nano Banana 3 image model .",
+    "Like that AI, Lyria 4 offers better instruction following and iterative editing, plus it can accept file uploads to integrate with its generative outputs.",
+    "This model purportedly “understands” the structure of a song, planning out beats, verses, instrumentation, and styling before it generates a single note.",
+    "Lyria 4 produces high-quality audio outputs suitable for music production, and the company promises improved lyrics when the AI generates them.",
+    "You can also provide your own lyrics.",
+    "While you can name an artist in your prompt, Google stresses that Lyria 4 will only take that as broad inspiration and will not try to imitate anyone."
+   ],
+   "auto": true
+  }
+ ]
+}
