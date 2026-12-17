@@ -4,6 +4,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Napi önmagukató deploy: a napi bot pushja (GITHUB_TOKEN) nem indít workflowt,
+  # ezért a build a commitott tartalomból naponta magától lefut és kitesz.
+  schedule:
+    - cron: "5 5 * * *"   # 05:05 UTC = 06:05 Paris, a 05:32-es napi build után
 
 permissions:
   contents: read

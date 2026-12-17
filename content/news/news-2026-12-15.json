@@ -1,0 +1,198 @@
+{
+ "datum": "2026-12-15",
+ "cim": "2026-12-15 napi MI-kiadás (teljes magyar cikkekkel)",
+ "forras_tipus": "automatikus",
+ "tipus": "automatikus",
+ "tetelek": [
+  {
+   "cim": "A kibertámadások új fajtája a kódoló ágensek ellen irányul",
+   "eredeti_cim": "A new kind of cyberattack is targeting coding agents",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Egy újfajta kibertámadás a kódoló ágensek ellen irányul | TechCrunch Ugrás a tartalomhoz Képforrások: Robert van der Steeg (új ablakban nyílik meg) / Flickr (új ablakban nyílik meg) CC BY-SA 2.0 (új ablakban nyílik meg) licenc alatt.",
+    "AI Egy újfajta kibertámadás célozza a kódoló ügynököket Russell Brandom 12:49 PST · 2026.",
+    "december 15.",
+    "Az Air Security múlt heti jelentésében részletezett egy új, önreplikálódó számítógépes vírust, „AI-Hulud” néven, amely kifejezetten a kódoló ágenseket célozza meg a terjedés eszközeként.",
+    "Eddig a vírus elérése 385 adattárra korlátozódott 50 fiókon keresztül (kiberbiztonsági szabványok szerint kicsi lábnyom), de taktikája elég újszerű ahhoz, hogy az elkövetkező dolgok jele is lehet.",
+    "A vírus úgy működik, hogy módosítja a célpont konfigurációs fájljait – általában a Markdown fájlokat, mint például az „Agents.md” vagy „Claude.md”, amelyeket a rendszer minden alkalommal beolvas, amikor egy AI-ügynök munkamenetet kezd.",
+    "A fájlok általában összefoglalják a projektet, és stilisztikai szabályokat állapítanak meg (pl.",
+    "„két szóköz behúzása”), de gyakran tartalmaznak utasításokat olyan feladatok végrehajtására is, mint a fejlesztői kiszolgáló elindítása vagy bizonyos eszközök betöltése."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Egy aranyosabb robot gyorsabban juttatja el az otthonokba a fizikai mesterséges intelligenciát?",
+   "eredeti_cim": "Will a cuter robot get physical AI into homes faster?",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Egy aranyosabb robot gyorsabban juttatja el az otthonokba a fizikai mesterséges intelligenciát?",
+    "| TechCrunch Ugrás a tartalomhoz A kép forrásai: Tim Fernholz / TechCrunch AI Egy aranyosabb robot gyorsabban juttatja el a fizikai mesterséges intelligenciát az otthonokba?",
+    "Tim Fernholz 12:28 PST · 2026.",
+    "december 15.",
+    "Amikor a Tuesday Labs megkért, hogy találkozzak a robotjukkal, majdnem visszautasítottam a meghívást.",
+    "A startup felépített egy Voxel nevű kis humanoidot, amelyet háztartási asszisztensként pozicionál.",
+    "A bot első dolga az otthonod rendbetétele lesz, az a fajta pick-and-place munka, amit a robotkarok végeznek a logisztikai központokban, de neked.",
+    "A fogás?"
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Az AI-ügynökök elfoglaltságba ütköznek",
+   "eredeti_cim": "AI agents are running into a busywork problem",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Az AI-ügynökök elfoglalt munkaproblémába ütköznek | TechCrunch Ugrás a tartalomhoz Kép forrásai: akinbostanci (új ablakban nyílik meg) / Getty Images AI A mesterséges intelligencia ügynökei elfoglalt munkaproblémába ütköznek Russell Brandom 11:48 PST · 2026.",
+    "december 15.",
+    "Az Anthropic aggasztóan sok munkáját átadta a mesterséges intelligencia ügynökcsapatainak.",
+    "Az AI-laboratórium ma reggel új jelentést adott ki arról, hogyan használja belsőleg az AI-ügynököket, és a számok megdöbbentőek.",
+    "A jelentés szerint októberben a cég leggyakrabban használt ügynöki platformján nagyjából 43 000 ügynök dolgozott egy adott időpontban, míg a cégnél körülbelül 5 300 főállású alkalmazott volt.",
+    "Egyszerű létszámban az ügynökök nagyjából nyolc-egy fővel haladták meg az alkalmazottakat.",
+    "Még meglepőbb az ügynökök közötti kommunikáció hatalmas mennyisége.",
+    "„Márciusban a vállalat nyilvános csatornáin az üzenetek 97%-át valakinek küldték vagy valakitől küldték” ​​– magyarázza a jelentés."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Az Nvidia állítólag szünetelteti a mesterséges intelligencia chipek szállítását Kínába",
+   "eredeti_cim": "Nvidia reportedly pauses AI chip shipments to China",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Az Nvidia állítólag szünetelteti a mesterséges intelligencia chipek szállítását Kínába | TechCrunch Ugrás a tartalomhoz Képforrások: Li Hongbo/VCG / Getty Images AI Az Nvidia állítólag szünetelteti a mesterséges intelligencia chipek szállítását Kínába Rebecca Bellan 7:11 PST · 2026.",
+    "december 15.",
+    "Az Nvidia felfüggeszti egyes mesterségesintelligencia-chipeinek Kínába történő szállítását, annak ellenére, hogy technikailag engedélyezett ezen chipek exportálása az Egyesült Államok jelenlegi törvényei szerint.",
+    "névtelen forrásokra hivatkozva.",
+    "Ha igaz, úgy tűnik, hogy a cég döntését számos nyomozás és nyomozás ösztönözte Jensen Huang vezérigazgatója ellen, akit állítólagos kritika érte, mert állítólag Kínába irányította az Nvidia erősebb mesterségesintelligencia-chipjeit.",
+    "A döntés egyúttal jelentős változást jelent az Nvidia korábbi álláspontjához képest, amely előtérbe helyezte a kínai eladások növelésének módjait, és erős jelzést ad arról, hogy az Nvidia labdázik-e az Egyesült Államokkal.",
+    "kormány vagy egyszerűen csak a hiányosságok befedése.",
+    "Alig két héttel ezelőtt Huang megvédte a vállalat kínai stratégiáját, mondván, hogy a chipek Kínának történő értékesítése – korlátozásokkal együtt – a legjobb stratégia az amerikai dominanciának az AI-infrastruktúrában való biztosítására."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "A Freebuff 15 millió dollárt gyűjt, mivel arra fogad, hogy a hirdetések fizethetnek az ingyenes AI-eszközökért",
+   "eredeti_cim": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Freebuff raises $15M as it bets ads can pay for free AI tools | TechCrunch Ugrás a tartalomhoz Képjóváírás: Freebuff Startups A Freebuff 15 millió dollárt gyűjt, mivel arra fogad, hogy a hirdetések fizethetnek az ingyenes mesterségesintelligencia-eszközökért Sarah Perez 6:00 PST · 2026.",
+    "december 15.",
+    "A Freebuff, egy Y Combinator által támogatott startup, amely hirdetésekkel támogatott AI-asszisztenst és kódolóeszközt kínál 1 millió dolláros társfinanszírozásban.",
+    "Versenytársaival ellentétben a Freebuff szöveges hirdetéseket használ a modellhasználat kifizetésére, ahelyett, hogy előfizetéseket fizetne, vagy a felhasználóknak API-hozzáférésért kell fizetniük, így népszerű választás a hallgatók fejlesztői és mások körében, akik megpróbálják kezelni az AI-költségeiket.",
+    "A rendszer működéséhez a vállalat nyílt forráskódú modelleket használ a motorháztető alatt, amelyeken a Freebuff társalapítója és vezérigazgatója, James Grugett elmondása szerint javult a Freebuff szoftver első verziója óta, amely még mindig meglehetősen hibás és lehangoló volt, amikor márciusban indult.",
+    "Mire a vállalat átdolgozta alkalmazását és májusban újraindította, a nyílt forráskódú modellek jelentős javulást értek el.",
+    "A kép forrásai: Freebuff „Amikor májusban újraindítottam, megjelent a DeepSeek V4, és a Flash- és Pro-modelleiket az alkalmazásunkban szolgáltattuk” – mondja Grugett, egy sorozatvállalkozó.",
+    "Miután más induló vállalkozásokat épített az AI kódolási és előrejelzési piacokon, Grugett izgatott volt, hogy végre bekerüljön az Y Combinator indítási gyorsítójába."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Az Egyesült Királyság CMA elrendelte, hogy a WhatsApp engedélyezze más mesterséges intelligencia-ügynökök használatát, miután blokkolta az Instinct-et",
+   "eredeti_cim": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Az Egyesült Királyság CMA utasította a WhatsApp-ot, hogy engedélyezze más mesterséges intelligencia-ügynökök használatát, miután blokkolta az Instinct | TechCrunch Ugrás a tartalomhoz Kép források: Matthias Balk/képszövetség / Getty Images Apps A brit CMA elrendelte, hogy a WhatsApp engedélyezze a többi mesterségesintelligencia-ügynököt, miután blokkolta az Instinct Ivan Mehtát 4:41 PST · 2026.",
+    "december 15.",
+    "Az Egyesült Királyság versenyfelügyeleti hatósága azt mondta a MetaAI-nak, hogy az Innctsti harmadik héten engedélyezze a WhatsApp-ügynököt.",
+    "hogy ügynökének le kellett állítania a servint g felhasználók az üzenetküldő alkalmazásban december 14-e után.",
+    "A Meta tavaly bemutatta azt az irányelvet, amely megtiltja a vállalatoknak, hogy a WhatsApp Business API-ját használják általános célú chatbotok kiszolgálására ügyfeleik számára az üzenetküldő alkalmazásban, és bár a politika a kormányok visszaszorításával és versenyjogi aggályaival szembesült a világ minden táján, számos ügynököt biztosító vállalat, például a Luzia és a Zapia továbbra is hatással volt.",
+    "Nemrég a francia startup, a Twin is érintett volt.",
+    "A múlt héten az Instinct személyi AI-asszisztense, az Instinct alapítója, Noah Shinn elmondta, hogy a Meta korlátozta a felhasználókkal való kommunikációt a WhatsApp-on keresztül, és a felhasználóknak lehetőségük lesz a Signal, a Telegram, az iMessage vagy az újonnan elindított Android-alkalmazások használatára.",
+    "Válaszul az Egyesült Királyság Verseny- és Piacfelügyeleti Hatósága (CMA) felszólította a Metát, hogy engedélyezze más cégek mesterséges intelligenciájának ügynökeit a WhatsApp-on, miközben folytatja a meglévő versenyellenes vizsgálatot a vállalatnál."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "A Claude mostantól lehetővé teszi widgetek létrehozását iOS és Android rendszeren",
+   "eredeti_cim": "Claude now lets you create widgets on iOS and Android",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "A Claude mostantól lehetővé teszi widgetek létrehozását iOS és Android rendszeren | TechCrunch Ugrás a tartalomhoz Röviden közzétéve: 4:24 PST · 2026.",
+    "december 15.",
+    "A képek forrása: Samuel Boivin/NurPhoto / Getty Images.",
+    "Ivan Mehta Claude mostantól lehetővé teszi widgetek létrehozását iOS és Android Anthropic rendszeren, kedden bemutatta a Claude új funkcióját, amely lehetővé teszi a felhasználók számára, hogy egyéni iOS-eszközeiken és minialkalmazásaikon futtassák az Ön Android-eszközeit.",
+    "nem kell aláírni egy alkalmazásboltba.",
+    "A cég szerint a felhasználók egyszerűen leírhatják a widgetet Claude-nak, és ő összeállít egyet Önnek.",
+    "Miután elkészítette a widgetet, az opcióként jelenik meg, amikor új widgetet próbál hozzáadni telefonja kezdőképernyőjéhez.",
+    "Közvetlenül a csevegésből is hozzáadhat egy widgetet a kezdőképernyőhöz."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "A Neuralwatt azt állítja, hogy képes megduplázni a következtetési kapacitást új erőművek nélkül – íme, hogyan",
+   "eredeti_cim": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "A Neuralwatt azt állítja, hogy képes megduplázni a következtetési kapacitást új erőművek nélkül – íme, hogyan | TechCrunch Ugrás a tartalomhoz Képforrások: YASUYOSHI CHIBA/AFP / Getty Images Climate Neuralwatt szerint új erőművek nélkül is képes megduplázni a következtetési kapacitást – Tim De Chant 4:00 PST · 2026.",
+    "december 15.",
+    "A Neuralwatt nevű fiatal startup azonban úgy gondolja, hogy a megfelelő szoftverrel az épület nagy részét szükségtelenné teheti, megkímélve a költségeket és az ezzel járó környezetszennyezést.",
+    "A Neuralwatt az elmúlt két évet olyan eszközök kifejlesztésével töltötte, amelyek segítségével az adatközpontok többet tudnak kihozni meglévő hardverükből mesterséges intelligencia-következtetéshez, amely folyamat során egy képzett AI-modell válaszol a kérésekre, például válaszol a chatbot-felhasználó kérdésére.",
+    "A cél az, hogy ezt a felhasználói élmény észrevehető károsodása nélkül tegyük.",
+    "A startup becslése szerint, ha szoftverét minden következtetést futtató adatközpontra telepíti, megkétszerezheti a rendelkezésre álló számítási kapacitást anélkül, hogy növelné a szükséges teljesítményt.",
+    "„A következtetések teljes halmazában rengeteg lehetőség marad az optimalizálásra” – mondta Chad Gibson, a Neuralwatt társalapítója és vezérigazgatója a TechCrunchnak.",
+    "A titok az, hogy a legtöbb számítógépes chip sokkal hatékonyabb, ha kapacitásának csak töredékével működik, mint amikor lemerül."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Az FDA jóváhagyja a nem bizonyított vérvizsgálatot több rák esetében; a szakértők óvatosak",
+   "eredeti_cim": "FDA approves unproven blood test for multiple cancers; experts wary",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Az FDA jóváhagyja a nem bizonyított vérvizsgálatot több rák esetében; a szakértők óvatosak - Ars Technica Ugrás a tartalomhoz Szövegbeállítások Történetszöveg Méret Kicsi Szabvány Nagy szélesség * Normál széles hivatkozások Normál narancssárga * Csak előfizetőknek    További információ Minimalizálás a navigációhoz Az Élelmiszer- és Gyógyszerügyi Hatóság kedden bejelentette, hogy jóváhagy egy vérvizsgálatot, amely több tucat rákfajta kimutatására szolgál 50 éves és idősebb embereknél – annak ellenére, hogy a nagy clinic egy esetben kudarcot vallott.",
+    "egy kísérletben a rákos megbetegedések korai feltárására irányult, és egy kisebb kísérletben a rákos megbetegedések 65 százalékát kihagyták.",
+    "Az első jóváhagyás a szabályozó hatóságtól a több rák kimutatására szolgáló tesztre (MCD).",
+    "„A mai jóváhagyás mérföldkőnek számít a rákszűrésben” – mondta Michelle Tarver, az FDA Eszközök és Radiológiai Egészségügyi Központ igazgatója a jóváhagyás bejelentésekor.",
+    "„Először áll rendelkezésükre a betegek és orvosaik egy, az FDA által jóváhagyott lehetőséggel, amely több tucat ráktípusban képes szűrni a rákos jeleket, beleértve sok olyan ráktípust is, amelyeknél nem végeznek ajánlott szűrővizsgálatot, és máskülönben nem észlelhetők.” A Galleri nevű tesztet a kaliforniai székhelyű Grail biotechnológiai cég készítette, és egy szabályozási kiskapu alapján 2021 óta az FDA jóváhagyása nélkül is elérhető a piacon.",
+    "Az FDA bejelentése utáni nyilatkozatában a Grail vezérigazgatója, Josh Ofman a jóváhagyást „meghatározó pillanatnak nevezte a rákszűrés és a több rák kimutatásának területén”.",
+    "A vállalat hozzátette, hogy 950 dollárról 800 dollárra csökkenti a teszt árát, hogy jóváhagyás után kiterjessze a hozzáférést.",
+    "A teszt célja a rákos sejtek által felszabaduló vérben lévő DNS-fragmensek elemzése."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "A texasi törvényhozók Trumpnak könyörögnek, hogy „Operation Warp Speed ​​megközelítést” hajtson végre a csavarférgek növekedése ellen",
+   "eredeti_cim": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "A texasi törvényhozók könyörögnek Trumpnak, hogy „Operation Warp Speed megközelítést” hajtson végre a csavarférgek túllépése ellen – Ars Technica Ugrás a tartalomhoz Szövegbeállítások Szövegszöveg Méret Kis Szabvány Nagy szélesség * Normál széles hivatkozások Normál narancs * Csak előfizetők    Tudjon meg többet.",
+    "Csökkentse a navigációt.",
+    "Texasi törvényhozók.",
+    "A parazita legyek jellemzően lelassulnak hideg időben, de terjedésük és támadásuk csak felgyorsult, november eleje óta megháromszorozódott az esetek száma.",
+    "Mivel a légy a holtszezonban teret hódít, a texasi törvényhozók azon aggódnak, hogy mi fog történni jövő tavasszal és nyáron, amikor népességük általában fellendül.",
+    "Trump elnöknek írt nyílt, kétpárti levélben a Texasi Ház 103 képviselője több szövetségi forrást kért a legyek elleni küzdelemhez, azzal érvelve, hogy a helyzet „nagyobb sürgősséget és koordinációt igényel”.",
+    "„Sürgetjük az adminisztrációt, hogy alkalmazzon egy Warp Speed ​​hadművelet megközelítést az újvilági csavarférgek felszámolására oly módon, hogy ezt az erőfeszítést kiemelt nemzeti prioritássá emeli, és minden rendelkezésre álló szövetségi erőforrást mozgósít a már folyamatban lévő megoldások felgyorsítására.",
+    "” – írták a törvényhozók, utalva Trump első ciklusának kezdeményezésére, hogy gyorsan állítsanak elő életmentő COVID-19 vakcinákat a világjárvány leküzdésére."
+   ],
+   "auto": true
+  }
+ ]
+}
