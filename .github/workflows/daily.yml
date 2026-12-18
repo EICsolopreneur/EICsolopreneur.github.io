@@ -14,10 +14,21 @@ jobs:
         with: {python-version: "3.12"}
       - run: python3 automation/daily_pull.py
       - run: python3 build.py
-      - name: Elkövetés
+      # Kapu: ne kerülhessen magyaros EN/DE vagy hibás sitemap a repóba.
+      - run: python3 automation/verify_build.py
+      - name: Elkövetés (ütközés-biztos)
         run: |
           git config user.name "kimit-tud-bot"
           git config user.email "bot@kimittud.example"
-          git add content/news site
+          git add content/news content/translations site
           git commit -m "Napi MI-kiadás: $(date -I)" || echo "nincs új"
-          git push
+          # A futás alatt más is pusholhatott (kapu-javítás, visszatöltés):
+          # a szigorú push elutasítja a nem fast-forwardot. Ezért: rebase a
+          # legfrissebb origin/main-re, majd próbálkozás 3 alkalommal.
+          for i in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main && git push origin HEAD:main && exit 0
+            sleep 20
+          done
+          echo "push 3 próbára sem ment ki — holnap a schedule újrapróbálja"
+          exit 1
