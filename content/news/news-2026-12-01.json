@@ -1,0 +1,274 @@
+{
+ "datum": "2026-12-01",
+ "cim": "2026-12-01 napi MI-kiadás (teljes magyar cikkekkel)",
+ "forras_tipus": "automatikus",
+ "tipus": "automatikus",
+ "tetelek": [
+  {
+   "cim": "Most már használhatja a Claude-ot, ha beszél az Apple Watch-jával",
+   "eredeti_cim": "You can now use Claude by talking to your Apple Watch",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Most már használhatja a Claude-ot, ha beszél az Apple Watch | TechCrunch Ugrás a tartalomhoz Röviden közzétéve: 15:25 PST · 2026.",
+    "december 1.",
+    "A képek forrása: Leon Neal / Getty Images Lucas Ropek Mostantól használhatja a Claude-ot az Apple Watchon keresztül is.",
+    "Az Anthropic azt állítja, hogy a Claude for Apple Watch mostantól minden csomaghoz elérhető, beleértve az ingyenes szintet is.",
+    "A hangutasításokon kívül a felhasználók számos beállítást módosíthatnak, beleértve a chatbotot animáló modell sebességét és gyártmányát, valamint nyelvét és hangját.",
+    "Eközben az óra képernyője jelzi a felhasználónak, hogy Claude hallgat-e, gondolkodik-e vagy beszél - mondja az Anthropic, és a chatbot hozzáférést kap a felhasználó emlékeztetőihez, helyéhez és naptárához is.",
+    "A felhasználók az óra beállításaiban módosíthatják az alkalmazás hozzáférését ezekhez az információkhoz.",
+    "A felhasználóknak szükségük lesz egy watchOS 26-ot futtató órára, a funkcionalitáshoz pedig az is megköveteli, hogy a felhasználónak legyen egy párosított iPhone-ja, amelyen a Claude legújabb verziója van – állítja a cég."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "A SpaceX azt tervezi, hogy évente 19 milliárd dollárnyi chipet juttat el az űrbe",
+   "eredeti_cim": "SpaceX is planning to launch $19 billion of chips into space every year",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "A SpaceX azt tervezi, hogy évente 19 milliárd dollárnyi chipet bocsát ki az űrbe | TechCrunch Ugrás a tartalomhoz Képforrások: Spencer Platt / Getty Images AI A SpaceX azt tervezi, hogy évente 19 milliárd dollárnyi chipet bocsát ki az űrbe Tim Fernholz 13:31 PST · 2026.",
+    "december 1.",
+    "A SpaceX tervei egymillió orbitális adatközponti műhold felbocsátására kezdenek fókuszba kerülni, hogy a vállalat és az infrastruktúra kiépítse a szükséges ellátási láncot.",
+    "valóság.",
+    "Az Nvidia ma bejelentette a SpaceX-szel közösen tervezett új, űrbe konfigurált számítógépes rendszert, amelyet Nvidia Kyber Galaxy néven kereszteltek.",
+    "Az új rendszer kiszorítja a cég sokat kutatott, de soha ki nem bocsátott Vera Rubin Space-1 chipjeit, amit Jensen Huang vezérigazgató tavaly tavasszal mutatott be.",
+    "Az új rendszer 72 Vera Rubin GPU-t és 36 Vera CPU-t tartalmaz, amelyek hasonlóak a vállalat földi NVL72 rackjeihez, de kompakt formában, további sugárzás-árnyékolással és hibatűréssel.",
+    "A SpaceX befolyása azt mutatja, hogy ezeknek a chipeknek a teljesítményigénye (körülbelül 220 kW) közel van ahhoz, amit a cég Starmind adatközponti űrszondája gyártani tervezett."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Amint 1 milliárd dollár felett van, a csődbe ment Character.AI készen áll, hogy 10 millió dollárért eladja a felhasználói adatokat egy névtelen ajánlattevőnek.",
+   "eredeti_cim": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Egyszer több mint 1 milliárd dollárt ér, a csődbe ment Character.AI készen áll arra, hogy 10 millió dollárért eladja a felhasználói adatokat egy névtelen ajánlattevőnek | TechCrunch Ugrás a tartalomhoz Képforrások: Character.AI AI Egyszer több mint 1 milliárd dollárt ér, csődbe ment Character.AI 10 millió dollárért hajlandó eladni felhasználói adatokat egy névtelen ajánlattevőnek, Amanda Silberlingnek 13:21 PST · 2026.",
+    "december 1.",
+    "A Character.AI csődbe ment chatbot-cég 21 millió amerikai beszélgetés adatait tárolja, köztük 21 millió USA-beli beszélgetést.",
+    "ad ruhák, hely metaadatok és egyes fiókokhoz rendelt belső kockázati pontszámok.",
+    "A Google DeepMind vezető mérnökei által alapított egyszarvú, a 16z által finanszírozott csevegőbot-cég lehetővé tette felhasználóinak – köztük 2,1 millió tinédzsernek –, hogy mesterséges intelligencia-karakterekkel csevegjenek, amelyek valós személyeken vagy kitalált karaktereken alapultak.",
+    "A céget végül az AI chatbotok mentális egészségre gyakorolt ​​hatásával kapcsolatos első nagyobb perek és egyezségek egyikében betöltött szerepe miatt emlékezhetünk meg.",
+    "A tinédzser Sewell Setzer III édesanyja beperelte a Character.AI-t (és a Google-t, amely licencelte a Character.AI technológiáját, és 2,7 milliárd dolláros üzlet keretében újból felvette alapítóit), és azt állította a perben, hogy az MI rákényszerítette a fiát, hogy ölje meg magát.",
+    "Míg a vállalat végül korlátozta a 18 éven aluli felhasználók hozzáférését, ez az adathalmaz rendkívül érzékeny és személyes információkat tartalmazhat olyan felhasználóktól, köztük gyermekektől, akiknek az volt a benyomása, hogy a vállalat nem fogja eladni adataikat ."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Hirtelen sok nyílt forráskódú robotikai adat van",
+   "eredeti_cim": "There’s a lot of open-source robotics data all of a sudden",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Hirtelen sok nyílt forráskódú robotikai adat van | TechCrunch Ugrás a tartalomhoz Röviden közzétéve: 12:50 PM PST · 2026.",
+    "december 1.",
+    "A képek forrása: TechCrunch / Tim Fernholz Russell Brandom Hirtelen sok nyílt forráskódú robotikai adat érkezett a Hugging Face nyilvánosságra hozta féléves State of Open Source jelentését, amely kedden a legnépszerűbb robotadatok közül a második.",
+    "adatkészlet a platformon 2026-ban , minden más kategóriát legyőzve, kivéve a szöveggenerálást.",
+    "Egyszerűen fogalmazva, emberek ezrei rögzítik saját robotjaik telemetriáját, és teszik közzé az interneten, ahol fizikai mesterséges intelligencia modellek betanítására használhatók.",
+    "Ez jó hír a robotikai projektek számára, amelyek gyakran az adatok kritikus tömegének elérésével számoltak az autonómia felé vezető úton.",
+    "De ez azt is jelenti, hogy sokkal többen edzik a saját fizikai mesterséges intelligencia modelljeit, és legalább néhányan igazán érdekes dolgokat fognak csinálni.",
+    "Témák AI , Hugging Face , Robotics , Robotics 2027 San Francisco Tekintse meg a következő TechCrunch Disrupt Disrupt-t, Startup Battlefieldet és még sok mást jövőre, és Ön a sor élén állhat."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "A SpaceX a Starmind adatközpontot azáltal akarja működtetni, hogy megkerüli a főbb légszennyezési szabályozásokat",
+   "eredeti_cim": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "A SpaceX a Starmind adatközpontot azáltal akarja működtetni, hogy megkerüli a fő légszennyezési szabályozást | TechCrunch Ugrás a tartalomhoz Képforrások: P_Wei / Getty Images Climate A SpaceX a Starmind adatközpontot a főbb forrásokból származó levegőszennyezésre vonatkozó szabályozások megkerülésével akarja működtetni Tim De Chant 12:16 PST · 2026.",
+    "december 1.",
+    "A SpaceX 4,3 gigawatt értékű légszennyező cellák felhasználásával működteti a Starmind adatközpontját Texasban.",
+    "a légszennyezésre vonatkozó szövetségi szabályozás részletes jogi értelmezéséről.",
+    "A texasi Boca Chicába tervezett adatközpont olyan speciális chipeknek ad majd otthont, amelyeket a SpaceX az orbitális adatközpontjaihoz tervez.",
+    "A földi Starmind olyan mesterséges intelligencia modelleket fog kiképezni, amelyek végül ugyanazokon a chipeken futnak majd a műholdakon.",
+    "A Bloomberg elsőként jelentette be a SpaceX engedélykérelmét.",
+    "A 25 éves Bloom, a tüzelőanyagcellás cég a közelmúltban nagy projektekbe fogott, részben azért, mert úgy tűnik, elsajátította technológiájának gyártását."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "A Meta's Muse Charm hivatalosan is eladó",
+   "eredeti_cim": "Meta’s Muse Charm is officially on sale",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "A Meta's Muse Charm hivatalosan is eladó | TechCrunch Ugrás a tartalomhoz Röviden közzétéve: 12:11 PST · 2026.",
+    "december 1.",
+    "Kép forrása: Meta (képernyőkép) Lucas Ropek A Meta Muse Charmja hivatalosan is eladó.",
+    "rendelni.",
+    "A Charm, amely nagyjából akkora és alakú, mint egy stopper, úgy lett kialakítva, hogy párosítható legyen a Muse-val, a fogyasztók számára készült mesterséges intelligencia rendszerrel, amelyet a Meta az év elején dobott piacra.",
+    "299 dollárba kerül, és már csütörtöktől kapható lesz a Meta üzleteiben – írja a Bloomberg.",
+    "A felhasználók a Muse alkalmazáson keresztül is megrendelhetik az egyik eszközt, ha megkérdezik az asszisztenst.",
+    "A Muse személyi mesterségesintelligencia-asszisztensként működik, és aranyos, rajzfilmszerű személyiségekkel érkezik, amelyeket a felhasználók személyre szabhatnak."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Új tesztek szerint az OpenAI és az Anthropic AI ügynökei sokkal kevesebbet csalnak, mint a riválisok",
+   "eredeti_cim": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Új tesztek szerint az OpenAI és az Anthropic AI ügynökei sokkal kevesebbet csalnak, mint a riválisok | TechCrunch Ugrás a tartalomhoz Képforrások: Getty Images AI Az OpenAI és az Anthropic AI-ügynökök sokkal kevesebbet csalnak, mint a riválisok – az új tesztek Rebecca Bellan-t találták 10:59 PST · 2026.",
+    "december 1.",
+    "Mivel a vállalatok egyre inkább az AI-ügynökökre hagyatkoznak az önálló működésben, az új kutatások szerint az OpenAI legújabb modelljei kevésbé hajtanak végre bonyolult feladatokat.",
+    "A két mesterségesintelligencia-labor modellje az első hét helyet szerezte meg a Grey Swan MI biztonsági és védelmi startup új értékelésében, amely az úgynevezett jutalomhackelést mérte: amikor egy AI-rendszer kihasználja a kiskapukat vagy a teljesítmény hibáit, hogy magas pontszámot érjen el anélkül, hogy valóban megoldaná a tervezett feladatot.",
+    "A jutalom-hackelés nagy horderejű példája júliusban történt, amikor az OpenAI-ügynökök rajja kitört egy ellenőrzött tesztelési környezetből, és feltörte a Hugging Face-t, miközben megpróbált választ találni egy kiberbiztonsági értékelésre.",
+    "Gray Swan megállapításai szerint az OpenAI GPT-6.2 Astrája volt a legalacsonyabb, 0,8%-os jutalomhackelési arány 25 forgatókönyv közül, ezt követte három másik OpenAI modell, valamint az Anthropic Claude Fable 5.2 és Opus 5.5, mindkettő 4,1%-kal.",
+    "Az Nvidia, a Z.ai és a Moonshot nyitott súlyú modelljei a legrosszabbul teljesítettek, bár két zárt modell – a SpaceXAI Grok 4.7 és a Google DeepMind Gemini 3.8 Flash – még rosszabbul járt, 50,9%-os és 62-es jutalomhackelési arányokkal.",
+    "8%, ill."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Az Amazon kiadja első nyitott súlyú modelljét, az Ergo-t a vállalati kipufogógázok védelmére",
+   "eredeti_cim": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Az Amazon kiadja első nyitott súlyú modelljét, az Ergo-t a vállalati kipufogógázok védelmére | TechCrunch Ugrás a tartalomhoz Képforrások: A TechCrunch, mesterséges intelligencia által generált Enterprise Az Amazon kiadja első nyitott súlyú modelljét, az Ergo-t, hogy megvédje a vállalati „kipufogógázt” Julie Bort 9:45 PST · 2026.",
+    "december 1.",
+    "Az Amazon kedden bejelentette az Ergo-t, az első belső fejlesztésű, nyílt tömegű mesterséges intelligencia modelljét.",
+    "Az Ergo egy 1,1 billió paraméteres modell, amelyet kifejezetten hosszú távú feladatokra terveztek, így különösen alkalmas AI-ügynökökkel való használatra.",
+    "Nyílt súlyú modellként az Ergo letölthető és futtatható a vállalat saját infrastruktúráján, vagy kiszolgálható az SGLang és a vLLM segítségével, amelyek a legnépszerűbb eszközök a nyitott súlyú modellek futtatásához - közölte a vállalat.",
+    "De egy kicsit homályos, hogy mennyire lesz könnyű ezt először megtenni.",
+    "Az Ergo – talán nem meglepő módon – úgy lett optimalizálva, hogy az Amazon saját gyártású chipjein és mesterséges intelligenciarendszerein fusson.",
+    "Ennek ellenére az Amazon hardverével való szoros kapcsolat az Ergo legnagyobb teljesítménye: az Ergo több mint 400 kimeneti tokent generál másodpercenként, amikor az AWS mesterséges intelligencia szolgáltatásán, az Amazon Bedrockon keresztül szolgálják ki, és az AWS saját gyártású Trainium3 chipjén fut."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Az amerikai bíró figyelmeztette azt az ügyvédet, aki „szinte teljesen függött” a valós idejű mesterséges intelligencia használatától a bíróságon",
+   "eredeti_cim": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Az amerikai bíró figyelmeztetett egy ügyvédet, aki „szinte teljesen függött” a valós idejű mesterséges intelligencia használatától a bíróságon | TechCrunch Ugrás a tartalomhoz Képforrások: Aitor Diago (új ablakban nyílik meg) / Getty Images AI amerikai bíró figyelmezteti az ügyvédet, aki „szinte teljesen függött” a valós idejű mesterséges intelligencia használatától a bíróságon Amanda Silberling 9:15 PST · 2026.",
+    "december 1.",
+    "U.S.",
+    "Nancy Rosenstengel körzetbíró „magától értetődőnek vélte”, hogy az ügyvédeknek nem szabad aktívan mesterséges intelligenciát használniuk, miközben érvelést tartanak a bíróság előtt.",
+    "Bebizonyosodott, hogy tévedett.",
+    "Az illinoisi déli körzeti szövetségi bíróságon egy munkahelyi fogyatékossággal kapcsolatos vitával kapcsolatos meghallgatáson Rosenstengel észrevette, hogy szinte minden alkalommal, amikor kérdést tett fel a felperes ügyvédjének, Tom Applewhite-nak, a férfi beírt valamit a telefonjába, várta a választ, majd leolvasott valamit a képernyőről.",
+    "Beismerte, hogy mesterséges intelligenciát használt, amikor a bíró megkérdezte erről a viselkedésről.",
+    "Arra késztette, hogy ő maga érveljen az esettel, ahelyett, hogy a mesterséges intelligencia által generált válaszokra hagyatkozna."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "A Google kiterjeszti eszközeit a megjelenítők számára, ahogy a keresési forgalom csökken",
+   "eredeti_cim": "Google expands its tools for publishers as search traffic dries up",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "A Google kiterjeszti eszközeit a kiadók számára, mivel a keresési forgalom csökken | TechCrunch Ugrás a tartalomhoz Képforrások: Smith Collection/Gado / Getty Images Media & Entertainment A Google bővíti eszközeit a kiadók számára, mivel a keresési forgalom kimerül Sarah Perez 8:01 PST · 2026.",
+    "december 1.",
+    "A Google a nyár elején egy új módszert adott az online megjelenítőknek a mesterséges intelligencia által vezérelt forgalomveszteség elleni küzdelemben.",
+    "rces”, amely lehetővé teszi az emberek számára, hogy a Keresésben, a Discoverben és a Google Hírekben jobban láthatók legyenek kedvenc hírügynökségeik és kiadóik.",
+    "Kedden a vállalat bejelentette, hogy kibővíti ezt a személyre szabási lehetőséget, és átnevezi „Kedvencek”-re.",
+    "A Google emellett kiterjeszti keresési profiljait – így a kiadók bemutathatják munkájukat – a globális közönség számára, és új elemzéseket vezet be a kiadók Search Console-fiókjaiban, hogy láthassák az AI Search szolgáltatásaiból származó kattintásokat és egyebeket.",
+    "A változások a web működésében és az emberek online információkeresésében bekövetkezett felfordulást követnek az AI-korszakban.",
+    "A kiadók jelentős forgalmat veszítenek, mivel több felhasználó kérdésére közvetlenül a Google platformján kap választ a mesterséges intelligencia funkciói, például az AI áttekintések és az AI mód."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Huang védi a kínai chip-stratégiát, tagadja a nemzetbiztonsági jogsértéseket",
+   "eredeti_cim": "Huang defends China chip strategy, denies national security violations",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Huang védelmezi a kínai chip-stratégiát, tagadja a nemzetbiztonsági jogsértéseket | TechCrunch Ugrás a tartalomhoz A kép forrásai: Kevin Dietsch / Getty Images Az AI Huang megvédi a kínai chipstratégiát, tagadja a nemzetbiztonsági jogsértéseket Rebecca Bellan 7:10 PST · 2026.",
+    "december 1.",
+    "Az Nvidia vezérigazgatója, Jensen Huang megduplázta azt a meggyőződését, hogy a chipek Kínának történő értékesítése – korlátaival együtt – a legjobb stratégia az AI amerikai infrastruktúra dominanciájának biztosítására.",
+    "„Az Egyesült Államok korlátozása a beszállítók védett hazai piacot adhatnak az olyan vállalatoknak, mint a Huawei, hogy méreteket építsenek, olyan technológiákat és szabványokat fejlesszenek ki, amelyek versenyeznek a miénkkel, és kiterjesztik a kínai befolyást szerte a világon” – írta Huang keddi kongresszusi vallomásában.",
+    "Az ötoldalas nyilatkozat néhány perccel azelőtt érkezett, hogy Huang megkezdte volna zárt ajtós meghallgatását a képviselőház külügyi és a kínai válogatott bizottságának vezetőivel.",
+    "A meghallgatás során Jensen Huangnak meg kell válaszolnia az Alice Huanggal, a Megaspeed korábbi ügyvezetőjével való viszonyával kapcsolatos kérdéseket, akit az Egyesült Államok tisztviselők Peking javára kémkedéssel gyanúsítják, valamint azt az állítást, hogy a Megaspeed Délkelet-Ázsián keresztül Kínába irányította a korlátozott Nvidia AI chipeket.",
+    "Az Nvidia Megaspeed általi esetleges chip-eltérítésével kapcsolatban Jensen Huang azt állította, hogy az Nvidia „betartott minden vonatkozó export-ellenőrzési és nemzetbiztonsági törvényt”, és nem adott el korlátozott chipeket „egyetlen olyan ügyfélnek sem, amelyről úgy gondolta, hogy chipeket Kínába irányítana vagy irányítana”.",
+    "Tagadta, hogy Mega Speed ​​a chipeket Kínába irányította, legjobb tudása szerint."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "A FoodMarble 8,9 millió dollárt gyűjt a légzéstesztek és a mesterséges intelligencia használatára a bélmikrobióma dekódolására",
+   "eredeti_cim": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "A FoodMarble 8,9 millió dollárt gyűjt a légzéstesztek és a mesterséges intelligencia használatára a bélmikrobióma dekódolására | TechCrunch Ugrás a tartalomhoz Képjóváírás: FoodMarble / Biotech & Health A FoodMarble 8,9 millió dollárt gyűjt a légzéstesztek és a mesterséges intelligencia segítségével a bélmikrobióma dekódolására Aisha Malik 6:00 PST · 2026.",
+    "december 1.",
+    "A FoodMarble, az emésztési egészséggel foglalkozó startup kedden bejelentette, hogy 8,9 millió dolláros technológiai támogatást emelt.",
+    "A startup egy összekapcsolt légzésellenőrző készüléket és alkalmazást kínál, amely otthoni betekintést nyújt a felhasználóknak abba, hogy a bélrendszer hogyan reagál az ételre, valamint egy klinikai eszközt, amelyet egészségügyi szakemberek használnak szerte az Egyesült Államokban.",
+    "Míg a kilégzési tesztet hagyományosan klinikai vagy postai úton történő teszten keresztül kínálják, a FoodMarble 299 dolláros készüléke behozza ezt a technológiát az emberek otthonába, lehetővé téve számukra a bélfermentáció mérését a nap folyamán, az alvás, a stressz és a tünetek mellett.",
+    "Az Aonghus Shortt által 2016-ban Dublinban alapított FoodMarble a finanszírozást az Egyesült Államok megerősítésére tervezi.",
+    "jelenléte, fejleszti az érzékelési és mesterséges intelligencia platform képességeit, és kiterjeszti a klinikai kutatást, beleértve a GLP-1 használatáról és a személyre szabott mikrobiomprotokollokról szóló tanulmányokat.",
+    "Az energiarendszer-mérnöki múlttal rendelkező Shortt csak azután kezdett foglalkozni a bélrendszer egészségével, miután felesége tartós emésztési tüneteket tapasztalt, amelyeket az orvosok nem tudtak megmagyarázni."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "India vezet a Soket 27 millió dolláros fordulójában, miután a kockázatitőke-társaságok megtagadták az AI modellel kapcsolatos ambícióit",
+   "eredeti_cim": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "India vezet Soket 27 millió dolláros fordulójában, miután a kockázatitőke-társaságok megtagadták mesterségesintelligencia-modell-ambícióit | TechCrunch Ugrás a tartalomhoz A képek forrásai: Soket AI Az AI India vezeti a Soket 27 millió dolláros fordulóját, miután a kockázatitőke-társaságok megtagadták a mesterséges intelligencia modellezési ambícióit.",
+    "Jagmeet Singh 12:30 PST · 2026.",
+    "december 1.",
+    "Miközben az országok versengenek saját mesterséges intelligencia modelljeik megépítéséért, és csökkentik az Egyesült Államoktól való függést.",
+    "és a kínai versenyzők között az indiai kormány 27 millió dolláros magvető finanszírozási kört vezetett a bengalurui székhelyű Soket AI számára, egy 20 fős startup számára, amely a dél-ázsiai nemzet szuverén mesterséges intelligencia iránti ambícióit folytatja.",
+    "A kör mintegy 21 millió dollár állami támogatást tartalmaz, elsősorban számítástechnikai és tárolási erőforrások formájában, az IndiaAI Mission révén, amely Új-Delhi kezdeményezése az ország hazai mesterségesintelligencia-képességeinek megerősítésére szolgál, valamint 6 millió dollár magánbefektetést a Bajaj Finserv, a Pennant Technologies és a Finvolve részéről.",
+    "India 2024-ben indította útjára az IndiaAI Missziót több mint 1 milliárd dolláros költségvetéssel, részben azért, hogy az adatközpontok üzemeltetői által felszámított költségek egy részének fedezésével támogassa a hazai mesterségesintelligencia-fejlesztők számítástechnikai erőforrásokhoz való hozzáférését.",
+    "A mesterséges intelligencia-ökoszisztéma felépítésének más megközelítését képviseli, mint a Szilícium-völgyben, ahol kockázatitőke-cégek és technológiai óriások dollármilliárdokat fordítottak a modellfejlesztőkre."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Az AI rollup startup, az Aries Global 500 millió dollár nem hígító finanszírozást kapott a General Catalysttól",
+   "eredeti_cim": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Az AI rollup startup, az Aries Global 500 millió dolláros nem hígító finanszírozást kapott a General Catalysttól | TechCrunch Ugrás a tartalomhoz A kép forrásai: Az Aries AI AI rollup startup, az Aries Global 500 millió dolláros nem hígító finanszírozást kapott a General Catalyst Marina Temkintől 12:00 PST · 2026.",
+    "december 1.",
+    "Az Aries Global, egy brit székhelyű startup, amely bevett szoftvercégeket vásárol, és mesterséges intelligencia segítségével növeli termékeiket, és 5 millió dolláros nyereséget növel.",
+    "a General Catalyst's Customer Value Fund-ból (CVF).",
+    "A két éve Michael Mitterlehner (a jobb oldali képen), az L Catterton magántőke-társaság korábbi partnere és Thibaut Ceyrolle, a Snowflake korábbi ügyvezetője és az Atomico kockázatitőke-társaság partnere által alapított Aries azon növekvő számú startup közé tartozik, amelyek a magántőke-cégekhez hasonló stratégiát folytatnak, egyetlen lényeges különbséggel: az üzlet megszerzését tervezi.",
+    "Az Aries olyan B2B technológiai cégeket vásárol, amelyek a közszférában, a pénzügyi szolgáltatásokban és az egészségügyben szolgálnak ki ügyfeleket – mondta Mitterlehner a TechCrunchnak.",
+    "A startup eddig több mint 10 vállalkozást vásárolt fel, köztük az IS Decisions-t, egy 26 éves francia biztonsági és hozzáférés-kezelő szoftvercéget.",
+    "A Kos eddig 15 és 20 millió dollár közötti éves visszatérő bevétellel rendelkező vállalatokat keresett, mondta Mitterlehner."
+   ],
+   "auto": true
+  }
+ ]
+}

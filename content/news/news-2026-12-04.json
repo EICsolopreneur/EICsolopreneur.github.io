@@ -79,6 +79,101 @@
    "osszefoglalas": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
    "torzs": [],
    "auto": true
+  },
+  {
+   "cim": "Az új SEC bejelentésben az Nvidia saját főnökeit hibáztatja, miközben a Huang vizsgálat folytatódik",
+   "eredeti_cim": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Az új SEC bejelentésben az Nvidia saját főnökeit hibáztatja, miközben a Huang vizsgálat folytatódik | TechCrunch Ugrás a tartalomhoz Képforrások: Amerikai Egyesült Államok Szenátusa (képernyőkép) AI Az új SEC-bejelentésben az Nvidia saját főnökeit hibáztatja, miközben a Huang-szonda folytatódik Julie Bort 17:29 PST · 2026.",
+    "december 4.",
+    "Pénteken az Nvidia hivatalosan is elmulasztotta a 10-Q pénzügyi jelentésének benyújtására vonatkozó rutin határidőt, amely a nyilvános SEC-nek.",
+    "Az éves jelentéssel ellentétben a 10-Q-t nem auditálják.",
+    "Ehelyett az Nvidia pénzügyi igazgatója, Colette Kress „értesítést a késedelmes bejelentésről” nyújtott be, és több időt kért.",
+    "A késedelem senkit nem sokkolhat a pénzügyi közösségben, de az, amit a közlemény tartalmaz, az igen.",
+    "Nem hozott ütéseket, és nem elégedett meg a cég botrányaira vonatkozó homályos vállalati utalással.",
+    "Inkább azt mondták, hogy az Nvidia igazgatótanácsa még mindig vizsgálja Jensen Huang vezérigazgató viszonyát a Megaspeed volt ügyvezetőjével, amely egy szingapúri székhelyű Nvidia-ügyfél, akit azzal gyanúsítanak, hogy a cég chipjeit Kínába csempészte."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Az OpenAI évesített bevétele állítólag 50 milliárd dollár körül mozog",
+   "eredeti_cim": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Az OpenAI évesített bevétele állítólag 50 milliárd dollár körül mozog | TechCrunch Ugrás a tartalomhoz Képforrások: Tomohiro Ohsumi / Getty Images AI Az OpenAI évesített bevétele állítólag 50 milliárd dollár körül mozog Julie Bort 16:14 PST · 2026.",
+    "december 4.",
+    "Az OpenAI évesített bevétele november végére elérte az 50 milliárd dollárt – állítják források a Wall Street Journalnak.",
+    "Ez a szám nagyrészt nem változott a két hónappal korábbihoz képest, ami azt jelenti, hogy az OpenAI bevételnövekedése elmaradt a negyedévre előre jelzetttől, mondták el a források a WSJ-nek.",
+    "(Az OpenAI nem reagált azonnal megjegyzéskérésünkre.) Érdekes módon az OpenAI november 17-én bemutatta zászlóshajójának új verzióit is.",
+    "A bevétel azonnali zuhanásának hiánya azt sugallhatja, hogy az új modellek nem indultak el olyan gyorsan, mint ahogy azt az AI-labor remélte.",
+    "Bonyolítja a helyzetet, hogy a meglévő előfizetők profitáltak abból, amit az OpenAI Tibo Sottiaux az X-en a modellek számlázási problémájaként jellemez.",
+    "„Számlázási hibát követtünk el a GPT-6.2 elindításakor, ami a legtöbb felhasználó számára helytelenül csökkentette a GPT-6.2 Astra és Sol használatát” – írta november 25-én."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "A TSMC 100 milliárd dollárt ad az arizonai gyárnak, mert mindenki zsetonra szomjazik",
+   "eredeti_cim": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "A TSMC 100 milliárd dollárt ad az arizonai gyárnak, mert mindenki chipsre szomjazik | TechCrunch Ugrás a tartalomhoz Röviden közzétéve: 14:07 PST · 2026.",
+    "december 4.",
+    "A kép forrásai: Alex Wong / Getty Images Kirsten Korosec A TSMC 100 milliárd dollárral növeli az arizonai gyárat, mert mindenki chipekre szomjazik a Taiwan Semiconductor Manufacturing Company (TSCMC) vezérigazgatója.",
+    "Wei tudja, hogy mindenki több chipsre vágyik, vágyik, vágyik.",
+    "A tajvani chip-óriás, a fejlett chipek világelső gyártója, készen áll a kínálatra.",
+    "A cég pénteken közölte, hogy további 100 milliárd dollárt fektet be arizonai chipgyártó campusába, amely már öt gyárnak ad otthont.",
+    "A bejelentést pénteken, az ötödik ostyagyár alapkőletételi ünnepségén tették közzé.",
+    "\"Nos, köszönöm..."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Az Apollo Research exec szerint az OpenAI korlátozza független értékelőit",
+   "eredeti_cim": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Az OpenAI korlátozza független értékelőinek munkáját – közölte az Apollo Research exec | TechCrunch Ugrás a tartalomhoz Képforrások: Minh Connors/Bloomberg / Getty Images AI Az OpenAI korlátozza független értékelőit, az Apollo Research exec szerint Tim Fernholz 13:02 PST · 2026.",
+    "december 4.",
+    "Az OpenAI által modelljei biztonságának tesztelésére a múlt hónapban kiválasztott független értékelő szerint a kísérleti program nem ígéri a határlaboratóriumhoz való hozzáférést.",
+    "Alex Meinke, az Apollo Research kutatási vezetője a közösségi médiában azt mondta, hogy \"az OpenAI értékelésünk teljes terjedelmét egy modell képzésének részeként értelmezte.\" A külső szakértők szerint emiatt a biztonsági szervezet nem tudja hitelesen értékelni, hogy az OpenAI modelljei összhangban vannak-e a fejlesztőikkel.",
+    "Az OpenAI ellenállt a nyilvánosan vezetett mesterségesintelligencia-szabályozás ötletének, mondván, hogy az Egyesült Államok kormányának jelenleg nincs megfelelő szakértelemmel és kapacitással a határmodellek értékelésére, ezért a jövőben csak tanácsadó véleményekre kellene korlátozódnia.",
+    "A valós idejű nyomon követés érdekében az OpenAI vezetői azzal érvelnek, hogy az iparág képes biztosítani a biztonságos gyakorlatokat azáltal, hogy olyan külső szervezeteket lát el, mint az Apollo, amelyek a jövőben elfogadhatják a kormány által meghatározott szabványokat.",
+    "Ha nem sikerül bizalmat építeni a kísérleti programokba az ehhez hasonló, kézzel kiválasztott értékelőkkel, az további szkepticizmust válthat ki a törvényhozókból a határlaboratóriumok átláthatóság és biztonság iránti elkötelezettségével kapcsolatban.",
+    "Mark Chen, az OpenAI kutatási vezetője egy bejegyzésben kijelentette, hogy Meinke kijelentése „tévesen jellemezte a kezdeti hozzáférést, amelyet az Apollo-nak szándékoztunk adni, és csalódottak vagyunk amiatt, hogy ez a kísérlet a döntéshozatal befolyásolására, miközben a tárgyalások még folynak”."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Jensen Huang vallomása sokkal nagyobbá tette az Nvidia zűrzavarát",
+   "eredeti_cim": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Jensen Huang vallomása sokkal nagyobbá tette az Nvidia zűrzavarát | TechCrunch Ugrás a tartalomhoz Kép forrás: Anderseidesvik – Saját munka, CC BY-SA 4.0 (új ablakban nyílik meg) AI Jensen Huang vallomása az Nvidia zűrzavarát sokkal nagyobbá tette Russell Brandom 10:52 PST · 2026.",
+    "december 4.",
+    "A vállalati kárelhárítás központi elve.",
+    "Meg akarja határozni a problémát, és el kell különíteni, hogy a vállalat többi tagja újra munkába állhasson.",
+    "A „Michael Clayton” című filmet idézve: „Minél kisebb a rendetlenség, annál könnyebb kitakarítani.” Bármikor, amikor probléma adódik – mondjuk egy cég chipjeit folyamatosan csempészik be Kínába –, ki kell deríteni, hogy a rendszer melyik része ment rosszul, és a lehető leggyorsabban le kell vágni, hogy egyértelmű válasz legyen, amikor az emberek megkérdezik, mi történt.",
+    "A visszatartás annyira fontos, mert ha nem sikerül, a rendetlenség csak egyre nagyobb.",
+    "Nem biztos abban, hogy hol van a probléma, az emberek folyamatosan keresnek, és újabb problémákat találnak.",
+    "A botrány magától lendületet vesz."
+   ],
+   "auto": true
   }
  ]
 }
