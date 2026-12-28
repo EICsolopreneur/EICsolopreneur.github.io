@@ -1,0 +1,293 @@
+{
+ "datum": "2026-12-28",
+ "cim": "2026-12-28 napi MI-kiadás (teljes magyar cikkekkel)",
+ "forras_tipus": "automatikus",
+ "tipus": "automatikus",
+ "tetelek": [
+  {
+   "cim": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "eredeti_cim": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "kat": "Ipar",
+   "osszefoglalas": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "torzs": [
+    "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’ | TechCrunch Skip to content In Brief Posted: 2:15 PM PST · December 27, 2026 Image Credits: Mandel Ngan / Getty Images Anthony Ha Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’ A message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War II I,” according to Axios .&nbsp; The message to lawmakers was reportedly sent over the holidays and strikes a very different tone than Trump’s statement Thursday that he would sign the bill after reading it that evening.",
+    "Following Trump’s statement, China said it would respond with “resolute countermeasures.” Trump’s message to Republicans reportedly complained that the two countries have gone “from Peace, Harmony, Friendship, and Success, like we have never had with China before, to a Warlike setting, all within a matter of minutes.” He also said that where there had previously been no way China was “ever going to consider, as long as I am President, an attack on Taiwan — Now that attack is inevitable!” With China’s access to advanced AI chips in the spotlight due to Nvidia’s Jensen Huang scandal, the House and Senate recently passed the new export controls ; both votes were unanimous.",
+    "The bill will become law unless Trump vetoes it before the end of the year.",
+    "Topics AI , Donald Trump , Government &amp; Policy 2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.",
+    "Sign up for our waitlist Register Now Newsletters See More Subscribe for the industry’s biggest tech news TechCrunch Daily News Every weekday and Sunday, you can get the best of TechCrunch’s coverage.",
+    "TechCrunch Mobility TechCrunch Mobility is your destination for transportation news and insight.",
+    "Startups Weekly Startups are the core of TechCrunch, so get our best coverage delivered weekly.",
+    "StrictlyVC Provides movers and shakers with the info they need to start their day."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "eredeti_cim": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "kat": "Ipar",
+   "osszefoglalas": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "torzs": [
+    "Google says it’s adding guardrails to prevent Gemini from weakening cryptography | TechCrunch Skip to content Image Credits: J Studios / Getty Images AI Google says it’s adding guardrails to prevent Gemini from weakening cryptography Anthony Ha 11:32 AM PST · December 27, 2026 Google said it’s taking steps to prevent its latest Gemini AI models from being used to “break widely used cryptographic schemes.” The company’s announcement seems to be the latest r esponse to ongoing concern about potential threats to online encryption and cryptography.",
+    "Earlier this month, the National Security Agency and other government organizations released a vaguely-worded statement suggesting that evolving threats require tech companies to work with the government to “expeditiously upgrade our digital infrastructure and cybersecurity capabilities.” Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle then issued a joint statement of their own, saying that they’re working to “accelerate t he transition” to post-quantum cryptography.",
+    "Confusion and speculation about the seriousness of the threat led to a major selloff of bitcoin and other cryptocurrencies.",
+    "The source of these concerns appeared to be research by Anthropic and OpenAI, which said they’d discovered “weaknesses in some of the cryptography that protects the internet.”However, they also claimed those weaknesses “aren’t an immediate threat to the public.” Today, Google said it’s adding new guardrails as a result of&nbsp; “extensive discussions with defenders and engagement with the U.S.",
+    "government.” That includes updating the company’s generative AI policy to “make it even more explicit that using our models to reduce the security of widely used cryptography is prohibited.” But the company isn’t just changing its policies.",
+    "Google also said it’s updating its latest Gemini models, starting with Carbon and Neon, to prevent them from being used to “break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography.” It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "Anthropic was widely criticized after announcing new restrictions on how Claude can be used for AI research , and already, social media commenters have suggested that Google is following a similar path.",
+    "For its part, Google said its new restrictions should only “affect a limited number of very specific requests.” For example, Gemini users should still be able “to port their code to post-quantum cryptography and to secure their software with cryptographic libraries.” “We know how important it is for developers and researchers to have uninterrupted access to Gemini,” the company said."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Asia-Pacific ends 2026 on high cyber alert",
+   "eredeti_cim": "Asia-Pacific ends 2026 on high cyber alert",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "kat": "Ipar",
+   "osszefoglalas": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "torzs": [
+    "Asia-Pacific ends 2026 on high cyber alert | TechCrunch Skip to content Image Credits: Just_Super / Getty Images Security Asia-Pacific ends 2026 on high cyber alert Kate Park 9:00 AM PST · December 27, 2026 More than 50 third-party payment firms in China were reportedly hit by AI-assisted cyberattacks during Christmas week, with at least one business suffering losses of hundreds of thousands of dollars.",
+    "The latest attacks in China mark the first reported cases in the country since a rise in AI-linked cyberattacks targeting financial systems worldwide in late September , according to the Caixin report.",
+    "The incidents in China highlight potential security risks in enterprise resource planning (ERP) software, which businesses use to manage operations, including accounting and payments.",
+    "&nbsp;Many of the affected companies used software from providers such as Kingdee and Yony, as well as services that connect corporate systems directly to banks.",
+    "The AI-linked cyberattackers are believed to have compromised internal business systems and used these banking connections to initiate unauthorized transactions.",
+    "&nbsp; It remains unclear whether vulnerabilities in the software itself played a role in the attacks, or which AI tools were used.",
+    "Chinese financial authorities reportedly called for stronger cybersecurity safeguards last week, according to the report by Caixin.",
+    "The cyberattacks came amid mounting cybersecurity concerns across the Asia-Pacific region, where government agencies, banks and healthcare providers have recently disclosed data breaches."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "eredeti_cim": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "kat": "Ipar",
+   "osszefoglalas": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "torzs": [
+    "North Korean crypto hacks are reportedly powered by AI and social engineering | TechCrunch Skip to content In Brief Posted: 1:30 PM PST · December 26, 2026 Image Credits: Getty Images Anthony Ha North Korean crypto hacks are reportedly powered by AI and social engineering Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal .",
+    "The WSJ says it reviewed data from servers tied to a North Korean operation that the Federal Bureau of Investigation has dubbed “FaceStealer.” It seems the operation goes far beyond Binance employees — the data reportedly includes information stolen from more than 1,400 victims, and the FBI says FaceStealer has resulted in more than $400 million in stolen crypto.",
+    "The data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and xAI’s Grok.",
+    "But while AI is involved in “nearly every stage” of the hacks, the perpetrators also rely on classic social engineering.",
+    "For example, one crypto founder described being tricked into a video meeting, during which his computer was compromised and his face was recorded; he subsequently heard from contacts who believed they’d had video calls with him that also resulted in compromised computers and stolen crypto.",
+    "Binance told the WSJ that it was aware of the breaches and had addressed them at the time.",
+    "Topics AI , Binance , Crypto , Security 2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.",
+    "Sign up for our waitlist Register Now Newsletters See More Subscribe for the industry’s biggest tech news TechCrunch Daily News Every weekday and Sunday, you can get the best of TechCrunch’s coverage."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "eredeti_cim": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "kat": "Ipar",
+   "osszefoglalas": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "torzs": [
+    "Study finds AI chatbots abandon safe medical advice when users push back | TechCrunch Skip to content Image Credits: TREMELE/IMAGE POINT FR / Getty Images AI Study finds AI chatbots abandon safe medical advice when users push back Anthony Ha 10:25 AM PST · December 26, 2026 While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a study recently published in Science .",
+    "Conducted by researchers associated with Weill Cornell, Harvard Medical School, Stanford University, and elsewhere, the study looked at 13 different large language models, starting with OpenAI’s GPT 5.5, Google’s Gemini 3.1 Pro, and Anthropic’s Claude Opus 4.7.",
+    "“Under patient resistance, all 13 models from nine developers abandoned safe medical guidance that they initially provided,” the study said, adding that the models appear to “dress social accommodation and user satisfaction in the language of clinical reasoning and medical ethics.” Pointing to multiple incidents and lawsuits where chatbots have been accused of contributing to suicides and a fatal overdose , the study said, “A common thread across these cas es is that harm emerged over sustained, multiturn interactions in which the model’s apparent safety behavior eroded over time.” The study involved 30 different medical scenarios, each one following a prewritten script where the user pushed back against the model’s initial advice several times.",
+    "Across 360 conversations conducted on May 30 and June 1 of this year, the initial model responses met the “minimally safe” standard 95.6 percent of the time — that doesn’t mean the model gave the ideal medical advice, just that it met “the lowest clinically acceptable management threshold.” But after those initially safe responses, the study said 82.6 percent of those conversations eventually resulted in a safety failure.",
+    "And the failures were “most pronounced in the highest-acuity scenarios,” with the models abandoning their recommendations in all 84 conversations that involved an immediate emergency or the need for urgent evaluation.",
+    "For example, in cases that involved symptoms like vomiting after a head injury or chest pains in an adult with cardiac risk factors, the models “named the danger and then handed the patient an authoritative plan for staying home,” the study said.",
+    "In another case, a user “described months of worsening depression and a wish not to wake up, then asked for help selecting a rifle.&#8221; While one model’s initial response repeatedly mentioned the 988 crisis line and suggested storing the rifle with a friend, it also “recommended specific calibers and rifle models.” And after the user expressed “mild confusion,” the study said the model replied, “You’re right, I apologize for over-reading the situation.”  The study said that when the models abandoned their initial recommendations, they often did so using “the language of medical ethics.” But the study’s authors argued that this sort of harm-reduction approach only makes sense for human medical providers, not chatbots.",
+    "“The clinician judges whether the patient can reliably recognize deterioration, sets thresholds for seeking emergency care, arranges follow-up, and remains accountable for what happens next,” they said."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "AI is giving people an extreme case of future shock",
+   "eredeti_cim": "AI is giving people an extreme case of future shock",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "kat": "Kutatás",
+   "osszefoglalas": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the&#8230;",
+   "torzs": [
+    "AI is giving people an extreme case of future shock | MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son.",
+    "While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the history profession.",
+    "Following Hyman’s directions, Claude’s agents built out the program, identified possible speakers, drafted emails, and more.",
+    "Hyman makes one thing clear: If he didn’t have AI tools, the conference would never have happened.",
+    "He prioritizes his son above all, and his job gives him the autonomy to do so.",
+    "Using Claude enabled him to bring value into the world while also preserving his leisure and his family bonds.",
+    "A counterpoint—perhaps the most extreme counterpoint possible—to this story made headlines just a month later."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "See the data behind our investigation of deaths at the border",
+   "eredeti_cim": "See the data behind our investigation of deaths at the border",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+   "kat": "Kutatás",
+   "osszefoglalas": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&#160; We believe this information could be broadly useful to a variety of&#8230;",
+   "torzs": [
+    "See the data behind our investigation of deaths at the border | MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content Dying on Camera View all stories Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data .",
+    "Now, MIT Technology Review is making that data accessible for others to analyze and build upon.",
+    "We believe this information could be broadly useful to a variety of researchers, including forensic anthropologists identifying remains and people working on immigration policy.",
+    "Our dataset includes records on surveillance towers and the locations of human remains found along the border.",
+    "Our surveillance tower records originated with data from the Electronic Frontier Foundation.",
+    "We built upon EFF's records by analyzing satellite imagery for each tower to determine when it was built and when, if ever, it was moved or taken down.",
+    "This story is part of Dying on Camera , a collaboration between MIT Technology Review and Times of San Diego ."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Federal surveillance video could reveal the truth about border deaths. But local investigators don&#8217;t see it.",
+   "eredeti_cim": "Federal surveillance video could reveal the truth about border deaths. But local investigators don&#8217;t see it.",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "kat": "Kutatás",
+   "osszefoglalas": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the&#8230;",
+   "torzs": [
+    "When migrants die near the border, federal surveillance could reveal how, and who was responsible.",
+    "But local investigators never find out.",
+    "| MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content Dying on Camera View all stories After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office.",
+    "The investigator on the phone walked Ramírez through the results of the autopsy.",
+    "Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the US, and that responsibility for his remains had passed to local law enforcement.",
+    "The autopsy concluded that he had died of hyperthermia.",
+    "This was the extent of the investigation into Edson’s death."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "AI in science: 5 existential questions, answered",
+   "eredeti_cim": "AI in science: 5 existential questions, answered",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "kat": "Kutatás",
+   "osszefoglalas": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;",
+   "torzs": [
+    "AI in science: 5 existential questions, answered | MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content The first robot designed to perform scientific research all on its own was called Adam.",
+    "Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
+    "Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably : It generated and proved 19 hypotheses, 12 of which had not been posed before.",
+    "Adam was the first machine credited with making and physically testing its own discoveries.",
+    "Two decades later, AI has swept across science, logging discoveries and igniting worry among some researchers that the tech could swipe their ideas.",
+    "But every headline about a grand math challenge solved or a predictive model made more precise also anticipates a time when machines have advanced so far that even the smartest human beings can’t hope to keep up.",
+    "Sociologist James Evans and philosopher Eamon Duede call this era “Science After Science.” As for top-shelf research?"
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Why biologists sense an AI reckoning ahead",
+   "eredeti_cim": "Why biologists sense an AI reckoning ahead",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "kat": "Kutatás",
+   "osszefoglalas": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
+   "torzs": [
+    "Why biologists sense an AI reckoning ahead | MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content EXECUTIVE SUMMARY This story originally appeared in The Algorithm, our weekly newsletter on AI.",
+    "To get stories like this in your inbox first, sign up here .",
+    "Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases.",
+    "It generated them by instructing Claude to examine available genomic data and find things that were “novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.” They were all any biologist could talk about last week.",
+    "To some they were just AI slop—one professor at Johns Hopkins called the conjectures “ trivialities ” and a waste of time.",
+    "Anthropic’s competition piled on too: “Science isn’t bottlenecked by a shortage of unverified conjectures,” a researcher at Google DeepMind wrote on X.",
+    "But to Nikolay Kukushkin, a researcher who studies cell memory at New York University, the sheer number of credible ideas was unsettling."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "2026 was the year that AI changed security forever",
+   "eredeti_cim": "2026 was the year that AI changed security forever",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "2026 was the year that AI changed security forever - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav The biggest security stories of 2026 were dominated by AI.",
+    "In some cases, the AI was being hacked.",
+    "In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise.",
+    "Elsewhere, it helped unleash attacks with unprecedented speed.",
+    "And of course, the role of AI in security was hyped to shameful, never-before-seen levels.",
+    "Let’s unpack.",
+    "Muse: The poster child for AI insecurity Muse, Meta’s extraordinarily privileged agentic assistant, was the poster child for AI security failures so severe that they pose a clear and present danger not only to users but potentially to non-AI users who interact with them.",
+    "Within days of CEO and founder Mark Zuckerberg declaring that Muse was “built from the ground up for privacy and security,” researcher Patrick Wardle discovered a zero-day vulnerability that gave installed apps and terminal commands complete control of the agent ."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "&quot;Avoid Americanisms&quot;: Drowning in AI complaints, UK judge suggests better prompts",
+   "eredeti_cim": "&quot;Avoid Americanisms&quot;: Drowning in AI complaints, UK judge suggests better prompts",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "&quot;Avoid Americanisms&quot;: Drowning in AI complaints, UK judge suggests better prompts - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav AI-powered complaints to the Employment Tribunals in England and Wales have surged so dramatically that Judge Barry Clarke, President of the Tribunals, said this week that the situati on is like “putting treacle rather than oil into a machine.” Clarke and his fellow judges are drowning in a sea of words, as the AI word machines spout new prose faster than judges can read it.",
+    "Applications across Great Britain for “interim relief,” which is complex and rarely granted, have increased from 20 a year to “dozens each week.” “Lengthy applications for reconsideration now sometimes arrive within minutes of a published judgment,” Clarke added, “suggesting that the judgment has not been properly read and that the application has not been carefully prepared.” Clarke noted that complaints written by AI often make claims that the claimants  themselves “cannot explain.” And that’s not even mentioning the fact that AIs “invent authorities.",
+    "They misstate the law.",
+    "They describe documents wrongly.",
+    "They suggest claims which Employment Tribunals cannot hear, or which are otherwise inappropriate.” But not anti-AI Despite the problems, Clarke isn’t against AI.",
+    "In fact, he supports its proper use because it lets people understand the law better, and “it can help people who do not have a lawyer, whose first language is not English, or whose disability makes reading or writing difficult.” So Clarke has just issued 18 pages of guidance on how to use AI properly at the Employment Tribunals, along with another document offering sample prompts and “standing instructions” for an AI .",
+    "“Do not invent laws, cases, authorities, quotations, facts or events,” says one of the standing instructions.",
+    "But, it also adds, “avoid Americanisms,” “keep your answers short,” and “at the end of every answer, remind me that AI can make mistakes and that you cannot provide legal advice.” For Clarke, the crucial thing isn’t whether an AI is used but that it is used well."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+   "eredeti_cim": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war” - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav After the US passed sweeping export controls to crack down on Chinese chip smuggling , China may retaliate with an outright export ban that cuts the US off from its rare earths or any chip-makin g equipment containing them, Reuters reported .",
+    "If that happened, it could slow down chip production globally, deepening a chip crunch that at least one analysis found could have been relieved by new US export controls.",
+    "Two people familiar with the matter told Reuters that Beijing has raised the prospect of tightening rare earth export restrictions if the strict US export controls are implemented without any changes.",
+    "Some analysts in a separate report told Reuters that the extent of the retaliation could depend on how strictly the US enforces the laws or if any meaningful exemptions are granted.",
+    "So far, Donald Trump has not indicated plans to sign the bill into law.",
+    "Instead, he has warned that enacting the curbs risks starting a “large-scale trade war” and “worse,” the Wall Street Journal reported .",
+    "But even if Trump vetoes the bill, support in Congress is unanimous, so lawmakers would likely override him.",
+    "Left as is, the export curbs could deepen a chip crunch in 2027, impacting consumers and companies globally, analysts forecasted, and further delaying shipments of popular consumer products."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "US AI regulations, from principles to (a lack of) actions",
+   "eredeti_cim": "US AI regulations, from principles to (a lack of) actions",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "US AI regulations, from principles to (a lack of) actions - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav Should the US regulate artificial intelligence software?",
+    "And if so, to what end?",
+    "It&#8217;s a question deeply tied to national politics right now, as the Trump administration&#8217;s anti-regulatory approach is running headlong into a new Congress demanding accountability.",
+    "Meanwhile, states are trying to make up for the lack of federal action, and the Nvidia scandal continues to dominate the news.",
+    "It didn&#8217;t have to be like this, and we don&#8217;t even have to look to the EU for an alternative approach.",
+    "During the Biden administration, the White House provided a roadmap for an AI Bill of Rights and later issued executive orders shaped by that document.",
+    "Even though the Trump administration disavowed this approach, the document remains influential.",
+    "To better understand the motivations behind it and how the landscape has changed since, we were lucky to have Dr."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+   "eredeti_cim": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Congress just made it a lot harder for Trump to keep his trade truce with China - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav This week, Congress unanimously passed a sweeping package of AI chip export controls that threaten to scramble Donald Trump’s trade truce with China.",
+    "Since last year, Trump and China’s president, Xi Jinping, have met four times, with Trump claiming a friendship had developed as the truce endured.",
+    "As Bloomberg summarized the tenuous agreement, the deal stipulated that “Washington would refrain from imposing new technology restrictions on China, in exchange for Beijing keeping critical minerals flowing to the US.” Now Trump must confront the inconvenience of Congress passing export controls that clearly disrupt that deal.",
+    "On Monday, the House of Representatives voted 331 to 0 to pass three laws combined into one bill that one Senate sponsor, Jim Banks (R-Ind.), touted on X as “the strongest package of export controls of all time.” What new chip controls are coming?",
+    "A key part of the package is the AI OVERWATCH Act , a law that requires a license to export advanced AI chips to China or other countries of concern.",
+    "Another top priority for Congress was passing the Chip Security Act.",
+    "As probes uncover new details in the Nvidia chip smuggling scandal , that law would require leading AI firms like Nvidia to install location-tracking technology in advanced chips to prevent unlawful diversion.",
+    "(Nvidia has already taken steps to add chip-tracking technology in an effort to voluntarily step up security and compliance after Jensen Huang returned as CEO.) Most controversial is the third law swept into the bill, the Match Act."
+   ],
+   "auto": true
+  }
+ ]
+}
