@@ -1,0 +1,293 @@
+{
+ "datum": "2027-01-01",
+ "cim": "2027-01-01 napi MI-kiadás (teljes magyar cikkekkel)",
+ "forras_tipus": "automatikus",
+ "tipus": "automatikus",
+ "tetelek": [
+  {
+   "cim": "AI is coming up with math that even experts find strange",
+   "eredeti_cim": "AI is coming up with math that even experts find strange",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "kat": "Ipar",
+   "osszefoglalas": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "torzs": [
+    "AI is coming up with math that even experts find strange | TechCrunch Skip to content Image Credits: Hiroshi Watanabe (opens in a new window) / Getty Images AI AI is coming up with math that even experts find strange Connie Loizos 11:27 AM PST · December 31, 2026 AI might actually be coming up with new ideas now.",
+    "As a new New York Times piece notes, OpenAI turned its AI agents loose this fall to go hunting for breakthroughs in math and computer science.",
+    "Using a blend of the two that&#8217;s now being called &#8220;tensor geometry,&#8221; they cracked the Riemann hypothesis, often described as the biggest unsolved problem in math.",
+    "The method grew out of the AI&#8217;s work on a problem about the logic circuits inside computer chips.",
+    "It then applied much the same technique to a major algebra problem and, finally, to the Riemann hypothesis.",
+    "(They weren&#8217;t first; an Anthropic researcher announced a proof three weeks earlier , taking a very different route with the company&#8217;s Claude software, and there&#8217;s been some verbal sparring over who can take credit for what.",
+    "Adding to the drama, on the same day as that announcement, a proof by Stanford researcher Alessandro Masullo appeared that a professor there described as entirely AI-free.) What the Times leans into is the fact that even top mathematicians say they don&#8217;t yet fully understand the new approach .",
+    "James Maynard, an Oxford number theorist and former skeptic, says these systems are starting to build real theories and that the math looks totally strange to him."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "The AI graveyard: a running list of projects and startups that didn&#8217;t make it",
+   "eredeti_cim": "The AI graveyard: a running list of projects and startups that didn&#8217;t make it",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "kat": "Ipar",
+   "osszefoglalas": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "torzs": [
+    "The AI graveyard: a running list of projects and startups that didn&#039;t make it | TechCrunch Skip to content Image Credits: RiverNorthPhotography / Getty Images AI The AI graveyard: a running list of projects and startups that didn&#8217;t make it Lauren Forristal TechCrunch Staff 10:30 AM PST · December 31, 2026 It&#8217;s been a rough year for some AI startups.",
+    "In October, chatbot platform Character.ai filed for bankruptcy just five years after its founding.",
+    "Since then, OpenAI-backed note-taking app Mem has announced it will close in January .",
+    "Vibe-coding startup Rocket set its shutdown for Dec.",
+    "31, rival Anything is dropping its AI app builder, and AI dating app Sitch plans to close at year&#8217;s end .",
+    "Even tech giants like Google, Microsoft, and OpenAI have had to abandon or rethink some of their ambitious AI bets.",
+    "According to a 2025 report from S&amp;P Global Market Intelligence , 42% of companies abandon most of their AI initiatives before they reach production.",
+    "The reasons vary: insufficient funding, technical challenges, competition, difficulty scaling, or just weak user demand."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "How to get the AI pop-ups in your Google Docs to go away",
+   "eredeti_cim": "How to get the AI pop-ups in your Google Docs to go away",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "kat": "Ipar",
+   "osszefoglalas": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "torzs": [
+    "How to get the AI pop-ups in your Google Docs to go away | TechCrunch Skip to content Image Credits: dasilvafa / Getty Images AI How to get the AI pop-ups in your Google Docs to go away Amanda Silberling 7:27 AM PST · December 30, 2026 It happened to me: I opened a Google Doc to write an article, and I was immediately confronted with a text box inviting me to &#8220;write with Gemini.&#8221; I looked for some button to swipe away the garish AI display, but I could not find it.",
+    "It made me mad.",
+    "Now, instead of writing the article I&#8217;m supposed to be working on, I am writing about how to get the AI pop-ups off your Google Docs screen.",
+    "You&#8217;re welcome.",
+    "What is this monstrosity?",
+    "Why won&#8217;t it just go away?",
+    "Image Credits: Screenshot from Google Docs The first fix is pretty straightforward: Click &#8220;Gemini&#8221; on the top menu bar above your document.",
+    "On the drop-down menu, select &#8220;bottom bar preferences.&#8221; You can choose to turn off that bottom bar, which will get rid of that AI box at the bottom of your screen."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "eredeti_cim": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "kat": "Ipar",
+   "osszefoglalas": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "torzs": [
+    "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture | TechCrunch Skip to content Image Credits: Ludovic Marin/AFP / Getty Images AI Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture Connie Loizos 4:02 PM PST · December 29, 2026 The New York Times reported Tuesday on private remarks that Alexandr Wang, Meta&#8217;s 29-year-old chief AI off icer, made to startup founders this past summer at an event hosted by the investment firm Greenoaks, and they differ pretty dramatically from what his employer has been saying.",
+    "While Mark Zuckerberg has publicly argued that AI should empower workers rather than replace them, Wang told his audience that AI will be better than people at building businesses, and that tech giants like Meta could hollow out the economy.",
+    "In a prediction that may be even harder for Americans to believe, given how rarely Washington agrees on anything, he said governments would redistribute the enormous wealth AI creates.",
+    "&#8220;Maybe the world just looks like Norway or something,&#8221; he said, according to a recording the Times obtained.",
+    "The discussion ran about 45 minutes and during it, Wang explained that he had joined Meta partly out of a fear that a few AI giants would drain the rest of the economy, and that he preferred being part of that shift to being left behind by it.",
+    "Wang later apologized on X for his language, which included referring to humans as &#8220;stupid&#8221; and &#8220;retards.&#8221; Wrote Wang, &#8220;It was totally dumb and wrong and that&#8217;s on me.&#8221; But he said the Times used excerpts that were &#8220;clearly taken out of context,&#8221; and that while he takes AI&#8217;s risks seriously, he firmly believes they can be mitigated.",
+    "He has backup from his interviewer, Greenoaks founder Neil Mehta.",
+    "&#8220;I deliberately challenged him to be provocative and explore uncomfortable scenarios about the future of AI,&#8221; Mehta said through the X account of his communications team, adding that the goal of the talk with Wang was to get founders thinking critically about AI&#8217;s implications for work and society."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "eredeti_cim": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "forras": "TechCrunch – AI",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "kat": "Ipar",
+   "osszefoglalas": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "torzs": [
+    "We dug, we pestered, we published: our favorite scoops of 2026 | TechCrunch Skip to content Image Credits: Getty Images Startups We dug, we pestered, we published: our favorite scoops of 2026 Kirsten Korosec Zack Whittaker 3:23 PM PST · December 29, 2026 Here at TechCrunch, we’re obsessed with the business of tech and with finding the original and interesting stories that give readers insight into this world.",
+    "That means writing about founders and startups, as well as former upstarts that have turned into giants (ahem, Meta).",
+    "Original reporting takes all kinds of forms —narrative features, stories that reveal an emerging trend, or articles that introduce readers to unknown or even secretive business leaders.",
+    "And then there are scoops and investigations, the kind of reporting that involves a bit more digging into documents, filing public records requests, and verifying information from sources who are fearful of sharing their names publicly.&nbsp; Below is a list of some of our favorites, spanning cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+    "Yes, we&#8217;re good at sniffing out venture deals, but that&#8217;s hardly all we do.",
+    "Consider this an amuse-bouche.",
+    "Our reporters and editors broke plenty of other scoops this year, big and small, and we can&#8217;t wait to do it again in 2027.",
+    "See you next year!"
+   ],
+   "auto": true
+  },
+  {
+   "cim": "AI is giving people an extreme case of future shock",
+   "eredeti_cim": "AI is giving people an extreme case of future shock",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "kat": "Kutatás",
+   "osszefoglalas": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the&#8230;",
+   "torzs": [
+    "AI is giving people an extreme case of future shock | MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son.",
+    "While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the history profession.",
+    "Following Hyman’s directions, Claude’s agents built out the program, identified possible speakers, drafted emails, and more.",
+    "Hyman makes one thing clear: If he didn’t have AI tools, the conference would never have happened.",
+    "He prioritizes his son above all, and his job gives him the autonomy to do so.",
+    "Using Claude enabled him to bring value into the world while also preserving his leisure and his family bonds.",
+    "A counterpoint—perhaps the most extreme counterpoint possible—to this story made headlines just a month later."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "See the data behind our investigation of deaths at the border",
+   "eredeti_cim": "See the data behind our investigation of deaths at the border",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+   "kat": "Kutatás",
+   "osszefoglalas": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&#160; We believe this information could be broadly useful to a variety of&#8230;",
+   "torzs": [
+    "See the data behind our investigation of deaths at the border | MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content Dying on Camera View all stories Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data .",
+    "Now, MIT Technology Review is making that data accessible for others to analyze and build upon.",
+    "We believe this information could be broadly useful to a variety of researchers, including forensic anthropologists identifying remains and people working on immigration policy.",
+    "Our dataset includes records on surveillance towers and the locations of human remains found along the border.",
+    "Our surveillance tower records originated with data from the Electronic Frontier Foundation.",
+    "We built upon EFF's records by analyzing satellite imagery for each tower to determine when it was built and when, if ever, it was moved or taken down.",
+    "This story is part of Dying on Camera , a collaboration between MIT Technology Review and Times of San Diego ."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Federal surveillance video could reveal the truth about border deaths. But local investigators don&#8217;t see it.",
+   "eredeti_cim": "Federal surveillance video could reveal the truth about border deaths. But local investigators don&#8217;t see it.",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "kat": "Kutatás",
+   "osszefoglalas": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the&#8230;",
+   "torzs": [
+    "When migrants die near the border, federal surveillance could reveal how, and who was responsible.",
+    "But local investigators never find out.",
+    "| MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content Dying on Camera View all stories After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office.",
+    "The investigator on the phone walked Ramírez through the results of the autopsy.",
+    "Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the US, and that responsibility for his remains had passed to local law enforcement.",
+    "The autopsy concluded that he had died of hyperthermia.",
+    "This was the extent of the investigation into Edson’s death."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "AI in science: 5 existential questions, answered",
+   "eredeti_cim": "AI in science: 5 existential questions, answered",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "kat": "Kutatás",
+   "osszefoglalas": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;",
+   "torzs": [
+    "AI in science: 5 existential questions, answered | MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content The first robot designed to perform scientific research all on its own was called Adam.",
+    "Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
+    "Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably : It generated and proved 19 hypotheses, 12 of which had not been posed before.",
+    "Adam was the first machine credited with making and physically testing its own discoveries.",
+    "Two decades later, AI has swept across science, logging discoveries and igniting worry among some researchers that the tech could swipe their ideas.",
+    "But every headline about a grand math challenge solved or a predictive model made more precise also anticipates a time when machines have advanced so far that even the smartest human beings can’t hope to keep up.",
+    "Sociologist James Evans and philosopher Eamon Duede call this era “Science After Science.” As for top-shelf research?"
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Why biologists sense an AI reckoning ahead",
+   "eredeti_cim": "Why biologists sense an AI reckoning ahead",
+   "forras": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "kat": "Kutatás",
+   "osszefoglalas": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
+   "torzs": [
+    "Why biologists sense an AI reckoning ahead | MIT Technology Review You need to enable JavaScript to view this site.",
+    "Skip to Content EXECUTIVE SUMMARY This story originally appeared in The Algorithm, our weekly newsletter on AI.",
+    "To get stories like this in your inbox first, sign up here .",
+    "Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases.",
+    "It generated them by instructing Claude to examine available genomic data and find things that were “novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.” They were all any biologist could talk about last week.",
+    "To some they were just AI slop—one professor at Johns Hopkins called the conjectures “ trivialities ” and a waste of time.",
+    "Anthropic’s competition piled on too: “Science isn’t bottlenecked by a shortage of unverified conjectures,” a researcher at Google DeepMind wrote on X.",
+    "But to Nikolay Kukushkin, a researcher who studies cell memory at New York University, the sheer number of credible ideas was unsettling."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "eredeti_cim": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Physical AI’s big year came with warning signs of a possible slowdown - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav From carrying out wartime missions in Ukraine to sorting and delivering Amazon packages in suburban neighborhoods, robots and drones became far more commonplace through unprecedented deployments in 2026—an d that does not even account for the relentless hype surrounding the small numbers of humanoid robots joining more time-tested robots in warehouses and factories.",
+    "Many of these robots and drones have become increasingly autonomous, relying on AI models to sense and respond to real-world conditions while handling a growing array of tasks on land, sea, and air.",
+    "Such physical AI systems can take the form of robotic arms on factory floors, wheeled robots navigating crowded warehouses or sidewalks, self-driving robotaxis and trucks on the roads, and delivery drones hovering over neighborhoods.",
+    "Physical AI has also taken the form of drone boats or submersibles traversing the world’s oceans and shipping chokepoints, wheeled or tracked robots trundling across war-scarred battlefields, quadcopters doing surveillance and attack missions on the frontlines, and fixed-wing drones flying hundreds or thousands of miles to strike supply lines and cities.",
+    "Some of the world’s largest companies have collectively spent billions developing and deploying physical AI systems, including Amazon with its massive robotic workforce, AI chipmaker Nvidia , Tesla with its development of the Optimus humanoid robot, Hyundai with robotics subsidiary Boston Dynamics, and Google’s parent company Alphabet that owns both the robotaxi company Waymo and delivery drone operator Wing.",
+    "However, physical AI systems are still limited in the complexity they can manage on their own without human supervision, especially when adapting to the uncertainty or chaos of the real world.",
+    "This is clearest in humanoid robots with physical bodies often designed to emulate the human form, yet still lacking general-purpose capabilities beyond specific tasks.",
+    "Physical AI operations can be further constrained by scarce training data, limited onboard computing power when cloud services are unavailable, battery life, and the costs of training and deploying such systems."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "2026 was the year that AI changed security forever",
+   "eredeti_cim": "2026 was the year that AI changed security forever",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "2026 was the year that AI changed security forever - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav The biggest security stories of 2026 were dominated by AI.",
+    "In some cases, the AI was being hacked.",
+    "In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise.",
+    "Elsewhere, it helped unleash attacks with unprecedented speed.",
+    "And of course, the role of AI in security was hyped to shameful, never-before-seen levels.",
+    "Let’s unpack.",
+    "Muse: The poster child for AI insecurity Muse, Meta’s extraordinarily privileged agentic assistant, was the poster child for AI security failures so severe that they pose a clear and present danger not only to users but potentially to non-AI users who interact with them.",
+    "Within days of CEO and founder Mark Zuckerberg declaring that Muse was “built from the ground up for privacy and security,” researcher Patrick Wardle discovered a zero-day vulnerability that gave installed apps and terminal commands complete control of the agent ."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "&quot;Avoid Americanisms&quot;: Drowning in AI complaints, UK judge suggests better prompts",
+   "eredeti_cim": "&quot;Avoid Americanisms&quot;: Drowning in AI complaints, UK judge suggests better prompts",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "&quot;Avoid Americanisms&quot;: Drowning in AI complaints, UK judge suggests better prompts - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav AI-powered complaints to the Employment Tribunals in England and Wales have surged so dramatically that Judge Barry Clarke, President of the Tribunals, said this week that the situati on is like “putting treacle rather than oil into a machine.” Clarke and his fellow judges are drowning in a sea of words, as the AI word machines spout new prose faster than judges can read it.",
+    "Applications across Great Britain for “interim relief,” which is complex and rarely granted, have increased from 20 a year to “dozens each week.” “Lengthy applications for reconsideration now sometimes arrive within minutes of a published judgment,” Clarke added, “suggesting that the judgment has not been properly read and that the application has not been carefully prepared.” Clarke noted that complaints written by AI often make claims that the claimants  themselves “cannot explain.” And that’s not even mentioning the fact that AIs “invent authorities.",
+    "They misstate the law.",
+    "They describe documents wrongly.",
+    "They suggest claims which Employment Tribunals cannot hear, or which are otherwise inappropriate.” But not anti-AI Despite the problems, Clarke isn’t against AI.",
+    "In fact, he supports its proper use because it lets people understand the law better, and “it can help people who do not have a lawyer, whose first language is not English, or whose disability makes reading or writing difficult.” So Clarke has just issued 18 pages of guidance on how to use AI properly at the Employment Tribunals, along with another document offering sample prompts and “standing instructions” for an AI .",
+    "“Do not invent laws, cases, authorities, quotations, facts or events,” says one of the standing instructions.",
+    "But, it also adds, “avoid Americanisms,” “keep your answers short,” and “at the end of every answer, remind me that AI can make mistakes and that you cannot provide legal advice.” For Clarke, the crucial thing isn’t whether an AI is used but that it is used well."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+   "eredeti_cim": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war” - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav After the US passed sweeping export controls to crack down on Chinese chip smuggling , China may retaliate with an outright export ban that cuts the US off from its rare earths or any chip-makin g equipment containing them, Reuters reported .",
+    "If that happened, it could slow down chip production globally, deepening a chip crunch that at least one analysis found could have been relieved by new US export controls.",
+    "Two people familiar with the matter told Reuters that Beijing has raised the prospect of tightening rare earth export restrictions if the strict US export controls are implemented without any changes.",
+    "Some analysts in a separate report told Reuters that the extent of the retaliation could depend on how strictly the US enforces the laws or if any meaningful exemptions are granted.",
+    "So far, Donald Trump has not indicated plans to sign the bill into law.",
+    "Instead, he has warned that enacting the curbs risks starting a “large-scale trade war” and “worse,” the Wall Street Journal reported .",
+    "But even if Trump vetoes the bill, support in Congress is unanimous, so lawmakers would likely override him.",
+    "Left as is, the export curbs could deepen a chip crunch in 2027, impacting consumers and companies globally, analysts forecasted, and further delaying shipments of popular consumer products."
+   ],
+   "auto": true
+  },
+  {
+   "cim": "US AI regulations, from principles to (a lack of) actions",
+   "eredeti_cim": "US AI regulations, from principles to (a lack of) actions",
+   "forras": "Ars Technica – AI",
+   "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+   "kat": "Ipar",
+   "osszefoglalas": "",
+   "torzs": [
+    "US AI regulations, from principles to (a lack of) actions - Ars Technica Skip to content Text settings Story text Size Small Standard Large Width * Standard Wide Links Standard Orange * Subscribers only &nbsp;&nbsp; Learn more Minimize to nav Should the US regulate artificial intelligence software?",
+    "And if so, to what end?",
+    "It&#8217;s a question deeply tied to national politics right now, as the Trump administration&#8217;s anti-regulatory approach is running headlong into a new Congress demanding accountability.",
+    "Meanwhile, states are trying to make up for the lack of federal action, and the Nvidia scandal continues to dominate the news.",
+    "It didn&#8217;t have to be like this, and we don&#8217;t even have to look to the EU for an alternative approach.",
+    "During the Biden administration, the White House provided a roadmap for an AI Bill of Rights and later issued executive orders shaped by that document.",
+    "Even though the Trump administration disavowed this approach, the document remains influential.",
+    "To better understand the motivations behind it and how the landscape has changed since, we were lucky to have Dr."
+   ],
+   "auto": true
+  }
+ ]
+}
